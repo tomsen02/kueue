@@ -1,0 +1,96 @@
+{
+  "apiVersion": "jobset.x-k8s.io/v1alpha2",
+  "kind": "JobSet",
+  "metadata": {
+    "name": "grouped",
+    "labels": {
+      "kueue.x-k8s.io/queue-name": "training"
+    }
+  },
+  "spec": {
+    "scheduling": {
+      "schedulingPolicy": {
+        "gang": {}
+      },
+      "schedulingConstraints": {
+        "topology": [
+          {
+            "key": "topology.kubernetes.io/rack"
+          }
+        ]
+      }
+    },
+    "replicatedJobs": [
+      {
+        "name": "master",
+        "replicas": 1,
+        "template": {
+          "spec": {
+            "parallelism": 2,
+            "completions": 2,
+            "completionMode": "Indexed",
+            "template": {
+              "spec": {
+                "terminationGracePeriodSeconds": 1,
+                "restartPolicy": "Never",
+                "containers": [
+                  {
+                    "name": "task",
+                    "image": "registry.k8s.io/pause:3.10",
+                    "imagePullPolicy": "IfNotPresent",
+                    "resources": {
+                      "requests": {
+                        "cpu": "1400m"
+                      }
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "annotations": {
+                  "kueue.x-k8s.io/podset-required-topology": "topology.kubernetes.io/rack",
+                  "kueue.x-k8s.io/podset-group-name": "together"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "name": "worker",
+        "replicas": 1,
+        "template": {
+          "spec": {
+            "parallelism": 2,
+            "completions": 2,
+            "completionMode": "Indexed",
+            "template": {
+              "spec": {
+                "terminationGracePeriodSeconds": 1,
+                "restartPolicy": "Never",
+                "containers": [
+                  {
+                    "name": "task",
+                    "image": "registry.k8s.io/pause:3.10",
+                    "imagePullPolicy": "IfNotPresent",
+                    "resources": {
+                      "requests": {
+                        "cpu": "1400m"
+                      }
+                    }
+                  }
+                ]
+              },
+              "metadata": {
+                "annotations": {
+                  "kueue.x-k8s.io/podset-required-topology": "topology.kubernetes.io/rack",
+                  "kueue.x-k8s.io/podset-group-name": "together"
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

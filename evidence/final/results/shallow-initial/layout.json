@@ -1,0 +1,22 @@
+{
+ "wasextra-1227-worker": {
+  "topology.kubernetes.io/rack": "r1",
+  "topology.kubernetes.io/block": "b1",
+  "example.com/x-group": "ga"
+ },
+ "wasextra-1227-worker2": {
+  "topology.kubernetes.io/rack": "r1",
+  "topology.kubernetes.io/block": "b1",
+  "example.com/x-group": "gb"
+ },
+ "wasextra-1227-worker3": {
+  "topology.kubernetes.io/rack": "r2",
+  "topology.kubernetes.io/block": "b1",
+  "example.com/x-group": "ga"
+ },
+ "wasextra-1227-worker4": {
+  "topology.kubernetes.io/rack": "r2",
+  "topology.kubernetes.io/block": "b1",
+  "example.com/x-group": "ga"
+ }
+}

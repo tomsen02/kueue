@@ -1,0 +1,1 @@
+Error from server (Forbidden): error when creating "STDIN": admission webhook "vjobset.kb.io" denied the request: metadata.annotations[kueue.x-k8s.io/elastic-job]: Forbidden: elastic job is not supported for "jobset.x-k8s.io/v1alpha2, Kind=JobSet"

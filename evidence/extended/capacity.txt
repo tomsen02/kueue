@@ -1,0 +1,84 @@
+          (2 in total)
+  Namespace                   Name                CPU Requests  CPU Limits  Memory Requests  Memory Limits  Age
+  ---------                   ----                ------------  ----------  ---------------  -------------  ---
+  kube-system                 kindnet-jwwcl       100m (2%)     0 (0%)      50Mi (0%)        0 (0%)         62s
+  kube-system                 kube-proxy-4c56v    0 (0%)        0 (0%)      0 (0%)           0 (0%)         62s
+Allocated resources:
+  (Total limits may be over 100 percent, i.e., overcommitted.)
+  Resource           Requests   Limits
+  --------           --------   ------
+  cpu                100m (2%)  0 (0%)
+  memory             50Mi (0%)  0 (0%)
+  ephemeral-storage  0 (0%)     0 (0%)
+  hugepages-1Gi      0 (0%)     0 (0%)
+  hugepages-2Mi      0 (0%)     0 (0%)
+  hugepages-32Mi     0 (0%)     0 (0%)
+  hugepages-64Ki     0 (0%)     0 (0%)
+Events:
+  Type    Reason          Age   From             Message
+  ----    ------          ----  ----             -------
+  Normal  RegisteredNode  62s   node-controller  Node jsfollow-1225-worker event: Registered Node jsfollow-1225-worker in Controller
+  Normal  NodeReady       49s   kubelet          Node jsfollow-1225-worker status is now: NodeReady
+          (2 in total)
+  Namespace                   Name                CPU Requests  CPU Limits  Memory Requests  Memory Limits  Age
+  ---------                   ----                ------------  ----------  ---------------  -------------  ---
+  kube-system                 kindnet-s6gpv       100m (2%)     0 (0%)      50Mi (0%)        0 (0%)         62s
+  kube-system                 kube-proxy-wngkb    0 (0%)        0 (0%)      0 (0%)           0 (0%)         62s
+Allocated resources:
+  (Total limits may be over 100 percent, i.e., overcommitted.)
+  Resource           Requests   Limits
+  --------           --------   ------
+  cpu                100m (2%)  0 (0%)
+  memory             50Mi (0%)  0 (0%)
+  ephemeral-storage  0 (0%)     0 (0%)
+  hugepages-1Gi      0 (0%)     0 (0%)
+  hugepages-2Mi      0 (0%)     0 (0%)
+  hugepages-32Mi     0 (0%)     0 (0%)
+  hugepages-64Ki     0 (0%)     0 (0%)
+Events:
+  Type    Reason          Age   From             Message
+  ----    ------          ----  ----             -------
+  Normal  RegisteredNode  62s   node-controller  Node jsfollow-1225-worker2 event: Registered Node jsfollow-1225-worker2 in Controller
+  Normal  NodeReady       50s   kubelet          Node jsfollow-1225-worker2 status is now: NodeReady
+          (2 in total)
+  Namespace                   Name                CPU Requests  CPU Limits  Memory Requests  Memory Limits  Age
+  ---------                   ----                ------------  ----------  ---------------  -------------  ---
+  kube-system                 kindnet-djz7h       100m (2%)     0 (0%)      50Mi (0%)        0 (0%)         62s
+  kube-system                 kube-proxy-qvvbs    0 (0%)        0 (0%)      0 (0%)           0 (0%)         62s
+Allocated resources:
+  (Total limits may be over 100 percent, i.e., overcommitted.)
+  Resource           Requests   Limits
+  --------           --------   ------
+  cpu                100m (2%)  0 (0%)
+  memory             50Mi (0%)  0 (0%)
+  ephemeral-storage  0 (0%)     0 (0%)
+  hugepages-1Gi      0 (0%)     0 (0%)
+  hugepages-2Mi      0 (0%)     0 (0%)
+  hugepages-32Mi     0 (0%)     0 (0%)
+  hugepages-64Ki     0 (0%)     0 (0%)
+Events:
+  Type    Reason          Age   From             Message
+  ----    ------          ----  ----             -------
+  Normal  RegisteredNode  62s   node-controller  Node jsfollow-1225-worker3 event: Registered Node jsfollow-1225-worker3 in Controller
+  Normal  NodeReady       50s   kubelet          Node jsfollow-1225-worker3 status is now: NodeReady
+          (2 in total)
+  Namespace                   Name                CPU Requests  CPU Limits  Memory Requests  Memory Limits  Age
+  ---------                   ----                ------------  ----------  ---------------  -------------  ---
+  kube-system                 kindnet-85lvg       100m (2%)     0 (0%)      50Mi (0%)        0 (0%)         62s
+  kube-system                 kube-proxy-nkldp    0 (0%)        0 (0%)      0 (0%)           0 (0%)         62s
+Allocated resources:
+  (Total limits may be over 100 percent, i.e., overcommitted.)
+  Resource           Requests   Limits
+  --------           --------   ------
+  cpu                100m (2%)  0 (0%)
+  memory             50Mi (0%)  0 (0%)
+  ephemeral-storage  0 (0%)     0 (0%)
+  hugepages-1Gi      0 (0%)     0 (0%)
+  hugepages-2Mi      0 (0%)     0 (0%)
+  hugepages-32Mi     0 (0%)     0 (0%)
+  hugepages-64Ki     0 (0%)     0 (0%)
+Events:
+  Type    Reason          Age   From             Message
+  ----    ------          ----  ----             -------
+  Normal  RegisteredNode  62s   node-controller  Node jsfollow-1225-worker4 event: Registered Node jsfollow-1225-worker4 in Controller
+  Normal  NodeReady       49s   kubelet          Node jsfollow-1225-worker4 status is now: NodeReady

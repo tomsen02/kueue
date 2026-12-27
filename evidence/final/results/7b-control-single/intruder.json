@@ -1,0 +1,30 @@
+{
+ "apiVersion": "v1",
+ "kind": "Pod",
+ "metadata": {
+  "name": "intruder"
+ },
+ "spec": {
+  "nodeSelector": {
+   "kubernetes.io/hostname": "wasextra-1227-worker2"
+  },
+  "priorityClassName": "high-pods",
+  "terminationGracePeriodSeconds": 1,
+  "restartPolicy": "Never",
+  "containers": [
+   {
+    "image": "docker.io/local/followprobe:1227",
+    "name": "urgent",
+    "command": [
+     "/task"
+    ],
+    "imagePullPolicy": "Never",
+    "resources": {
+     "requests": {
+      "cpu": "1500m"
+     }
+    }
+   }
+  ]
+ }
+}

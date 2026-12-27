@@ -1,0 +1,50 @@
+{
+ "apiVersion": "kueue.x-k8s.io/v1beta2",
+ "kind": "Workload",
+ "metadata": {
+  "name": "demo-direct"
+ },
+ "spec": {
+  "active": true,
+  "podSets": [
+   {
+    "count": 4,
+    "name": "worker",
+    "template": {
+     "metadata": {
+      "annotations": {
+       "kueue.x-k8s.io/podset-preferred-topology": "topology.kubernetes.io/rack"
+      }
+     },
+     "spec": {
+      "containers": [
+       {
+        "command": [
+         "/task"
+        ],
+        "image": "docker.io/local/followprobe:1225",
+        "imagePullPolicy": "Never",
+        "name": "probe",
+        "resources": {
+         "requests": {
+          "cpu": "1500m"
+         }
+        }
+       }
+      ],
+      "restartPolicy": "Never",
+      "terminationGracePeriodSeconds": 1
+     }
+    },
+    "topologyRequest": {
+     "podIndexLabel": "batch.kubernetes.io/job-completion-index",
+     "preferred": "topology.kubernetes.io/rack",
+     "subGroupCount": 1,
+     "subGroupIndexLabel": "jobset.sigs.k8s.io/job-index"
+    }
+   }
+  ],
+  "priority": 0,
+  "queueName": "swap"
+ }
+}

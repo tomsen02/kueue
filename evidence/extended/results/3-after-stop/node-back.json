@@ -1,0 +1,44 @@
+{
+ "node": "jsfollow-1225-worker",
+ "conditions": [
+  {
+   "lastHeartbeatTime": "2026-12-25T09:14:56Z",
+   "lastTransitionTime": "2026-12-25T09:14:56Z",
+   "message": "kubelet has sufficient memory available",
+   "reason": "KubeletHasSufficientMemory",
+   "status": "False",
+   "type": "MemoryPressure"
+  },
+  {
+   "lastHeartbeatTime": "2026-12-25T09:14:56Z",
+   "lastTransitionTime": "2026-12-25T09:14:56Z",
+   "message": "kubelet has no disk pressure",
+   "reason": "KubeletHasNoDiskPressure",
+   "status": "False",
+   "type": "DiskPressure"
+  },
+  {
+   "lastHeartbeatTime": "2026-12-25T09:14:56Z",
+   "lastTransitionTime": "2026-12-25T09:14:56Z",
+   "message": "kubelet has sufficient PID available",
+   "reason": "KubeletHasSufficientPID",
+   "status": "False",
+   "type": "PIDPressure"
+  },
+  {
+   "lastHeartbeatTime": "2026-12-25T09:14:56Z",
+   "lastTransitionTime": "2026-12-25T09:14:56Z",
+   "message": "kubelet is posting ready status",
+   "reason": "KubeletReady",
+   "status": "True",
+   "type": "Ready"
+  }
+ ],
+ "taints": [
+  {
+   "effect": "NoExecute",
+   "key": "node.kubernetes.io/unreachable",
+   "timeAdded": "2026-12-25T09:14:35Z"
+  }
+ ]
+}

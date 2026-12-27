@@ -1,0 +1,33 @@
+[
+ {
+  "apiVersion": "resource.k8s.io/v1",
+  "kind": "ResourceClaimTemplate",
+  "metadata": {
+   "annotations": {
+    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"resource.k8s.io/v1\",\"kind\":\"ResourceClaimTemplate\",\"metadata\":{\"annotations\":{},\"name\":\"mock-gpu\",\"namespace\":\"ex-devices\"},\"spec\":{\"spec\":{\"devices\":{\"requests\":[{\"exactly\":{\"count\":1,\"deviceClassName\":\"gpu.example.com\"},\"name\":\"gpu\"}]}}}}\n"
+   },
+   "creationTimestamp": "2026-12-25T09:03:09Z",
+   "name": "mock-gpu",
+   "namespace": "ex-devices",
+   "resourceVersion": "2937",
+   "uid": "1eef8955-213e-42b8-a368-2b5d1f835677"
+  },
+  "spec": {
+   "metadata": {},
+   "spec": {
+    "devices": {
+     "requests": [
+      {
+       "exactly": {
+        "allocationMode": "ExactCount",
+        "count": 1,
+        "deviceClassName": "gpu.example.com"
+       },
+       "name": "gpu"
+      }
+     ]
+    }
+   }
+  }
+ }
+]

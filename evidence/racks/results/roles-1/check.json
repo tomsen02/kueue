@@ -1,0 +1,1895 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "jobset.x-k8s.io/v1alpha2",
+            "kind": "JobSet",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:31Z",
+                "generation": 2,
+                "labels": {
+                    "kueue.x-k8s.io/queue-name": "training"
+                },
+                "name": "roles",
+                "namespace": "default",
+                "resourceVersion": "2156",
+                "uid": "23cc2acc-482b-4b36-9cbb-66aea2618913"
+            },
+            "spec": {
+                "network": {
+                    "enableDNSHostnames": true,
+                    "publishNotReadyAddresses": true
+                },
+                "replicatedJobs": [
+                    {
+                        "groupName": "default",
+                        "name": "master",
+                        "replicas": 1,
+                        "template": {
+                            "metadata": {},
+                            "spec": {
+                                "completionMode": "Indexed",
+                                "completions": 2,
+                                "parallelism": 2,
+                                "template": {
+                                    "metadata": {
+                                        "annotations": {
+                                            "kueue.x-k8s.io/podset-required-topology": "topology.kubernetes.io/rack",
+                                            "kueue.x-k8s.io/workload": "jobset-roles-b0146"
+                                        },
+                                        "labels": {
+                                            "kueue.x-k8s.io/cluster-queue-name": "training",
+                                            "kueue.x-k8s.io/local-queue-name": "training",
+                                            "kueue.x-k8s.io/podset": "master"
+                                        }
+                                    },
+                                    "spec": {
+                                        "containers": [
+                                            {
+                                                "image": "registry.k8s.io/pause:3.10",
+                                                "imagePullPolicy": "IfNotPresent",
+                                                "name": "task",
+                                                "resources": {
+                                                    "requests": {
+                                                        "cpu": "1400m"
+                                                    }
+                                                }
+                                            }
+                                        ],
+                                        "nodeSelector": {
+                                            "demo.example.com/pool": "training"
+                                        },
+                                        "restartPolicy": "Never",
+                                        "schedulingGates": [
+                                            {
+                                                "name": "kueue.x-k8s.io/topology"
+                                            }
+                                        ],
+                                        "terminationGracePeriodSeconds": 1
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "groupName": "default",
+                        "name": "worker",
+                        "replicas": 1,
+                        "template": {
+                            "metadata": {},
+                            "spec": {
+                                "completionMode": "Indexed",
+                                "completions": 2,
+                                "parallelism": 2,
+                                "template": {
+                                    "metadata": {
+                                        "annotations": {
+                                            "kueue.x-k8s.io/podset-required-topology": "topology.kubernetes.io/rack",
+                                            "kueue.x-k8s.io/workload": "jobset-roles-b0146"
+                                        },
+                                        "labels": {
+                                            "kueue.x-k8s.io/cluster-queue-name": "training",
+                                            "kueue.x-k8s.io/local-queue-name": "training",
+                                            "kueue.x-k8s.io/podset": "worker"
+                                        }
+                                    },
+                                    "spec": {
+                                        "containers": [
+                                            {
+                                                "image": "registry.k8s.io/pause:3.10",
+                                                "imagePullPolicy": "IfNotPresent",
+                                                "name": "task",
+                                                "resources": {
+                                                    "requests": {
+                                                        "cpu": "1400m"
+                                                    }
+                                                }
+                                            }
+                                        ],
+                                        "nodeSelector": {
+                                            "demo.example.com/pool": "training"
+                                        },
+                                        "restartPolicy": "Never",
+                                        "schedulingGates": [
+                                            {
+                                                "name": "kueue.x-k8s.io/topology"
+                                            }
+                                        ],
+                                        "terminationGracePeriodSeconds": 1
+                                    }
+                                }
+                            }
+                        }
+                    }
+                ],
+                "scheduling": {
+                    "schedulingConstraints": {
+                        "topology": [
+                            {
+                                "key": "topology.kubernetes.io/rack"
+                            }
+                        ]
+                    },
+                    "schedulingPolicy": {
+                        "gang": {}
+                    }
+                },
+                "startupPolicy": {
+                    "startupPolicyOrder": "AnyOrder"
+                },
+                "successPolicy": {
+                    "operator": "All"
+                },
+                "suspend": false
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastTransitionTime": "2026-12-24T03:45:31Z",
+                        "message": "jobset is resumed",
+                        "reason": "ResumeJobs",
+                        "status": "False",
+                        "type": "Suspended"
+                    }
+                ],
+                "replicatedJobsStatus": [
+                    {
+                        "active": 1,
+                        "failed": 0,
+                        "name": "worker",
+                        "ready": 0,
+                        "succeeded": 0,
+                        "suspended": 0
+                    },
+                    {
+                        "active": 1,
+                        "failed": 0,
+                        "name": "master",
+                        "ready": 0,
+                        "succeeded": 0,
+                        "suspended": 0
+                    }
+                ],
+                "restarts": 0
+            }
+        },
+        {
+            "apiVersion": "kueue.x-k8s.io/v1beta2",
+            "kind": "Workload",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:35Z",
+                "finalizers": [
+                    "kueue.x-k8s.io/resource-in-use"
+                ],
+                "generation": 1,
+                "labels": {
+                    "kueue.x-k8s.io/job-uid": "5fe3fddb-e88a-4b5a-a99a-e2245d70870e"
+                },
+                "name": "job-waiter-b49d2",
+                "namespace": "default",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "waiter",
+                        "uid": "5fe3fddb-e88a-4b5a-a99a-e2245d70870e"
+                    }
+                ],
+                "resourceVersion": "2199",
+                "uid": "c376adba-d644-4103-bc6c-4039351f4b9c"
+            },
+            "spec": {
+                "active": true,
+                "podSets": [
+                    {
+                        "count": 1,
+                        "name": "main",
+                        "template": {
+                            "metadata": {
+                                "labels": {
+                                    "batch.kubernetes.io/job-name": "waiter"
+                                }
+                            },
+                            "spec": {
+                                "containers": [
+                                    {
+                                        "image": "registry.k8s.io/pause:3.10",
+                                        "imagePullPolicy": "IfNotPresent",
+                                        "name": "waiter",
+                                        "resources": {
+                                            "requests": {
+                                                "cpu": "100m"
+                                            }
+                                        },
+                                        "terminationMessagePath": "/dev/termination-log",
+                                        "terminationMessagePolicy": "File"
+                                    }
+                                ],
+                                "dnsPolicy": "ClusterFirst",
+                                "restartPolicy": "Never",
+                                "schedulerName": "default-scheduler",
+                                "securityContext": {},
+                                "terminationGracePeriodSeconds": 1
+                            }
+                        },
+                        "topologyRequest": {
+                            "podIndexLabel": "batch.kubernetes.io/job-completion-index"
+                        }
+                    }
+                ],
+                "priority": 0,
+                "queueName": "training"
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastTransitionTime": "2026-12-24T03:45:35Z",
+                        "message": "Not all pods are ready or succeeded",
+                        "observedGeneration": 1,
+                        "reason": "WaitForStart",
+                        "status": "False",
+                        "type": "PodsReady"
+                    },
+                    {
+                        "lastTransitionTime": "2026-12-24T03:45:35Z",
+                        "message": "couldn't assign flavors to pod set main: insufficient unused quota for cpu in flavor standard, 100m more needed",
+                        "observedGeneration": 1,
+                        "reason": "WaitingForQuota",
+                        "status": "False",
+                        "type": "QuotaReserved"
+                    },
+                    {
+                        "lastTransitionTime": "2026-12-24T03:45:35Z",
+                        "message": "The workload has no reservation",
+                        "observedGeneration": 1,
+                        "reason": "NoReservation",
+                        "status": "False",
+                        "type": "Admitted"
+                    }
+                ],
+                "resourceRequests": [
+                    {
+                        "name": "main",
+                        "resources": {
+                            "cpu": "100m"
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "apiVersion": "kueue.x-k8s.io/v1beta2",
+            "kind": "Workload",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:31Z",
+                "finalizers": [
+                    "kueue.x-k8s.io/resource-in-use"
+                ],
+                "generation": 1,
+                "labels": {
+                    "kueue.x-k8s.io/job-uid": "23cc2acc-482b-4b36-9cbb-66aea2618913"
+                },
+                "name": "jobset-roles-b0146",
+                "namespace": "default",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "jobset.x-k8s.io/v1alpha2",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "JobSet",
+                        "name": "roles",
+                        "uid": "23cc2acc-482b-4b36-9cbb-66aea2618913"
+                    }
+                ],
+                "resourceVersion": "2129",
+                "uid": "caf55142-00d7-4865-ae34-0bed0c3989f5"
+            },
+            "spec": {
+                "active": true,
+                "podSets": [
+                    {
+                        "count": 2,
+                        "name": "master",
+                        "template": {
+                            "metadata": {
+                                "annotations": {
+                                    "kueue.x-k8s.io/podset-required-topology": "topology.kubernetes.io/rack"
+                                }
+                            },
+                            "spec": {
+                                "containers": [
+                                    {
+                                        "image": "registry.k8s.io/pause:3.10",
+                                        "imagePullPolicy": "IfNotPresent",
+                                        "name": "task",
+                                        "resources": {
+                                            "requests": {
+                                                "cpu": "1400m"
+                                            }
+                                        }
+                                    }
+                                ],
+                                "restartPolicy": "Never",
+                                "terminationGracePeriodSeconds": 1
+                            }
+                        },
+                        "topologyRequest": {
+                            "podIndexLabel": "batch.kubernetes.io/job-completion-index",
+                            "required": "topology.kubernetes.io/rack",
+                            "subGroupCount": 1,
+                            "subGroupIndexLabel": "jobset.sigs.k8s.io/job-index"
+                        }
+                    },
+                    {
+                        "count": 2,
+                        "name": "worker",
+                        "template": {
+                            "metadata": {
+                                "annotations": {
+                                    "kueue.x-k8s.io/podset-required-topology": "topology.kubernetes.io/rack"
+                                }
+                            },
+                            "spec": {
+                                "containers": [
+                                    {
+                                        "image": "registry.k8s.io/pause:3.10",
+                                        "imagePullPolicy": "IfNotPresent",
+                                        "name": "task",
+                                        "resources": {
+                                            "requests": {
+                                                "cpu": "1400m"
+                                            }
+                                        }
+                                    }
+                                ],
+                                "restartPolicy": "Never",
+                                "terminationGracePeriodSeconds": 1
+                            }
+                        },
+                        "topologyRequest": {
+                            "podIndexLabel": "batch.kubernetes.io/job-completion-index",
+                            "required": "topology.kubernetes.io/rack",
+                            "subGroupCount": 1,
+                            "subGroupIndexLabel": "jobset.sigs.k8s.io/job-index"
+                        }
+                    }
+                ],
+                "priority": 0,
+                "queueName": "training"
+            },
+            "status": {
+                "admission": {
+                    "clusterQueue": "training",
+                    "podSetAssignments": [
+                        {
+                            "count": 2,
+                            "flavors": {
+                                "cpu": "standard"
+                            },
+                            "name": "master",
+                            "resourceUsage": {
+                                "cpu": "2800m"
+                            },
+                            "topologyAssignment": {
+                                "levels": [
+                                    "kubernetes.io/hostname"
+                                ],
+                                "slices": [
+                                    {
+                                        "domainCount": 1,
+                                        "podCounts": {
+                                            "universal": 2
+                                        },
+                                        "valuesPerLevel": [
+                                            {
+                                                "universal": "jsracks-1224-worker"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "count": 2,
+                            "flavors": {
+                                "cpu": "standard"
+                            },
+                            "name": "worker",
+                            "resourceUsage": {
+                                "cpu": "2800m"
+                            },
+                            "topologyAssignment": {
+                                "levels": [
+                                    "kubernetes.io/hostname"
+                                ],
+                                "slices": [
+                                    {
+                                        "domainCount": 1,
+                                        "podCounts": {
+                                            "universal": 2
+                                        },
+                                        "valuesPerLevel": [
+                                            {
+                                                "universal": "jsracks-1224-worker2"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                },
+                "conditions": [
+                    {
+                        "lastTransitionTime": "2026-12-24T03:45:31Z",
+                        "message": "Not all pods are ready or succeeded",
+                        "observedGeneration": 1,
+                        "reason": "WaitForStart",
+                        "status": "False",
+                        "type": "PodsReady"
+                    },
+                    {
+                        "lastTransitionTime": "2026-12-24T03:45:31Z",
+                        "message": "Quota reserved in ClusterQueue training",
+                        "observedGeneration": 1,
+                        "reason": "QuotaReserved",
+                        "status": "True",
+                        "type": "QuotaReserved"
+                    },
+                    {
+                        "lastTransitionTime": "2026-12-24T03:45:31Z",
+                        "message": "The workload is admitted",
+                        "observedGeneration": 1,
+                        "reason": "Admitted",
+                        "status": "True",
+                        "type": "Admitted"
+                    }
+                ]
+            }
+        },
+        {
+            "apiVersion": "scheduling.k8s.io/v1beta1",
+            "kind": "Workload",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:31Z",
+                "labels": {
+                    "jobset.sigs.k8s.io/jobset-name": "roles"
+                },
+                "name": "roles-0bf78cd457",
+                "namespace": "default",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "jobset.x-k8s.io/v1alpha2",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "JobSet",
+                        "name": "roles",
+                        "uid": "23cc2acc-482b-4b36-9cbb-66aea2618913"
+                    }
+                ],
+                "resourceVersion": "2135",
+                "uid": "0c8417cd-c7f4-47ab-aabb-2d155a91e4a9"
+            },
+            "spec": {
+                "controllerRef": {
+                    "apiGroup": "jobset.x-k8s.io",
+                    "kind": "JobSet",
+                    "name": "roles"
+                },
+                "podGroupTemplates": [
+                    {
+                        "name": "roles-0bf78cd457",
+                        "schedulingConstraints": {
+                            "topology": [
+                                {
+                                    "key": "topology.kubernetes.io/rack"
+                                }
+                            ]
+                        },
+                        "schedulingPolicy": {
+                            "gang": {
+                                "minCount": 4
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "apiVersion": "scheduling.k8s.io/v1beta1",
+            "kind": "Workload",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:35Z",
+                "name": "waiter-5dddd6bc9f",
+                "namespace": "default",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "waiter",
+                        "uid": "5fe3fddb-e88a-4b5a-a99a-e2245d70870e"
+                    }
+                ],
+                "resourceVersion": "2190",
+                "uid": "44028313-d791-432b-9ca7-97d35243f03e"
+            },
+            "spec": {
+                "controllerRef": {
+                    "apiGroup": "batch",
+                    "kind": "Job",
+                    "name": "waiter"
+                },
+                "podGroupTemplates": [
+                    {
+                        "name": "waiter-pgt-0",
+                        "schedulingConstraints": null,
+                        "schedulingPolicy": {
+                            "basic": {}
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "apiVersion": "scheduling.k8s.io/v1beta1",
+            "kind": "PodGroup",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:31Z",
+                "finalizers": [
+                    "scheduling.k8s.io/podgroup-protection"
+                ],
+                "labels": {
+                    "jobset.sigs.k8s.io/jobset-name": "roles"
+                },
+                "name": "roles-0bf78cd457",
+                "namespace": "default",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "jobset.x-k8s.io/v1alpha2",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "JobSet",
+                        "name": "roles",
+                        "uid": "23cc2acc-482b-4b36-9cbb-66aea2618913"
+                    }
+                ],
+                "resourceVersion": "2176",
+                "uid": "ea46c1ec-e642-407c-8c35-d93e626cb264"
+            },
+            "spec": {
+                "disruptionMode": {
+                    "single": {}
+                },
+                "priority": 0,
+                "schedulingConstraints": {
+                    "topology": [
+                        {
+                            "key": "topology.kubernetes.io/rack"
+                        }
+                    ]
+                },
+                "schedulingPolicy": {
+                    "gang": {
+                        "minCount": 4
+                    }
+                },
+                "workloadRef": {
+                    "templateName": "roles-0bf78cd457",
+                    "workloadName": "roles-0bf78cd457"
+                }
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastTransitionTime": "2026-12-24T03:45:32Z",
+                        "message": "pod group is unschedulable, 0/2 placements are available, first placement status: minCount (4) cannot be satisfied: 1 scheduled, 2 remaining, pod group preemption: No preemption victims found for incoming preemptor",
+                        "reason": "Unschedulable",
+                        "status": "False",
+                        "type": "PodGroupInitiallyScheduled"
+                    }
+                ]
+            }
+        },
+        {
+            "apiVersion": "scheduling.k8s.io/v1beta1",
+            "kind": "PodGroup",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:35Z",
+                "finalizers": [
+                    "scheduling.k8s.io/podgroup-protection"
+                ],
+                "name": "waiter-5dddd6bc9f-waiter-pgt-0-6df4d68944",
+                "namespace": "default",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "waiter",
+                        "uid": "5fe3fddb-e88a-4b5a-a99a-e2245d70870e"
+                    },
+                    {
+                        "apiVersion": "scheduling.k8s.io/v1beta1",
+                        "kind": "Workload",
+                        "name": "waiter-5dddd6bc9f",
+                        "uid": "44028313-d791-432b-9ca7-97d35243f03e"
+                    }
+                ],
+                "resourceVersion": "2191",
+                "uid": "9330d627-2485-4970-a574-148c67184bb2"
+            },
+            "spec": {
+                "disruptionMode": {
+                    "single": {}
+                },
+                "priority": 0,
+                "schedulingPolicy": {
+                    "basic": {}
+                },
+                "workloadRef": {
+                    "templateName": "waiter-pgt-0",
+                    "workloadName": "waiter-5dddd6bc9f"
+                }
+            },
+            "status": {}
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "annotations": {
+                    "jobset.sigs.k8s.io/global-replicas": "2",
+                    "jobset.sigs.k8s.io/group-name": "default",
+                    "jobset.sigs.k8s.io/group-replicas": "2",
+                    "jobset.sigs.k8s.io/job-global-index": "0",
+                    "jobset.sigs.k8s.io/job-group-index": "0",
+                    "jobset.sigs.k8s.io/job-index": "0",
+                    "jobset.sigs.k8s.io/job-key": "7e1c096796d9e862b5558c498f1ca49d4b93fb87",
+                    "jobset.sigs.k8s.io/jobset-name": "roles",
+                    "jobset.sigs.k8s.io/jobset-uid": "23cc2acc-482b-4b36-9cbb-66aea2618913",
+                    "jobset.sigs.k8s.io/replicatedjob-name": "master",
+                    "jobset.sigs.k8s.io/replicatedjob-replicas": "1",
+                    "jobset.sigs.k8s.io/restart-attempt": "0",
+                    "scheduling.k8s.io/group-template-name": "roles-0bf78cd457"
+                },
+                "creationTimestamp": "2026-12-24T03:45:31Z",
+                "generation": 2,
+                "labels": {
+                    "jobset.sigs.k8s.io/global-replicas": "2",
+                    "jobset.sigs.k8s.io/group-name": "default",
+                    "jobset.sigs.k8s.io/group-replicas": "2",
+                    "jobset.sigs.k8s.io/job-global-index": "0",
+                    "jobset.sigs.k8s.io/job-group-index": "0",
+                    "jobset.sigs.k8s.io/job-index": "0",
+                    "jobset.sigs.k8s.io/job-key": "7e1c096796d9e862b5558c498f1ca49d4b93fb87",
+                    "jobset.sigs.k8s.io/jobset-name": "roles",
+                    "jobset.sigs.k8s.io/jobset-uid": "23cc2acc-482b-4b36-9cbb-66aea2618913",
+                    "jobset.sigs.k8s.io/replicatedjob-name": "master",
+                    "jobset.sigs.k8s.io/replicatedjob-replicas": "1",
+                    "jobset.sigs.k8s.io/restart-attempt": "0"
+                },
+                "name": "roles-master-0",
+                "namespace": "default",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "jobset.x-k8s.io/v1alpha2",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "JobSet",
+                        "name": "roles",
+                        "uid": "23cc2acc-482b-4b36-9cbb-66aea2618913"
+                    }
+                ],
+                "resourceVersion": "2150",
+                "uid": "75718c09-bbdf-4d06-918f-ebefcb5ea67d"
+            },
+            "spec": {
+                "backoffLimit": 6,
+                "completionMode": "Indexed",
+                "completions": 2,
+                "manualSelector": false,
+                "parallelism": 2,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "75718c09-bbdf-4d06-918f-ebefcb5ea67d"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "jobset.sigs.k8s.io/global-replicas": "2",
+                            "jobset.sigs.k8s.io/group-name": "default",
+                            "jobset.sigs.k8s.io/group-replicas": "2",
+                            "jobset.sigs.k8s.io/job-global-index": "0",
+                            "jobset.sigs.k8s.io/job-group-index": "0",
+                            "jobset.sigs.k8s.io/job-index": "0",
+                            "jobset.sigs.k8s.io/job-key": "7e1c096796d9e862b5558c498f1ca49d4b93fb87",
+                            "jobset.sigs.k8s.io/jobset-name": "roles",
+                            "jobset.sigs.k8s.io/jobset-uid": "23cc2acc-482b-4b36-9cbb-66aea2618913",
+                            "jobset.sigs.k8s.io/replicatedjob-name": "master",
+                            "jobset.sigs.k8s.io/replicatedjob-replicas": "1",
+                            "jobset.sigs.k8s.io/restart-attempt": "0",
+                            "kueue.x-k8s.io/podset-required-topology": "topology.kubernetes.io/rack",
+                            "kueue.x-k8s.io/workload": "jobset-roles-b0146"
+                        },
+                        "labels": {
+                            "batch.kubernetes.io/controller-uid": "75718c09-bbdf-4d06-918f-ebefcb5ea67d",
+                            "batch.kubernetes.io/job-name": "roles-master-0",
+                            "controller-uid": "75718c09-bbdf-4d06-918f-ebefcb5ea67d",
+                            "job-name": "roles-master-0",
+                            "jobset.sigs.k8s.io/global-replicas": "2",
+                            "jobset.sigs.k8s.io/group-name": "default",
+                            "jobset.sigs.k8s.io/group-replicas": "2",
+                            "jobset.sigs.k8s.io/job-global-index": "0",
+                            "jobset.sigs.k8s.io/job-group-index": "0",
+                            "jobset.sigs.k8s.io/job-index": "0",
+                            "jobset.sigs.k8s.io/job-key": "7e1c096796d9e862b5558c498f1ca49d4b93fb87",
+                            "jobset.sigs.k8s.io/jobset-name": "roles",
+                            "jobset.sigs.k8s.io/jobset-uid": "23cc2acc-482b-4b36-9cbb-66aea2618913",
+                            "jobset.sigs.k8s.io/replicatedjob-name": "master",
+                            "jobset.sigs.k8s.io/replicatedjob-replicas": "1",
+                            "jobset.sigs.k8s.io/restart-attempt": "0",
+                            "kueue.x-k8s.io/cluster-queue-name": "training",
+                            "kueue.x-k8s.io/local-queue-name": "training",
+                            "kueue.x-k8s.io/podset": "master"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "image": "registry.k8s.io/pause:3.10",
+                                "imagePullPolicy": "IfNotPresent",
+                                "name": "task",
+                                "resources": {
+                                    "requests": {
+                                        "cpu": "1400m"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "nodeSelector": {
+                            "demo.example.com/pool": "training"
+                        },
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "schedulingGates": [
+                            {
+                                "name": "kueue.x-k8s.io/topology"
+                            }
+                        ],
+                        "schedulingGroup": {
+                            "podGroupName": "roles-0bf78cd457"
+                        },
+                        "securityContext": {},
+                        "subdomain": "roles",
+                        "terminationGracePeriodSeconds": 1
+                    }
+                }
+            },
+            "status": {
+                "active": 2,
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-24T03:45:31Z",
+                        "lastTransitionTime": "2026-12-24T03:45:31Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-24T03:45:31Z",
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "annotations": {
+                    "jobset.sigs.k8s.io/global-replicas": "2",
+                    "jobset.sigs.k8s.io/group-name": "default",
+                    "jobset.sigs.k8s.io/group-replicas": "2",
+                    "jobset.sigs.k8s.io/job-global-index": "1",
+                    "jobset.sigs.k8s.io/job-group-index": "1",
+                    "jobset.sigs.k8s.io/job-index": "0",
+                    "jobset.sigs.k8s.io/job-key": "5f6caeb6ae4a3e4d7b7268d91294db35b07fb1e7",
+                    "jobset.sigs.k8s.io/jobset-name": "roles",
+                    "jobset.sigs.k8s.io/jobset-uid": "23cc2acc-482b-4b36-9cbb-66aea2618913",
+                    "jobset.sigs.k8s.io/replicatedjob-name": "worker",
+                    "jobset.sigs.k8s.io/replicatedjob-replicas": "1",
+                    "jobset.sigs.k8s.io/restart-attempt": "0",
+                    "scheduling.k8s.io/group-template-name": "roles-0bf78cd457"
+                },
+                "creationTimestamp": "2026-12-24T03:45:31Z",
+                "generation": 2,
+                "labels": {
+                    "jobset.sigs.k8s.io/global-replicas": "2",
+                    "jobset.sigs.k8s.io/group-name": "default",
+                    "jobset.sigs.k8s.io/group-replicas": "2",
+                    "jobset.sigs.k8s.io/job-global-index": "1",
+                    "jobset.sigs.k8s.io/job-group-index": "1",
+                    "jobset.sigs.k8s.io/job-index": "0",
+                    "jobset.sigs.k8s.io/job-key": "5f6caeb6ae4a3e4d7b7268d91294db35b07fb1e7",
+                    "jobset.sigs.k8s.io/jobset-name": "roles",
+                    "jobset.sigs.k8s.io/jobset-uid": "23cc2acc-482b-4b36-9cbb-66aea2618913",
+                    "jobset.sigs.k8s.io/replicatedjob-name": "worker",
+                    "jobset.sigs.k8s.io/replicatedjob-replicas": "1",
+                    "jobset.sigs.k8s.io/restart-attempt": "0"
+                },
+                "name": "roles-worker-0",
+                "namespace": "default",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "jobset.x-k8s.io/v1alpha2",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "JobSet",
+                        "name": "roles",
+                        "uid": "23cc2acc-482b-4b36-9cbb-66aea2618913"
+                    }
+                ],
+                "resourceVersion": "2152",
+                "uid": "a5fbfd93-0140-43c5-8fd8-7597a5d5ef5d"
+            },
+            "spec": {
+                "backoffLimit": 6,
+                "completionMode": "Indexed",
+                "completions": 2,
+                "manualSelector": false,
+                "parallelism": 2,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "a5fbfd93-0140-43c5-8fd8-7597a5d5ef5d"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "jobset.sigs.k8s.io/global-replicas": "2",
+                            "jobset.sigs.k8s.io/group-name": "default",
+                            "jobset.sigs.k8s.io/group-replicas": "2",
+                            "jobset.sigs.k8s.io/job-global-index": "1",
+                            "jobset.sigs.k8s.io/job-group-index": "1",
+                            "jobset.sigs.k8s.io/job-index": "0",
+                            "jobset.sigs.k8s.io/job-key": "5f6caeb6ae4a3e4d7b7268d91294db35b07fb1e7",
+                            "jobset.sigs.k8s.io/jobset-name": "roles",
+                            "jobset.sigs.k8s.io/jobset-uid": "23cc2acc-482b-4b36-9cbb-66aea2618913",
+                            "jobset.sigs.k8s.io/replicatedjob-name": "worker",
+                            "jobset.sigs.k8s.io/replicatedjob-replicas": "1",
+                            "jobset.sigs.k8s.io/restart-attempt": "0",
+                            "kueue.x-k8s.io/podset-required-topology": "topology.kubernetes.io/rack",
+                            "kueue.x-k8s.io/workload": "jobset-roles-b0146"
+                        },
+                        "labels": {
+                            "batch.kubernetes.io/controller-uid": "a5fbfd93-0140-43c5-8fd8-7597a5d5ef5d",
+                            "batch.kubernetes.io/job-name": "roles-worker-0",
+                            "controller-uid": "a5fbfd93-0140-43c5-8fd8-7597a5d5ef5d",
+                            "job-name": "roles-worker-0",
+                            "jobset.sigs.k8s.io/global-replicas": "2",
+                            "jobset.sigs.k8s.io/group-name": "default",
+                            "jobset.sigs.k8s.io/group-replicas": "2",
+                            "jobset.sigs.k8s.io/job-global-index": "1",
+                            "jobset.sigs.k8s.io/job-group-index": "1",
+                            "jobset.sigs.k8s.io/job-index": "0",
+                            "jobset.sigs.k8s.io/job-key": "5f6caeb6ae4a3e4d7b7268d91294db35b07fb1e7",
+                            "jobset.sigs.k8s.io/jobset-name": "roles",
+                            "jobset.sigs.k8s.io/jobset-uid": "23cc2acc-482b-4b36-9cbb-66aea2618913",
+                            "jobset.sigs.k8s.io/replicatedjob-name": "worker",
+                            "jobset.sigs.k8s.io/replicatedjob-replicas": "1",
+                            "jobset.sigs.k8s.io/restart-attempt": "0",
+                            "kueue.x-k8s.io/cluster-queue-name": "training",
+                            "kueue.x-k8s.io/local-queue-name": "training",
+                            "kueue.x-k8s.io/podset": "worker"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "image": "registry.k8s.io/pause:3.10",
+                                "imagePullPolicy": "IfNotPresent",
+                                "name": "task",
+                                "resources": {
+                                    "requests": {
+                                        "cpu": "1400m"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "nodeSelector": {
+                            "demo.example.com/pool": "training"
+                        },
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "schedulingGates": [
+                            {
+                                "name": "kueue.x-k8s.io/topology"
+                            }
+                        ],
+                        "schedulingGroup": {
+                            "podGroupName": "roles-0bf78cd457"
+                        },
+                        "securityContext": {},
+                        "subdomain": "roles",
+                        "terminationGracePeriodSeconds": 1
+                    }
+                }
+            },
+            "status": {
+                "active": 2,
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-24T03:45:31Z",
+                        "lastTransitionTime": "2026-12-24T03:45:31Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-24T03:45:31Z",
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:35Z",
+                "generation": 1,
+                "labels": {
+                    "kueue.x-k8s.io/queue-name": "training"
+                },
+                "name": "waiter",
+                "namespace": "default",
+                "resourceVersion": "2194",
+                "uid": "5fe3fddb-e88a-4b5a-a99a-e2245d70870e"
+            },
+            "spec": {
+                "backoffLimit": 6,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "5fe3fddb-e88a-4b5a-a99a-e2245d70870e"
+                    }
+                },
+                "suspend": true,
+                "template": {
+                    "metadata": {
+                        "labels": {
+                            "batch.kubernetes.io/controller-uid": "5fe3fddb-e88a-4b5a-a99a-e2245d70870e",
+                            "batch.kubernetes.io/job-name": "waiter",
+                            "controller-uid": "5fe3fddb-e88a-4b5a-a99a-e2245d70870e",
+                            "job-name": "waiter"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "image": "registry.k8s.io/pause:3.10",
+                                "imagePullPolicy": "IfNotPresent",
+                                "name": "waiter",
+                                "resources": {
+                                    "requests": {
+                                        "cpu": "100m"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 1
+                    }
+                }
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-24T03:45:35Z",
+                        "lastTransitionTime": "2026-12-24T03:45:35Z",
+                        "message": "Job suspended",
+                        "reason": "JobSuspended",
+                        "status": "True",
+                        "type": "Suspended"
+                    }
+                ],
+                "ready": 0,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "batch.kubernetes.io/job-completion-index": "0",
+                    "jobset.sigs.k8s.io/global-replicas": "2",
+                    "jobset.sigs.k8s.io/group-name": "default",
+                    "jobset.sigs.k8s.io/group-replicas": "2",
+                    "jobset.sigs.k8s.io/job-global-index": "0",
+                    "jobset.sigs.k8s.io/job-group-index": "0",
+                    "jobset.sigs.k8s.io/job-index": "0",
+                    "jobset.sigs.k8s.io/job-key": "7e1c096796d9e862b5558c498f1ca49d4b93fb87",
+                    "jobset.sigs.k8s.io/jobset-name": "roles",
+                    "jobset.sigs.k8s.io/jobset-uid": "23cc2acc-482b-4b36-9cbb-66aea2618913",
+                    "jobset.sigs.k8s.io/replicatedjob-name": "master",
+                    "jobset.sigs.k8s.io/replicatedjob-replicas": "1",
+                    "jobset.sigs.k8s.io/restart-attempt": "0",
+                    "kueue.x-k8s.io/podset-required-topology": "topology.kubernetes.io/rack",
+                    "kueue.x-k8s.io/workload": "jobset-roles-b0146"
+                },
+                "creationTimestamp": "2026-12-24T03:45:31Z",
+                "finalizers": [
+                    "batch.kubernetes.io/job-tracking"
+                ],
+                "generateName": "roles-master-0-0-",
+                "generation": 2,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "75718c09-bbdf-4d06-918f-ebefcb5ea67d",
+                    "batch.kubernetes.io/job-completion-index": "0",
+                    "batch.kubernetes.io/job-name": "roles-master-0",
+                    "controller-uid": "75718c09-bbdf-4d06-918f-ebefcb5ea67d",
+                    "job-name": "roles-master-0",
+                    "jobset.sigs.k8s.io/global-replicas": "2",
+                    "jobset.sigs.k8s.io/group-name": "default",
+                    "jobset.sigs.k8s.io/group-replicas": "2",
+                    "jobset.sigs.k8s.io/job-global-index": "0",
+                    "jobset.sigs.k8s.io/job-group-index": "0",
+                    "jobset.sigs.k8s.io/job-index": "0",
+                    "jobset.sigs.k8s.io/job-key": "7e1c096796d9e862b5558c498f1ca49d4b93fb87",
+                    "jobset.sigs.k8s.io/jobset-name": "roles",
+                    "jobset.sigs.k8s.io/jobset-uid": "23cc2acc-482b-4b36-9cbb-66aea2618913",
+                    "jobset.sigs.k8s.io/priority": "0",
+                    "jobset.sigs.k8s.io/replicatedjob-name": "master",
+                    "jobset.sigs.k8s.io/replicatedjob-replicas": "1",
+                    "jobset.sigs.k8s.io/restart-attempt": "0",
+                    "kueue.x-k8s.io/cluster-queue-name": "training",
+                    "kueue.x-k8s.io/local-queue-name": "training",
+                    "kueue.x-k8s.io/podset": "master"
+                },
+                "name": "roles-master-0-0-rs7md",
+                "namespace": "default",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "roles-master-0",
+                        "uid": "75718c09-bbdf-4d06-918f-ebefcb5ea67d"
+                    }
+                ],
+                "resourceVersion": "2169",
+                "uid": "6a706b20-2c3b-487a-9703-53c94c671f9b"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "env": [
+                            {
+                                "name": "JOB_COMPLETION_INDEX",
+                                "valueFrom": {
+                                    "fieldRef": {
+                                        "apiVersion": "v1",
+                                        "fieldPath": "metadata.labels['batch.kubernetes.io/job-completion-index']"
+                                    }
+                                }
+                            }
+                        ],
+                        "image": "registry.k8s.io/pause:3.10",
+                        "imagePullPolicy": "IfNotPresent",
+                        "name": "task",
+                        "resources": {
+                            "requests": {
+                                "cpu": "1400m"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-22qfr",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "hostname": "roles-master-0-0",
+                "nodeSelector": {
+                    "demo.example.com/pool": "training",
+                    "kubernetes.io/hostname": "jsracks-1224-worker"
+                },
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "schedulingGroup": {
+                    "podGroupName": "roles-0bf78cd457"
+                },
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "subdomain": "roles",
+                "terminationGracePeriodSeconds": 1,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-22qfr",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-24T03:45:31Z",
+                        "message": "pod group is unschedulable, pod group is unschedulable, 0/2 placements are available, first placement status: minCount (4) cannot be satisfied: 1 scheduled, 2 remaining, pod group preemption: No preemption victims found for incoming preemptor",
+                        "observedGeneration": 2,
+                        "reason": "Unschedulable",
+                        "status": "False",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "phase": "Pending",
+                "qosClass": "Burstable"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "batch.kubernetes.io/job-completion-index": "1",
+                    "jobset.sigs.k8s.io/global-replicas": "2",
+                    "jobset.sigs.k8s.io/group-name": "default",
+                    "jobset.sigs.k8s.io/group-replicas": "2",
+                    "jobset.sigs.k8s.io/job-global-index": "0",
+                    "jobset.sigs.k8s.io/job-group-index": "0",
+                    "jobset.sigs.k8s.io/job-index": "0",
+                    "jobset.sigs.k8s.io/job-key": "7e1c096796d9e862b5558c498f1ca49d4b93fb87",
+                    "jobset.sigs.k8s.io/jobset-name": "roles",
+                    "jobset.sigs.k8s.io/jobset-uid": "23cc2acc-482b-4b36-9cbb-66aea2618913",
+                    "jobset.sigs.k8s.io/replicatedjob-name": "master",
+                    "jobset.sigs.k8s.io/replicatedjob-replicas": "1",
+                    "jobset.sigs.k8s.io/restart-attempt": "0",
+                    "kueue.x-k8s.io/podset-required-topology": "topology.kubernetes.io/rack",
+                    "kueue.x-k8s.io/workload": "jobset-roles-b0146"
+                },
+                "creationTimestamp": "2026-12-24T03:45:31Z",
+                "finalizers": [
+                    "batch.kubernetes.io/job-tracking"
+                ],
+                "generateName": "roles-master-0-1-",
+                "generation": 2,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "75718c09-bbdf-4d06-918f-ebefcb5ea67d",
+                    "batch.kubernetes.io/job-completion-index": "1",
+                    "batch.kubernetes.io/job-name": "roles-master-0",
+                    "controller-uid": "75718c09-bbdf-4d06-918f-ebefcb5ea67d",
+                    "job-name": "roles-master-0",
+                    "jobset.sigs.k8s.io/global-replicas": "2",
+                    "jobset.sigs.k8s.io/group-name": "default",
+                    "jobset.sigs.k8s.io/group-replicas": "2",
+                    "jobset.sigs.k8s.io/job-global-index": "0",
+                    "jobset.sigs.k8s.io/job-group-index": "0",
+                    "jobset.sigs.k8s.io/job-index": "0",
+                    "jobset.sigs.k8s.io/job-key": "7e1c096796d9e862b5558c498f1ca49d4b93fb87",
+                    "jobset.sigs.k8s.io/jobset-name": "roles",
+                    "jobset.sigs.k8s.io/jobset-uid": "23cc2acc-482b-4b36-9cbb-66aea2618913",
+                    "jobset.sigs.k8s.io/priority": "0",
+                    "jobset.sigs.k8s.io/replicatedjob-name": "master",
+                    "jobset.sigs.k8s.io/replicatedjob-replicas": "1",
+                    "jobset.sigs.k8s.io/restart-attempt": "0",
+                    "kueue.x-k8s.io/cluster-queue-name": "training",
+                    "kueue.x-k8s.io/local-queue-name": "training",
+                    "kueue.x-k8s.io/podset": "master"
+                },
+                "name": "roles-master-0-1-c6r79",
+                "namespace": "default",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "roles-master-0",
+                        "uid": "75718c09-bbdf-4d06-918f-ebefcb5ea67d"
+                    }
+                ],
+                "resourceVersion": "2173",
+                "uid": "d0f7b2c0-057a-47de-97e1-c40c97fd4640"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "env": [
+                            {
+                                "name": "JOB_COMPLETION_INDEX",
+                                "valueFrom": {
+                                    "fieldRef": {
+                                        "apiVersion": "v1",
+                                        "fieldPath": "metadata.labels['batch.kubernetes.io/job-completion-index']"
+                                    }
+                                }
+                            }
+                        ],
+                        "image": "registry.k8s.io/pause:3.10",
+                        "imagePullPolicy": "IfNotPresent",
+                        "name": "task",
+                        "resources": {
+                            "requests": {
+                                "cpu": "1400m"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-jh4vc",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "hostname": "roles-master-0-1",
+                "nodeSelector": {
+                    "demo.example.com/pool": "training",
+                    "kubernetes.io/hostname": "jsracks-1224-worker"
+                },
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "schedulingGroup": {
+                    "podGroupName": "roles-0bf78cd457"
+                },
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "subdomain": "roles",
+                "terminationGracePeriodSeconds": 1,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-jh4vc",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-24T03:45:31Z",
+                        "message": "pod group is unschedulable, 0/2 placements are available, first placement status: minCount (4) cannot be satisfied: 1 scheduled, 2 remaining",
+                        "observedGeneration": 2,
+                        "reason": "Unschedulable",
+                        "status": "False",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "phase": "Pending",
+                "qosClass": "Burstable"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "batch.kubernetes.io/job-completion-index": "0",
+                    "jobset.sigs.k8s.io/global-replicas": "2",
+                    "jobset.sigs.k8s.io/group-name": "default",
+                    "jobset.sigs.k8s.io/group-replicas": "2",
+                    "jobset.sigs.k8s.io/job-global-index": "1",
+                    "jobset.sigs.k8s.io/job-group-index": "1",
+                    "jobset.sigs.k8s.io/job-index": "0",
+                    "jobset.sigs.k8s.io/job-key": "5f6caeb6ae4a3e4d7b7268d91294db35b07fb1e7",
+                    "jobset.sigs.k8s.io/jobset-name": "roles",
+                    "jobset.sigs.k8s.io/jobset-uid": "23cc2acc-482b-4b36-9cbb-66aea2618913",
+                    "jobset.sigs.k8s.io/replicatedjob-name": "worker",
+                    "jobset.sigs.k8s.io/replicatedjob-replicas": "1",
+                    "jobset.sigs.k8s.io/restart-attempt": "0",
+                    "kueue.x-k8s.io/podset-required-topology": "topology.kubernetes.io/rack",
+                    "kueue.x-k8s.io/workload": "jobset-roles-b0146"
+                },
+                "creationTimestamp": "2026-12-24T03:45:31Z",
+                "finalizers": [
+                    "batch.kubernetes.io/job-tracking"
+                ],
+                "generateName": "roles-worker-0-0-",
+                "generation": 2,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "a5fbfd93-0140-43c5-8fd8-7597a5d5ef5d",
+                    "batch.kubernetes.io/job-completion-index": "0",
+                    "batch.kubernetes.io/job-name": "roles-worker-0",
+                    "controller-uid": "a5fbfd93-0140-43c5-8fd8-7597a5d5ef5d",
+                    "job-name": "roles-worker-0",
+                    "jobset.sigs.k8s.io/global-replicas": "2",
+                    "jobset.sigs.k8s.io/group-name": "default",
+                    "jobset.sigs.k8s.io/group-replicas": "2",
+                    "jobset.sigs.k8s.io/job-global-index": "1",
+                    "jobset.sigs.k8s.io/job-group-index": "1",
+                    "jobset.sigs.k8s.io/job-index": "0",
+                    "jobset.sigs.k8s.io/job-key": "5f6caeb6ae4a3e4d7b7268d91294db35b07fb1e7",
+                    "jobset.sigs.k8s.io/jobset-name": "roles",
+                    "jobset.sigs.k8s.io/jobset-uid": "23cc2acc-482b-4b36-9cbb-66aea2618913",
+                    "jobset.sigs.k8s.io/priority": "0",
+                    "jobset.sigs.k8s.io/replicatedjob-name": "worker",
+                    "jobset.sigs.k8s.io/replicatedjob-replicas": "1",
+                    "jobset.sigs.k8s.io/restart-attempt": "0",
+                    "kueue.x-k8s.io/cluster-queue-name": "training",
+                    "kueue.x-k8s.io/local-queue-name": "training",
+                    "kueue.x-k8s.io/podset": "worker"
+                },
+                "name": "roles-worker-0-0-c9c5s",
+                "namespace": "default",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "roles-worker-0",
+                        "uid": "a5fbfd93-0140-43c5-8fd8-7597a5d5ef5d"
+                    }
+                ],
+                "resourceVersion": "2171",
+                "uid": "db80cbc2-2fd8-420f-a167-68f6bb44035f"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "env": [
+                            {
+                                "name": "JOB_COMPLETION_INDEX",
+                                "valueFrom": {
+                                    "fieldRef": {
+                                        "apiVersion": "v1",
+                                        "fieldPath": "metadata.labels['batch.kubernetes.io/job-completion-index']"
+                                    }
+                                }
+                            }
+                        ],
+                        "image": "registry.k8s.io/pause:3.10",
+                        "imagePullPolicy": "IfNotPresent",
+                        "name": "task",
+                        "resources": {
+                            "requests": {
+                                "cpu": "1400m"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-989ts",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "hostname": "roles-worker-0-0",
+                "nodeSelector": {
+                    "demo.example.com/pool": "training",
+                    "kubernetes.io/hostname": "jsracks-1224-worker2"
+                },
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "schedulingGroup": {
+                    "podGroupName": "roles-0bf78cd457"
+                },
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "subdomain": "roles",
+                "terminationGracePeriodSeconds": 1,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-989ts",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-24T03:45:31Z",
+                        "message": "0/1 nodes are available: 1 node(s) didn't match Pod's node affinity/selector.",
+                        "observedGeneration": 2,
+                        "reason": "Unschedulable",
+                        "status": "False",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "phase": "Pending",
+                "qosClass": "Burstable"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "batch.kubernetes.io/job-completion-index": "1",
+                    "jobset.sigs.k8s.io/global-replicas": "2",
+                    "jobset.sigs.k8s.io/group-name": "default",
+                    "jobset.sigs.k8s.io/group-replicas": "2",
+                    "jobset.sigs.k8s.io/job-global-index": "1",
+                    "jobset.sigs.k8s.io/job-group-index": "1",
+                    "jobset.sigs.k8s.io/job-index": "0",
+                    "jobset.sigs.k8s.io/job-key": "5f6caeb6ae4a3e4d7b7268d91294db35b07fb1e7",
+                    "jobset.sigs.k8s.io/jobset-name": "roles",
+                    "jobset.sigs.k8s.io/jobset-uid": "23cc2acc-482b-4b36-9cbb-66aea2618913",
+                    "jobset.sigs.k8s.io/replicatedjob-name": "worker",
+                    "jobset.sigs.k8s.io/replicatedjob-replicas": "1",
+                    "jobset.sigs.k8s.io/restart-attempt": "0",
+                    "kueue.x-k8s.io/podset-required-topology": "topology.kubernetes.io/rack",
+                    "kueue.x-k8s.io/workload": "jobset-roles-b0146"
+                },
+                "creationTimestamp": "2026-12-24T03:45:31Z",
+                "finalizers": [
+                    "batch.kubernetes.io/job-tracking"
+                ],
+                "generateName": "roles-worker-0-1-",
+                "generation": 2,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "a5fbfd93-0140-43c5-8fd8-7597a5d5ef5d",
+                    "batch.kubernetes.io/job-completion-index": "1",
+                    "batch.kubernetes.io/job-name": "roles-worker-0",
+                    "controller-uid": "a5fbfd93-0140-43c5-8fd8-7597a5d5ef5d",
+                    "job-name": "roles-worker-0",
+                    "jobset.sigs.k8s.io/global-replicas": "2",
+                    "jobset.sigs.k8s.io/group-name": "default",
+                    "jobset.sigs.k8s.io/group-replicas": "2",
+                    "jobset.sigs.k8s.io/job-global-index": "1",
+                    "jobset.sigs.k8s.io/job-group-index": "1",
+                    "jobset.sigs.k8s.io/job-index": "0",
+                    "jobset.sigs.k8s.io/job-key": "5f6caeb6ae4a3e4d7b7268d91294db35b07fb1e7",
+                    "jobset.sigs.k8s.io/jobset-name": "roles",
+                    "jobset.sigs.k8s.io/jobset-uid": "23cc2acc-482b-4b36-9cbb-66aea2618913",
+                    "jobset.sigs.k8s.io/priority": "0",
+                    "jobset.sigs.k8s.io/replicatedjob-name": "worker",
+                    "jobset.sigs.k8s.io/replicatedjob-replicas": "1",
+                    "jobset.sigs.k8s.io/restart-attempt": "0",
+                    "kueue.x-k8s.io/cluster-queue-name": "training",
+                    "kueue.x-k8s.io/local-queue-name": "training",
+                    "kueue.x-k8s.io/podset": "worker"
+                },
+                "name": "roles-worker-0-1-4mzbq",
+                "namespace": "default",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "roles-worker-0",
+                        "uid": "a5fbfd93-0140-43c5-8fd8-7597a5d5ef5d"
+                    }
+                ],
+                "resourceVersion": "2175",
+                "uid": "47f72d03-19b0-4756-ba8d-60ded36c1f45"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "env": [
+                            {
+                                "name": "JOB_COMPLETION_INDEX",
+                                "valueFrom": {
+                                    "fieldRef": {
+                                        "apiVersion": "v1",
+                                        "fieldPath": "metadata.labels['batch.kubernetes.io/job-completion-index']"
+                                    }
+                                }
+                            }
+                        ],
+                        "image": "registry.k8s.io/pause:3.10",
+                        "imagePullPolicy": "IfNotPresent",
+                        "name": "task",
+                        "resources": {
+                            "requests": {
+                                "cpu": "1400m"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-smkh2",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "hostname": "roles-worker-0-1",
+                "nodeSelector": {
+                    "demo.example.com/pool": "training",
+                    "kubernetes.io/hostname": "jsracks-1224-worker2"
+                },
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "schedulingGroup": {
+                    "podGroupName": "roles-0bf78cd457"
+                },
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "subdomain": "roles",
+                "terminationGracePeriodSeconds": 1,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-smkh2",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-24T03:45:31Z",
+                        "message": "pod group is unschedulable, 0/2 placements are available, first placement status: minCount (4) cannot be satisfied: 1 scheduled, 2 remaining",
+                        "observedGeneration": 2,
+                        "reason": "Unschedulable",
+                        "status": "False",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "phase": "Pending",
+                "qosClass": "Burstable"
+            }
+        },
+        {
+            "apiVersion": "kueue.x-k8s.io/v1beta2",
+            "kind": "ClusterQueue",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"kueue.x-k8s.io/v1beta2\",\"kind\":\"ClusterQueue\",\"metadata\":{\"annotations\":{},\"name\":\"training\"},\"spec\":{\"namespaceSelector\":{},\"resourceGroups\":[{\"coveredResources\":[\"cpu\"],\"flavors\":[{\"name\":\"standard\",\"resources\":[{\"name\":\"cpu\",\"nominalQuota\":\"5600m\"}]}]}]}}\n"
+                },
+                "creationTimestamp": "2026-12-24T03:44:25Z",
+                "finalizers": [
+                    "kueue.x-k8s.io/resource-in-use"
+                ],
+                "generation": 1,
+                "name": "training",
+                "resourceVersion": "2207",
+                "uid": "517e9857-6da5-45a8-a1d6-c57fb02c54a7"
+            },
+            "spec": {
+                "flavorFungibility": {
+                    "whenCanBorrow": "MayStopSearch",
+                    "whenCanPreempt": "TryNextFlavor"
+                },
+                "namespaceSelector": {},
+                "preemption": {
+                    "borrowWithinCohort": {
+                        "policy": "Never"
+                    },
+                    "reclaimWithinCohort": "Never",
+                    "withinClusterQueue": "Never"
+                },
+                "queueingStrategy": "BestEffortFIFO",
+                "resourceGroups": [
+                    {
+                        "coveredResources": [
+                            "cpu"
+                        ],
+                        "flavors": [
+                            {
+                                "name": "standard",
+                                "resources": [
+                                    {
+                                        "name": "cpu",
+                                        "nominalQuota": "5600m"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "stopPolicy": "None"
+            },
+            "status": {
+                "admittedWorkloads": 1,
+                "conditions": [
+                    {
+                        "lastTransitionTime": "2026-12-24T03:44:25Z",
+                        "message": "Can admit new workloads",
+                        "observedGeneration": 1,
+                        "reason": "Ready",
+                        "status": "True",
+                        "type": "Active"
+                    }
+                ],
+                "flavorsReservation": [
+                    {
+                        "name": "standard",
+                        "resources": [
+                            {
+                                "borrowed": "0",
+                                "name": "cpu",
+                                "total": "5600m"
+                            }
+                        ]
+                    }
+                ],
+                "flavorsUsage": [
+                    {
+                        "name": "standard",
+                        "resources": [
+                            {
+                                "borrowed": "0",
+                                "name": "cpu",
+                                "total": "5600m"
+                            }
+                        ]
+                    }
+                ],
+                "pendingWorkloads": 1,
+                "reservingWorkloads": 1
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

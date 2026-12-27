@@ -1,0 +1,250 @@
+[
+ {
+  "apiVersion": "v1",
+  "count": 4,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T09:09:58Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "kind": "Pod",
+   "name": "demo-worker-0-0-v8t2t",
+   "namespace": "default",
+   "resourceVersion": "8769",
+   "uid": "dcfaa336-3bfc-4922-a13b-3e473ec88df7"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T09:10:08Z",
+  "message": "pod group is unschedulable, pod group is unschedulable, 0/2 placements are available, first placement status: minCount (4) cannot be satisfied: 2 scheduled, 1 remaining, pod group preemption: No preemption victims found for incoming preemptor",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T09:09:58Z",
+   "name": "demo-worker-0-0-v8t2t.18f474184dbbd24b",
+   "namespace": "default",
+   "resourceVersion": "8826",
+   "uid": "b82bfa0c-550f-4df2-a677-6b3ab858e3b2"
+  },
+  "reason": "FailedScheduling",
+  "reportingComponent": "default-scheduler",
+  "reportingInstance": "",
+  "source": {
+   "component": "default-scheduler"
+  },
+  "type": "Warning"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 4,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T09:09:58Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "kind": "Pod",
+   "name": "demo-worker-0-1-6w4ks",
+   "namespace": "default",
+   "resourceVersion": "8771",
+   "uid": "1d0d5465-0616-4cd5-b292-93f10d764f7b"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T09:10:08Z",
+  "message": "pod group is unschedulable, pod group is unschedulable, 0/2 placements are available, first placement status: minCount (4) cannot be satisfied: 2 scheduled, 1 remaining, pod group preemption: No preemption victims found for incoming preemptor",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T09:09:58Z",
+   "name": "demo-worker-0-1-6w4ks.18f474184df68c2c",
+   "namespace": "default",
+   "resourceVersion": "8827",
+   "uid": "5d5ddfe8-3b3f-4974-af31-9ae38d95b7f7"
+  },
+  "reason": "FailedScheduling",
+  "reportingComponent": "default-scheduler",
+  "reportingInstance": "",
+  "source": {
+   "component": "default-scheduler"
+  },
+  "type": "Warning"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 4,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T09:09:58Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "kind": "Pod",
+   "name": "demo-worker-0-2-2c2f6",
+   "namespace": "default",
+   "resourceVersion": "8772",
+   "uid": "719793b0-5f6e-425c-a407-9812dd384f36"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T09:10:08Z",
+  "message": "0/2 nodes are available: 1 Insufficient cpu, 1 node(s) didn't match Pod's node affinity/selector.",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T09:09:58Z",
+   "name": "demo-worker-0-2-2c2f6.18f474184e2c0d9d",
+   "namespace": "default",
+   "resourceVersion": "8828",
+   "uid": "81a545e1-6a70-45c2-84a8-78ccf578495c"
+  },
+  "reason": "FailedScheduling",
+  "reportingComponent": "default-scheduler",
+  "reportingInstance": "",
+  "source": {
+   "component": "default-scheduler"
+  },
+  "type": "Warning"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 4,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T09:09:58Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "kind": "Pod",
+   "name": "demo-worker-0-3-c4mn4",
+   "namespace": "default",
+   "resourceVersion": "8775",
+   "uid": "001d643b-f4af-4d0c-80cc-40d9766c0636"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T09:10:08Z",
+  "message": "pod group is unschedulable, 0/2 placements are available, first placement status: minCount (4) cannot be satisfied: 2 scheduled, 1 remaining",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T09:09:58Z",
+   "name": "demo-worker-0-3-c4mn4.18f474184e60c014",
+   "namespace": "default",
+   "resourceVersion": "8829",
+   "uid": "147415b8-ffd9-44ad-9e27-eaa20bc69066"
+  },
+  "reason": "FailedScheduling",
+  "reportingComponent": "default-scheduler",
+  "reportingInstance": "",
+  "source": {
+   "component": "default-scheduler"
+  },
+  "type": "Warning"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T09:09:58Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "demo-worker-0",
+   "namespace": "default",
+   "resourceVersion": "8767",
+   "uid": "a6830f7e-c30c-45e0-a61f-280e963e159b"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T09:09:58Z",
+  "message": "Created pod: demo-worker-0-0-v8t2t",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T09:09:58Z",
+   "name": "demo-worker-0.18f474184cf9d7b0",
+   "namespace": "default",
+   "resourceVersion": "8770",
+   "uid": "cfb2ba39-e841-4103-ad69-40076b570f40"
+  },
+  "reason": "SuccessfulCreate",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T09:09:58Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "demo-worker-0",
+   "namespace": "default",
+   "resourceVersion": "8767",
+   "uid": "a6830f7e-c30c-45e0-a61f-280e963e159b"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T09:09:58Z",
+  "message": "Created pod: demo-worker-0-1-6w4ks",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T09:09:58Z",
+   "name": "demo-worker-0.18f474184d43b3bd",
+   "namespace": "default",
+   "resourceVersion": "8773",
+   "uid": "5ef87d64-d34e-4a36-b429-415392b4b423"
+  },
+  "reason": "SuccessfulCreate",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T09:09:58Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "demo-worker-0",
+   "namespace": "default",
+   "resourceVersion": "8767",
+   "uid": "a6830f7e-c30c-45e0-a61f-280e963e159b"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T09:09:58Z",
+  "message": "Created pod: demo-worker-0-2-2c2f6",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T09:09:58Z",
+   "name": "demo-worker-0.18f474184d68a325",
+   "namespace": "default",
+   "resourceVersion": "8774",
+   "uid": "ec0311f4-17d7-4561-9573-ed3ed8abb80c"
+  },
+  "reason": "SuccessfulCreate",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T09:09:58Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "demo-worker-0",
+   "namespace": "default",
+   "resourceVersion": "8767",
+   "uid": "a6830f7e-c30c-45e0-a61f-280e963e159b"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T09:09:58Z",
+  "message": "Created pod: demo-worker-0-3-c4mn4",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T09:09:58Z",
+   "name": "demo-worker-0.18f474184da1c6e6",
+   "namespace": "default",
+   "resourceVersion": "8776",
+   "uid": "e2e3bc84-d94a-4edc-98a8-1097b59a2e4d"
+  },
+  "reason": "SuccessfulCreate",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ }
+]

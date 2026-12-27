@@ -1,0 +1,14 @@
+NAME                          STATUS   ROLES           AGE   VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                       KERNEL-VERSION              CONTAINER-RUNTIME
+jsfollow-1225-control-plane   Ready    control-plane   56s   v1.37.0   172.18.0.7    <none>        Debian GNU/Linux 13 (trixie)   6.8.0-117-generic (arm64)   containerd://2.3.4
+jsfollow-1225-worker          Ready    <none>          42s   v1.37.0   172.18.0.4    <none>        Debian GNU/Linux 13 (trixie)   6.8.0-117-generic (arm64)   containerd://2.3.4
+jsfollow-1225-worker2         Ready    <none>          42s   v1.37.0   172.18.0.5    <none>        Debian GNU/Linux 13 (trixie)   6.8.0-117-generic (arm64)   containerd://2.3.4
+jsfollow-1225-worker3         Ready    <none>          42s   v1.37.0   172.18.0.8    <none>        Debian GNU/Linux 13 (trixie)   6.8.0-117-generic (arm64)   containerd://2.3.4
+jsfollow-1225-worker4         Ready    <none>          42s   v1.37.0   172.18.0.6    <none>        Debian GNU/Linux 13 (trixie)   6.8.0-117-generic (arm64)   containerd://2.3.4
+NAME                        IMAGES
+jobset-controller-manager   registry.k8s.io/jobset/jobset:v0.13.1
+coredns                     registry.k8s.io/coredns/coredns:v1.14.6
+kueue-controller-manager    registry.k8s.io/kueue/kueue:v0.21.2
+local-path-provisioner      docker.io/kindest/local-path-provisioner:v20260820-69b56db7
+  JobSetWorkloadAwareSchedulingAPI: true
+  ElasticJobSet: true
+--feature-gates=DRAWorkloadResourceClaims=true,GenericWorkload=true,TopologyAwareWorkloadScheduling=true,WorkloadWithJob=true

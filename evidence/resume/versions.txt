@@ -1,0 +1,3 @@
+NAME                          STATUS   ROLES           AGE   VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                       KERNEL-VERSION              CONTAINER-RUNTIME
+jsresume-1225-control-plane   Ready    control-plane   36s   v1.37.0   172.18.0.4    <none>        Debian GNU/Linux 13 (trixie)   6.8.0-117-generic (arm64)   containerd://2.3.4
+  JobSetWorkloadAwareSchedulingAPI: true

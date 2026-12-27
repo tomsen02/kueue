@@ -1,0 +1,90 @@
+{
+    "apiVersion": "kueue.x-k8s.io/v1beta2",
+    "kind": "ClusterQueue",
+    "metadata": {
+        "annotations": {
+            "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"kueue.x-k8s.io/v1beta2\",\"kind\":\"ClusterQueue\",\"metadata\":{\"annotations\":{},\"name\":\"swap\"},\"spec\":{\"namespaceSelector\":{},\"resourceGroups\":[{\"coveredResources\":[\"cpu\"],\"flavors\":[{\"name\":\"swaprf\",\"resources\":[{\"name\":\"cpu\",\"nominalQuota\":\"6000m\"}]}]}]}}\n"
+        },
+        "creationTimestamp": "2026-12-27T12:17:20Z",
+        "finalizers": [
+            "kueue.x-k8s.io/resource-in-use"
+        ],
+        "generation": 1,
+        "name": "swap",
+        "resourceVersion": "3469",
+        "uid": "7155173c-3619-4312-a3ea-f2c6ef685751"
+    },
+    "spec": {
+        "flavorFungibility": {
+            "whenCanBorrow": "MayStopSearch",
+            "whenCanPreempt": "TryNextFlavor"
+        },
+        "namespaceSelector": {},
+        "preemption": {
+            "borrowWithinCohort": {
+                "policy": "Never"
+            },
+            "reclaimWithinCohort": "Never",
+            "withinClusterQueue": "Never"
+        },
+        "queueingStrategy": "BestEffortFIFO",
+        "resourceGroups": [
+            {
+                "coveredResources": [
+                    "cpu"
+                ],
+                "flavors": [
+                    {
+                        "name": "swaprf",
+                        "resources": [
+                            {
+                                "name": "cpu",
+                                "nominalQuota": "6"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "stopPolicy": "None"
+    },
+    "status": {
+        "admittedWorkloads": 0,
+        "conditions": [
+            {
+                "lastTransitionTime": "2026-12-27T12:17:20Z",
+                "message": "Can admit new workloads",
+                "observedGeneration": 1,
+                "reason": "Ready",
+                "status": "True",
+                "type": "Active"
+            }
+        ],
+        "flavorsReservation": [
+            {
+                "name": "swaprf",
+                "resources": [
+                    {
+                        "borrowed": "0",
+                        "name": "cpu",
+                        "total": "0"
+                    }
+                ]
+            }
+        ],
+        "flavorsUsage": [
+            {
+                "name": "swaprf",
+                "resources": [
+                    {
+                        "borrowed": "0",
+                        "name": "cpu",
+                        "total": "0"
+                    }
+                ]
+            }
+        ],
+        "pendingWorkloads": 0,
+        "reservingWorkloads": 0
+    }
+}

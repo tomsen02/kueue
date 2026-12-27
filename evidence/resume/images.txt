@@ -1,0 +1,5 @@
+NAME                        IMAGES
+jobset-controller-manager   registry.k8s.io/jobset/jobset:v0.13.1
+coredns                     registry.k8s.io/coredns/coredns:v1.14.6
+kueue-controller-manager    registry.k8s.io/kueue/kueue:v0.21.2
+local-path-provisioner      docker.io/kindest/local-path-provisioner:v20260820-69b56db7

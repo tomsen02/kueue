@@ -1,0 +1,652 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "kueue.x-k8s.io/v1beta2",
+            "kind": "Workload",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:38Z",
+                "finalizers": [
+                    "kueue.x-k8s.io/resource-in-use"
+                ],
+                "generation": 1,
+                "labels": {
+                    "kueue.x-k8s.io/job-uid": "7e3d3838-9049-428e-8a56-00467c0d84ac"
+                },
+                "name": "job-waiter-49415",
+                "namespace": "default",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "waiter",
+                        "uid": "7e3d3838-9049-428e-8a56-00467c0d84ac"
+                    }
+                ],
+                "resourceVersion": "1498",
+                "uid": "62c90a16-6c3e-4421-a3a7-7fee1059bc14"
+            },
+            "spec": {
+                "active": true,
+                "podSets": [
+                    {
+                        "count": 1,
+                        "name": "main",
+                        "template": {
+                            "metadata": {
+                                "labels": {
+                                    "batch.kubernetes.io/job-name": "waiter"
+                                }
+                            },
+                            "spec": {
+                                "containers": [
+                                    {
+                                        "image": "registry.k8s.io/pause:3.10",
+                                        "imagePullPolicy": "IfNotPresent",
+                                        "name": "waiter",
+                                        "resources": {
+                                            "requests": {
+                                                "cpu": "100m"
+                                            }
+                                        },
+                                        "terminationMessagePath": "/dev/termination-log",
+                                        "terminationMessagePolicy": "File"
+                                    }
+                                ],
+                                "dnsPolicy": "ClusterFirst",
+                                "restartPolicy": "Never",
+                                "schedulerName": "default-scheduler",
+                                "securityContext": {},
+                                "terminationGracePeriodSeconds": 1
+                            }
+                        },
+                        "topologyRequest": {
+                            "podIndexLabel": "batch.kubernetes.io/job-completion-index"
+                        }
+                    }
+                ],
+                "priority": 0,
+                "queueName": "training"
+            },
+            "status": {
+                "admission": {
+                    "clusterQueue": "training",
+                    "podSetAssignments": [
+                        {
+                            "count": 1,
+                            "flavors": {
+                                "cpu": "standard"
+                            },
+                            "name": "main",
+                            "resourceUsage": {
+                                "cpu": "100m"
+                            },
+                            "topologyAssignment": {
+                                "levels": [
+                                    "kubernetes.io/hostname"
+                                ],
+                                "slices": [
+                                    {
+                                        "domainCount": 1,
+                                        "podCounts": {
+                                            "universal": 1
+                                        },
+                                        "valuesPerLevel": [
+                                            {
+                                                "universal": "jsracks-1224-worker"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                },
+                "conditions": [
+                    {
+                        "lastTransitionTime": "2026-12-24T03:44:52Z",
+                        "message": "Quota reserved in ClusterQueue training",
+                        "observedGeneration": 1,
+                        "reason": "QuotaReserved",
+                        "status": "True",
+                        "type": "QuotaReserved"
+                    },
+                    {
+                        "lastTransitionTime": "2026-12-24T03:44:52Z",
+                        "message": "The workload is admitted",
+                        "observedGeneration": 1,
+                        "reason": "Admitted",
+                        "status": "True",
+                        "type": "Admitted"
+                    },
+                    {
+                        "lastTransitionTime": "2026-12-24T03:44:54Z",
+                        "message": "All pods reached readiness and the workload is running",
+                        "observedGeneration": 1,
+                        "reason": "Started",
+                        "status": "True",
+                        "type": "PodsReady"
+                    }
+                ]
+            }
+        },
+        {
+            "apiVersion": "scheduling.k8s.io/v1beta1",
+            "kind": "Workload",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:38Z",
+                "name": "waiter-779c8fcf67",
+                "namespace": "default",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "waiter",
+                        "uid": "7e3d3838-9049-428e-8a56-00467c0d84ac"
+                    }
+                ],
+                "resourceVersion": "1391",
+                "uid": "37b04936-7444-4457-a388-21a39f74823b"
+            },
+            "spec": {
+                "controllerRef": {
+                    "apiGroup": "batch",
+                    "kind": "Job",
+                    "name": "waiter"
+                },
+                "podGroupTemplates": [
+                    {
+                        "name": "waiter-pgt-0",
+                        "schedulingConstraints": null,
+                        "schedulingPolicy": {
+                            "basic": {}
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "apiVersion": "scheduling.k8s.io/v1beta1",
+            "kind": "PodGroup",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:38Z",
+                "finalizers": [
+                    "scheduling.k8s.io/podgroup-protection"
+                ],
+                "name": "waiter-779c8fcf67-waiter-pgt-0-5cb6748fbf",
+                "namespace": "default",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "waiter",
+                        "uid": "7e3d3838-9049-428e-8a56-00467c0d84ac"
+                    },
+                    {
+                        "apiVersion": "scheduling.k8s.io/v1beta1",
+                        "kind": "Workload",
+                        "name": "waiter-779c8fcf67",
+                        "uid": "37b04936-7444-4457-a388-21a39f74823b"
+                    }
+                ],
+                "resourceVersion": "1486",
+                "uid": "b2f5e90f-5a17-4e0d-a100-a9c5e2ae68e4"
+            },
+            "spec": {
+                "disruptionMode": {
+                    "single": {}
+                },
+                "priority": 0,
+                "schedulingPolicy": {
+                    "basic": {}
+                },
+                "workloadRef": {
+                    "templateName": "waiter-pgt-0",
+                    "workloadName": "waiter-779c8fcf67"
+                }
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastTransitionTime": "2026-12-24T03:44:53Z",
+                        "message": "",
+                        "reason": "Scheduled",
+                        "status": "True",
+                        "type": "PodGroupInitiallyScheduled"
+                    }
+                ]
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:38Z",
+                "generation": 2,
+                "labels": {
+                    "kueue.x-k8s.io/queue-name": "training"
+                },
+                "name": "waiter",
+                "namespace": "default",
+                "resourceVersion": "1497",
+                "uid": "7e3d3838-9049-428e-8a56-00467c0d84ac"
+            },
+            "spec": {
+                "backoffLimit": 6,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "7e3d3838-9049-428e-8a56-00467c0d84ac"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "kueue.x-k8s.io/podset-unconstrained-topology": "true",
+                            "kueue.x-k8s.io/workload": "job-waiter-49415"
+                        },
+                        "labels": {
+                            "batch.kubernetes.io/controller-uid": "7e3d3838-9049-428e-8a56-00467c0d84ac",
+                            "batch.kubernetes.io/job-name": "waiter",
+                            "controller-uid": "7e3d3838-9049-428e-8a56-00467c0d84ac",
+                            "job-name": "waiter",
+                            "kueue.x-k8s.io/cluster-queue-name": "training",
+                            "kueue.x-k8s.io/local-queue-name": "training",
+                            "kueue.x-k8s.io/podset": "main"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "image": "registry.k8s.io/pause:3.10",
+                                "imagePullPolicy": "IfNotPresent",
+                                "name": "waiter",
+                                "resources": {
+                                    "requests": {
+                                        "cpu": "100m"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "nodeSelector": {
+                            "demo.example.com/pool": "training"
+                        },
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "schedulingGates": [
+                            {
+                                "name": "kueue.x-k8s.io/topology"
+                            }
+                        ],
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 1
+                    }
+                }
+            },
+            "status": {
+                "active": 1,
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-24T03:44:52Z",
+                        "lastTransitionTime": "2026-12-24T03:44:52Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    }
+                ],
+                "ready": 1,
+                "startTime": "2026-12-24T03:44:52Z",
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kueue.x-k8s.io/podset-unconstrained-topology": "true",
+                    "kueue.x-k8s.io/workload": "job-waiter-49415"
+                },
+                "creationTimestamp": "2026-12-24T03:44:52Z",
+                "finalizers": [
+                    "batch.kubernetes.io/job-tracking"
+                ],
+                "generateName": "waiter-",
+                "generation": 2,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "7e3d3838-9049-428e-8a56-00467c0d84ac",
+                    "batch.kubernetes.io/job-name": "waiter",
+                    "controller-uid": "7e3d3838-9049-428e-8a56-00467c0d84ac",
+                    "job-name": "waiter",
+                    "kueue.x-k8s.io/cluster-queue-name": "training",
+                    "kueue.x-k8s.io/local-queue-name": "training",
+                    "kueue.x-k8s.io/podset": "main"
+                },
+                "name": "waiter-ztpch",
+                "namespace": "default",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "waiter",
+                        "uid": "7e3d3838-9049-428e-8a56-00467c0d84ac"
+                    }
+                ],
+                "resourceVersion": "1494",
+                "uid": "952e4905-337d-42e0-b6eb-c604d9cac59e"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "image": "registry.k8s.io/pause:3.10",
+                        "imagePullPolicy": "IfNotPresent",
+                        "name": "waiter",
+                        "resources": {
+                            "requests": {
+                                "cpu": "100m"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-4zqj8",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "jsracks-1224-worker",
+                "nodeSelector": {
+                    "demo.example.com/pool": "training",
+                    "kubernetes.io/hostname": "jsracks-1224-worker"
+                },
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "schedulingGroup": {
+                    "podGroupName": "waiter-779c8fcf67-waiter-pgt-0-5cb6748fbf"
+                },
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 1,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-4zqj8",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "allocatedResources": {
+                    "cpu": "100m"
+                },
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-24T03:44:53Z",
+                        "observedGeneration": 2,
+                        "status": "True",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-24T03:44:53Z",
+                        "observedGeneration": 2,
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-24T03:44:53Z",
+                        "observedGeneration": 2,
+                        "status": "True",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-24T03:44:53Z",
+                        "observedGeneration": 2,
+                        "status": "True",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-24T03:44:53Z",
+                        "observedGeneration": 2,
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "allocatedResources": {
+                            "cpu": "100m"
+                        },
+                        "containerID": "containerd://47c40dc8781f0098dc413c85fce966e70dbdbcc4c364511a78e6402ffa9a55a1",
+                        "image": "registry.k8s.io/pause:3.10",
+                        "imageID": "sha256:afb61768ce381961ca0beff95337601f29dc70ff3ed14e5e4b3e5699057e6aa8",
+                        "lastState": {},
+                        "name": "waiter",
+                        "ready": true,
+                        "resources": {
+                            "requests": {
+                                "cpu": "100m"
+                            }
+                        },
+                        "restartCount": 0,
+                        "started": true,
+                        "state": {
+                            "running": {
+                                "startedAt": "2026-12-24T03:44:53Z"
+                            }
+                        },
+                        "user": {
+                            "linux": {
+                                "gid": 0,
+                                "supplementalGroups": [
+                                    0
+                                ],
+                                "uid": 65535
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-4zqj8",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.18.0.6",
+                "hostIPs": [
+                    {
+                        "ip": "172.18.0.6"
+                    }
+                ],
+                "observedGeneration": 2,
+                "phase": "Running",
+                "podIP": "10.244.1.4",
+                "podIPs": [
+                    {
+                        "ip": "10.244.1.4"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "resources": {
+                    "requests": {
+                        "cpu": "100m"
+                    }
+                },
+                "startTime": "2026-12-24T03:44:53Z"
+            }
+        },
+        {
+            "apiVersion": "kueue.x-k8s.io/v1beta2",
+            "kind": "ClusterQueue",
+            "metadata": {
+                "annotations": {
+                    "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"kueue.x-k8s.io/v1beta2\",\"kind\":\"ClusterQueue\",\"metadata\":{\"annotations\":{},\"name\":\"training\"},\"spec\":{\"namespaceSelector\":{},\"resourceGroups\":[{\"coveredResources\":[\"cpu\"],\"flavors\":[{\"name\":\"standard\",\"resources\":[{\"name\":\"cpu\",\"nominalQuota\":\"5600m\"}]}]}]}}\n"
+                },
+                "creationTimestamp": "2026-12-24T03:44:25Z",
+                "finalizers": [
+                    "kueue.x-k8s.io/resource-in-use"
+                ],
+                "generation": 1,
+                "name": "training",
+                "resourceVersion": "1475",
+                "uid": "517e9857-6da5-45a8-a1d6-c57fb02c54a7"
+            },
+            "spec": {
+                "flavorFungibility": {
+                    "whenCanBorrow": "MayStopSearch",
+                    "whenCanPreempt": "TryNextFlavor"
+                },
+                "namespaceSelector": {},
+                "preemption": {
+                    "borrowWithinCohort": {
+                        "policy": "Never"
+                    },
+                    "reclaimWithinCohort": "Never",
+                    "withinClusterQueue": "Never"
+                },
+                "queueingStrategy": "BestEffortFIFO",
+                "resourceGroups": [
+                    {
+                        "coveredResources": [
+                            "cpu"
+                        ],
+                        "flavors": [
+                            {
+                                "name": "standard",
+                                "resources": [
+                                    {
+                                        "name": "cpu",
+                                        "nominalQuota": "5600m"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "stopPolicy": "None"
+            },
+            "status": {
+                "admittedWorkloads": 1,
+                "conditions": [
+                    {
+                        "lastTransitionTime": "2026-12-24T03:44:25Z",
+                        "message": "Can admit new workloads",
+                        "observedGeneration": 1,
+                        "reason": "Ready",
+                        "status": "True",
+                        "type": "Active"
+                    }
+                ],
+                "flavorsReservation": [
+                    {
+                        "name": "standard",
+                        "resources": [
+                            {
+                                "borrowed": "0",
+                                "name": "cpu",
+                                "total": "100m"
+                            }
+                        ]
+                    }
+                ],
+                "flavorsUsage": [
+                    {
+                        "name": "standard",
+                        "resources": [
+                            {
+                                "borrowed": "0",
+                                "name": "cpu",
+                                "total": "100m"
+                            }
+                        ]
+                    }
+                ],
+                "pendingWorkloads": 0,
+                "reservingWorkloads": 1
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

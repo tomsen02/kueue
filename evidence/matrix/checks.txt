@@ -1,0 +1,28 @@
+reject-dependency The JobSet "demo" is invalid: spec.scheduling: Invalid value: top-level scheduling (spec.scheduling 
+reject-job The JobSet "demo" is invalid: spec.replicatedJobs[0].template.spec.scheduling: Forbidden: cannot be 
+reject-min The JobSet "demo" is invalid: spec.scheduling.replicatedJobs[0].job.schedulingPolicy.gang.minCount: 
+reject-pod The JobSet "demo" is invalid: spec.replicatedJobs[0].template.spec.template.spec.schedulingGroup: Fo
+reject-priority The JobSet "demo" is invalid: spec.replicatedJobs[1].template.spec.template.spec.priorityClassName: 
+partial quota 200m blocks, 400m admits full count despite minCount 2
+scale original Pods retained on up/down = 0/0
+scaleexplicit original Pods retained on up/down = 0/0
+scaleplain original Pods retained on up/down = 2/2
+sequence sequential execution, quota 400m -> 200m, waiter running
+over resize restarts original pods
+no-was resize restarts original pods
+prio-different priority mismatch blocked
+prio-plain priority mismatch blocked
+prio-same 4 Pods running
+prio-without 4 Pods running
+separate ([1, 1, 1, 1], [3], '300m', False)
+role ([4], [3], '300m', True)
+indexed ([4], [4], '400m', True)
+edit ([0], [3], '300m', False)
+swap same Workload and PodGroup, 4 running, 0 pending
+swapdone same Workload and PodGroup, 0 running, 2 pending
+victim-single scheduler preempted 1, child Job failed count 1
+victim-all scheduler preempted 4, child Job failed count 4
+victim-limit scheduler preempted 4, child Job failed count 4
+priority default and explicit priorities blocked
+swap-basic basic replacement runs
+swap-gang same pending Pod runs on other node when minCount changes 2 -> 1

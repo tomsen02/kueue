@@ -1,0 +1,11 @@
+before ExceedsMaxQuota pods 0 running 0 gang 0
+full QuotaReserved pods 4 running 4 gang 1
+high WaitingForQuota pods 0 running 0 gang 0
+after QuotaReserved pods 4 running 4 gang 1
+deactivated Deactivated pods 0 running 0 gang 0
+scarce QuotaReserved pods 4 running 0 gang 1
+wait QuotaReserved pods 4 running 0 gang 1
+freed QuotaReserved pods 4 running 4 gang 1
+recovered QuotaReserved pods 4 running 4 gang 1
+control QuotaReserved pods 4 running 3 gang 0
+PASS

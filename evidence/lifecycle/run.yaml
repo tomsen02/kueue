@@ -1,0 +1,35 @@
+apiVersion: jobset.x-k8s.io/v1alpha2
+kind: JobSet
+metadata:
+  name: demo
+  labels:
+    kueue.x-k8s.io/queue-name: training
+spec:
+  scheduling:
+    schedulingPolicy:
+      gang: {}
+  replicatedJobs:
+  - name: driver
+    replicas: 1
+    template:
+      spec:
+        parallelism: 1
+        completions: 1
+        template: &task
+          spec:
+            terminationGracePeriodSeconds: 1
+            restartPolicy: Never
+            containers:
+            - name: task
+              image: registry.k8s.io/pause:3.10
+              imagePullPolicy: IfNotPresent
+              resources:
+                requests:
+                  cpu: 100m
+  - name: worker
+    replicas: 3
+    template:
+      spec:
+        parallelism: 1
+        completions: 1
+        template: *task

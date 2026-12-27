@@ -1,0 +1,85 @@
+          (2 in total)
+  Namespace                   Name                CPU Requests  CPU Limits  Memory Requests  Memory Limits  Age
+  ---------                   ----                ------------  ----------  ---------------  -------------  ---
+  kube-system                 kindnet-8wj4t       100m (2%)     0 (0%)      50Mi (0%)        0 (0%)         33s
+  kube-system                 kube-proxy-mzsrc    0 (0%)        0 (0%)      0 (0%)           0 (0%)         33s
+Allocated resources:
+  (Total limits may be over 100 percent, i.e., overcommitted.)
+  Resource           Requests   Limits
+  --------           --------   ------
+  cpu                100m (2%)  0 (0%)
+  memory             50Mi (0%)  0 (0%)
+  ephemeral-storage  0 (0%)     0 (0%)
+  hugepages-1Gi      0 (0%)     0 (0%)
+  hugepages-2Mi      0 (0%)     0 (0%)
+  hugepages-32Mi     0 (0%)     0 (0%)
+  hugepages-64Ki     0 (0%)     0 (0%)
+Events:
+  Type    Reason          Age   From             Message
+  ----    ------          ----  ----             -------
+  Normal  RegisteredNode  32s   node-controller  Node wasextra-1227-worker event: Registered Node wasextra-1227-worker in Controller
+  Normal  NodeReady       20s   kubelet          Node wasextra-1227-worker status is now: NodeReady
+          (2 in total)
+  Namespace                   Name                CPU Requests  CPU Limits  Memory Requests  Memory Limits  Age
+  ---------                   ----                ------------  ----------  ---------------  -------------  ---
+  kube-system                 kindnet-m8kqt       100m (2%)     0 (0%)      50Mi (0%)        0 (0%)         33s
+  kube-system                 kube-proxy-lg4wn    0 (0%)        0 (0%)      0 (0%)           0 (0%)         33s
+Allocated resources:
+  (Total limits may be over 100 percent, i.e., overcommitted.)
+  Resource           Requests   Limits
+  --------           --------   ------
+  cpu                100m (2%)  0 (0%)
+  memory             50Mi (0%)  0 (0%)
+  ephemeral-storage  0 (0%)     0 (0%)
+  hugepages-1Gi      0 (0%)     0 (0%)
+  hugepages-2Mi      0 (0%)     0 (0%)
+  hugepages-32Mi     0 (0%)     0 (0%)
+  hugepages-64Ki     0 (0%)     0 (0%)
+Events:
+  Type    Reason          Age   From             Message
+  ----    ------          ----  ----             -------
+  Normal  RegisteredNode  32s   node-controller  Node wasextra-1227-worker2 event: Registered Node wasextra-1227-worker2 in Controller
+  Normal  NodeReady       20s   kubelet          Node wasextra-1227-worker2 status is now: NodeReady
+          (2 in total)
+  Namespace                   Name                CPU Requests  CPU Limits  Memory Requests  Memory Limits  Age
+  ---------                   ----                ------------  ----------  ---------------  -------------  ---
+  kube-system                 kindnet-9qmjr       100m (2%)     0 (0%)      50Mi (0%)        0 (0%)         33s
+  kube-system                 kube-proxy-l5kbc    0 (0%)        0 (0%)      0 (0%)           0 (0%)         33s
+Allocated resources:
+  (Total limits may be over 100 percent, i.e., overcommitted.)
+  Resource           Requests   Limits
+  --------           --------   ------
+  cpu                100m (2%)  0 (0%)
+  memory             50Mi (0%)  0 (0%)
+  ephemeral-storage  0 (0%)     0 (0%)
+  hugepages-1Gi      0 (0%)     0 (0%)
+  hugepages-2Mi      0 (0%)     0 (0%)
+  hugepages-32Mi     0 (0%)     0 (0%)
+  hugepages-64Ki     0 (0%)     0 (0%)
+Events:
+  Type    Reason          Age   From             Message
+  ----    ------          ----  ----             -------
+  Normal  RegisteredNode  32s   node-controller  Node wasextra-1227-worker3 event: Registered Node wasextra-1227-worker3 in Controller
+  Normal  NodeReady       20s   kubelet          Node wasextra-1227-worker3 status is now: NodeReady
+          (2 in total)
+  Namespace                   Name                CPU Requests  CPU Limits  Memory Requests  Memory Limits  Age
+  ---------                   ----                ------------  ----------  ---------------  -------------  ---
+  kube-system                 kindnet-j8979       100m (2%)     0 (0%)      50Mi (0%)        0 (0%)         33s
+  kube-system                 kube-proxy-52dvk    0 (0%)        0 (0%)      0 (0%)           0 (0%)         33s
+Allocated resources:
+  (Total limits may be over 100 percent, i.e., overcommitted.)
+  Resource           Requests   Limits
+  --------           --------   ------
+  cpu                100m (2%)  0 (0%)
+  memory             50Mi (0%)  0 (0%)
+  ephemeral-storage  0 (0%)     0 (0%)
+  hugepages-1Gi      0 (0%)     0 (0%)
+  hugepages-2Mi      0 (0%)     0 (0%)
+  hugepages-32Mi     0 (0%)     0 (0%)
+  hugepages-64Ki     0 (0%)     0 (0%)
+Events:
+  Type    Reason                Age   From             Message
+  ----    ------                ----  ----             -------
+  Normal  CIDRAssignmentFailed  33s   cidrAllocator    Node wasextra-1227-worker4 status is now: CIDRAssignmentFailed
+  Normal  RegisteredNode        32s   node-controller  Node wasextra-1227-worker4 event: Registered Node wasextra-1227-worker4 in Controller
+  Normal  NodeReady             21s   kubelet          Node wasextra-1227-worker4 status is now: NodeReady

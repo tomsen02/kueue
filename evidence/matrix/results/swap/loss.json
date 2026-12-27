@@ -1,0 +1,9 @@
+{
+ "node": "jsmatrix-1225-worker",
+ "victims": [
+  "demo-worker-0-0-tw7dh",
+  "demo-worker-0-1-vsqbn",
+  "demo-worker-1-0-44vqx",
+  "demo-worker-1-1-pc92q"
+ ]
+}

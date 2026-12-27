@@ -1,0 +1,62 @@
+1a 0/3 at 200m, 3/3 completed at 300m
+1a-eqp 0/3 at 200m, 3/3 completed at 300m
+1a-control 0/3 at 200m, 3/3 completed at 300m
+1b 0/3 at 200m, 3/3 completed at 300m
+2 elastic-job annotation rejected by webhook
+2-explicit elastic-job annotation rejected by webhook
+6a running ['jsfollow-1225-worker', 'jsfollow-1225-worker2']
+6b running ['jsfollow-1225-worker', 'jsfollow-1225-worker2']
+6c-2-pin running ['jsfollow-1225-worker3', 'jsfollow-1225-worker4']
+6c-2-reverse running ['jsfollow-1225-worker', 'jsfollow-1225-worker2']
+6d running ['jsfollow-1225-worker', 'jsfollow-1225-worker2']
+6e running ['jsfollow-1225-worker', 'jsfollow-1225-worker2']
+6f running ['jsfollow-1225-worker', 'jsfollow-1225-worker2']
+6c 4 pending, two group values, rack {'r1'}
+6c-2 4 pending, two group values, rack {'r1'}
+6c-2-plain running without TAS
+6c-control running without TAS
+7a-all Kueue preemption recovered
+7a-single Kueue preemption recovered
+7b-twice failures 4 then 8, snapshot gap 77.4 s
+8a 3 pending, missing group
+8d 3 pending, missing group
+8b 3 running
+8c only runs with full quota
+explicit3 running after resume 3
+explicit4 running after resume 0
+multi two subgroups
+ready Ready dependency
+failure one successful restart
+subgroup-0 preempted 2 recovered
+subgroup-1 preempted 1 recovered
+dra-one one unit blocked
+dra-two quota 2, generated claims 1
+dra-control quota 2, generated claims 2
+3-one NoExecute {'jsfollow-1225-worker'} {'jsfollow-1225-worker2'} {'jsfollow-1225-worker2'}
+3-rack NoExecute {'jsfollow-1225-worker'} {'jsfollow-1225-worker3'} {'jsfollow-1225-worker3'}
+3-none NoExecute {'jsfollow-1225-worker'} set() {'jsfollow-1225-worker'}
+timed two timeout cycles, waiter ran
+native-9a native planner, running 4
+native-9b native planner, running 0
+native-9b-pin native planner, running 4
+native-9-same native planner, running 4
+7b-spread-single preempted 1 recovered
+7b-spread-all preempted 4 recovered
+3-stop two live replacements during worker outage
+6-on native group cannot span racks
+3-after-stop one surviving Pod, one replaced while node unreachable
+9a preferred topology unsupported
+9b 4 running, rack {'r2'}
+9b-pin 4 running, rack {'r2'}
+9-same 4 running, rack {'r1'}
+9a-direct direct preferred Workload passed dry-run validation
+3-del-one early snapshot only, deleted 1
+3-del-both early snapshot only, deleted 2
+9b-reverse deep assignment, running 0
+9b-impossible deep assignment, running 0
+9b-repeat deep assignment, running 4
+9b-reverse-pin deep assignment, running 4
+3-wait-one 1 pending at final snapshot 23.6 s after done
+3-wait-both 2 pending at final snapshot 32.2 s after done
+6-off gate disabled, 4 running across two racks without PodGroup constraint
+Checked 61 result directories including controls and dry runs.

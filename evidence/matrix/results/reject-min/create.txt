@@ -1,0 +1,1 @@
+The JobSet "demo" is invalid: spec.scheduling.replicatedJobs[0].job.schedulingPolicy.gang.minCount: Invalid value: 3: cannot exceed the per-Job pod count (parallelism) of replicatedJob "worker" (2)

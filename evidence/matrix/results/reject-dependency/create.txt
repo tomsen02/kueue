@@ -1,0 +1,1 @@
+The JobSet "demo" is invalid: spec.scheduling: Invalid value: top-level scheduling (spec.scheduling without per-ReplicatedJob replicatedJobs entries, including the defaulted top-level gang) cannot be set with DependsOn or InOrder startup; configure per-ReplicatedJob scheduling under spec.scheduling.replicatedJobs instead

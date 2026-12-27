@@ -1,0 +1,13 @@
+Growth after index 0 completed: 3 managed, 3 unmanaged and 2 controls checked.
+Staggered completion after full admission checked.
+Two forced splits and both controls checked.
+Controlled outage: lost Pod DELETED before replacement ADDED, 1 pending after worker returned.
+Two disruption modes under default, ignore and timeout configurations checked.
+14s recovery deadline for both, second eviction after 45s startup wait for group.
+shallow-9a ['r1'] ['ga', 'gb'] 4
+shallow-6b ['r1'] ['ga', 'gb'] 4
+shallow-initial ['r1'] ['ga', 'gb'] 0
+shallow-9b ['r1'] ['ga'] 4
+shallow-pin ['r1'] ['ga'] 4
+shallow-initial-pin ['r2'] ['ga'] 4
+26 result directories, including controls and repeats. All assertions passed.

@@ -1,0 +1,73 @@
+{
+ "apiVersion": "jobset.x-k8s.io/v1alpha2",
+ "kind": "JobSet",
+ "metadata": {
+  "name": "demo",
+  "labels": {
+   "kueue.x-k8s.io/queue-name": "swap"
+  }
+ },
+ "spec": {
+  "scheduling": {
+   "schedulingPolicy": {
+    "gang": {}
+   }
+  },
+  "replicatedJobs": [
+   {
+    "name": "worker",
+    "replicas": 2,
+    "template": {
+     "spec": {
+      "completionMode": "Indexed",
+      "completions": 1,
+      "parallelism": 1,
+      "template": {
+       "spec": {
+        "restartPolicy": "Never",
+        "terminationGracePeriodSeconds": 1,
+        "containers": [
+         {
+          "name": "probe",
+          "image": "docker.io/local/followprobe:1225",
+          "imagePullPolicy": "Never",
+          "command": [
+           "/task"
+          ],
+          "resources": {
+           "requests": {
+            "cpu": "100m"
+           }
+          }
+         }
+        ],
+        "nodeSelector": {
+         "topology.kubernetes.io/rack": "r2"
+        },
+        "tolerations": [
+         {
+          "key": "node.kubernetes.io/not-ready",
+          "effect": "NoExecute",
+          "operator": "Exists",
+          "tolerationSeconds": 0
+         },
+         {
+          "key": "node.kubernetes.io/unreachable",
+          "effect": "NoExecute",
+          "operator": "Exists",
+          "tolerationSeconds": 0
+         }
+        ]
+       },
+       "metadata": {
+        "annotations": {
+         "kueue.x-k8s.io/podset-preferred-topology": "topology.kubernetes.io/rack"
+        }
+       }
+      }
+     }
+    }
+   }
+  ]
+ }
+}

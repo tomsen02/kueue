@@ -1,0 +1,7 @@
+NAME                       STATUS   ROLES           AGE     VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                       KERNEL-VERSION              CONTAINER-RUNTIME
+jswas-1224-control-plane   Ready    control-plane   2m29s   v1.37.0   172.18.0.4    <none>        Debian GNU/Linux 13 (trixie)   6.8.0-117-generic (arm64)   containerd://2.3.4
+NAME                        IMAGES
+jobset-controller-manager   registry.k8s.io/jobset/jobset:v0.13.1
+coredns                     registry.k8s.io/coredns/coredns:v1.14.6
+kueue-controller-manager    registry.k8s.io/kueue/kueue:v0.21.2
+local-path-provisioner      docker.io/kindest/local-path-provisioner:v20260820-69b56db7

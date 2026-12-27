@@ -1,0 +1,882 @@
+[
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:26:27Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "kind": "Pod",
+   "name": "demo-worker-0-0-qcmg6",
+   "namespace": "default",
+   "resourceVersion": "6744",
+   "uid": "b2c6736a-2258-448f-b9e2-b3044b1e5e10"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:26:27Z",
+  "message": "Successfully assigned default/demo-worker-0-0-qcmg6 to wasextra-1227-worker3",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:27Z",
+   "name": "demo-worker-0-0-qcmg6.18f51bfa23d27cd4",
+   "namespace": "default",
+   "resourceVersion": "6757",
+   "uid": "61626172-3199-414d-8f13-e3f3f70b5910"
+  },
+  "reason": "Scheduled",
+  "reportingComponent": "default-scheduler",
+  "reportingInstance": "",
+  "source": {
+   "component": "default-scheduler"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:26:27Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-0-qcmg6",
+   "namespace": "default",
+   "resourceVersion": "6753",
+   "uid": "b2c6736a-2258-448f-b9e2-b3044b1e5e10"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:26:27Z",
+  "message": "Container image \"docker.io/local/followprobe:1227\" already present on machine and can be accessed by the pod",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:27Z",
+   "name": "demo-worker-0-0-qcmg6.18f51bfa3f66a8a3",
+   "namespace": "default",
+   "resourceVersion": "6771",
+   "uid": "fc905877-e391-4b72-95cf-066a6c382aaf"
+  },
+  "reason": "Pulled",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "wasextra-1227-worker3",
+  "source": {
+   "component": "kubelet",
+   "host": "wasextra-1227-worker3"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:26:27Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-0-qcmg6",
+   "namespace": "default",
+   "resourceVersion": "6753",
+   "uid": "b2c6736a-2258-448f-b9e2-b3044b1e5e10"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:26:27Z",
+  "message": "Container created",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:27Z",
+   "name": "demo-worker-0-0-qcmg6.18f51bfa3fdb55c7",
+   "namespace": "default",
+   "resourceVersion": "6774",
+   "uid": "7a9d6ed3-dd0c-4344-bbbc-fe9b8d03fd22"
+  },
+  "reason": "Created",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "wasextra-1227-worker3",
+  "source": {
+   "component": "kubelet",
+   "host": "wasextra-1227-worker3"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:26:27Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-0-qcmg6",
+   "namespace": "default",
+   "resourceVersion": "6753",
+   "uid": "b2c6736a-2258-448f-b9e2-b3044b1e5e10"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:26:27Z",
+  "message": "Container started",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:27Z",
+   "name": "demo-worker-0-0-qcmg6.18f51bfa437c1e7f",
+   "namespace": "default",
+   "resourceVersion": "6785",
+   "uid": "3dc8c3de-eaa8-401e-a9cf-0082eb7347c8"
+  },
+  "reason": "Started",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "wasextra-1227-worker3",
+  "source": {
+   "component": "kubelet",
+   "host": "wasextra-1227-worker3"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:26:27Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "kind": "Pod",
+   "name": "demo-worker-0-1-cv8jt",
+   "namespace": "default",
+   "resourceVersion": "6743",
+   "uid": "2b17e092-01c7-4bd5-943a-1f87e25ec24f"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:26:27Z",
+  "message": "Successfully assigned default/demo-worker-0-1-cv8jt to wasextra-1227-worker3",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:27Z",
+   "name": "demo-worker-0-1-cv8jt.18f51bfa23e17723",
+   "namespace": "default",
+   "resourceVersion": "6758",
+   "uid": "7af643de-8501-416e-9475-6e036d631b28"
+  },
+  "reason": "Scheduled",
+  "reportingComponent": "default-scheduler",
+  "reportingInstance": "",
+  "source": {
+   "component": "default-scheduler"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:26:27Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-1-cv8jt",
+   "namespace": "default",
+   "resourceVersion": "6754",
+   "uid": "2b17e092-01c7-4bd5-943a-1f87e25ec24f"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:26:27Z",
+  "message": "Container image \"docker.io/local/followprobe:1227\" already present on machine and can be accessed by the pod",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:27Z",
+   "name": "demo-worker-0-1-cv8jt.18f51bfa3eab20fd",
+   "namespace": "default",
+   "resourceVersion": "6769",
+   "uid": "b6745c37-4612-4d5d-ba32-c449f57c45d9"
+  },
+  "reason": "Pulled",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "wasextra-1227-worker3",
+  "source": {
+   "component": "kubelet",
+   "host": "wasextra-1227-worker3"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:26:27Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-1-cv8jt",
+   "namespace": "default",
+   "resourceVersion": "6754",
+   "uid": "2b17e092-01c7-4bd5-943a-1f87e25ec24f"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:26:27Z",
+  "message": "Container created",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:27Z",
+   "name": "demo-worker-0-1-cv8jt.18f51bfa3f86a617",
+   "namespace": "default",
+   "resourceVersion": "6773",
+   "uid": "9814a200-f88e-43f9-97c8-0fb3593d90d8"
+  },
+  "reason": "Created",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "wasextra-1227-worker3",
+  "source": {
+   "component": "kubelet",
+   "host": "wasextra-1227-worker3"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:26:27Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-1-cv8jt",
+   "namespace": "default",
+   "resourceVersion": "6754",
+   "uid": "2b17e092-01c7-4bd5-943a-1f87e25ec24f"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:26:27Z",
+  "message": "Container started",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:27Z",
+   "name": "demo-worker-0-1-cv8jt.18f51bfa443e0a37",
+   "namespace": "default",
+   "resourceVersion": "6789",
+   "uid": "9653de4d-b31b-4758-aa58-5885339bd3f8"
+  },
+  "reason": "Started",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "wasextra-1227-worker3",
+  "source": {
+   "component": "kubelet",
+   "host": "wasextra-1227-worker3"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:26:27Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "kind": "Pod",
+   "name": "demo-worker-0-2-jlbv4",
+   "namespace": "default",
+   "resourceVersion": "6745",
+   "uid": "a5cc557a-598d-4f1c-b158-065a32971e9c"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:26:27Z",
+  "message": "Successfully assigned default/demo-worker-0-2-jlbv4 to wasextra-1227-worker4",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:27Z",
+   "name": "demo-worker-0-2-jlbv4.18f51bfa23840255",
+   "namespace": "default",
+   "resourceVersion": "6756",
+   "uid": "87e2d168-8f55-48c3-8383-a25157d089fc"
+  },
+  "reason": "Scheduled",
+  "reportingComponent": "default-scheduler",
+  "reportingInstance": "",
+  "source": {
+   "component": "default-scheduler"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:26:27Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-2-jlbv4",
+   "namespace": "default",
+   "resourceVersion": "6752",
+   "uid": "a5cc557a-598d-4f1c-b158-065a32971e9c"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:26:27Z",
+  "message": "Container image \"docker.io/local/followprobe:1227\" already present on machine and can be accessed by the pod",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:27Z",
+   "name": "demo-worker-0-2-jlbv4.18f51bfa3d65ed32",
+   "namespace": "default",
+   "resourceVersion": "6765",
+   "uid": "dfe00eee-87f0-4b71-a440-85fa6bb2754c"
+  },
+  "reason": "Pulled",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "wasextra-1227-worker4",
+  "source": {
+   "component": "kubelet",
+   "host": "wasextra-1227-worker4"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:26:27Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-2-jlbv4",
+   "namespace": "default",
+   "resourceVersion": "6752",
+   "uid": "a5cc557a-598d-4f1c-b158-065a32971e9c"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:26:27Z",
+  "message": "Container created",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:27Z",
+   "name": "demo-worker-0-2-jlbv4.18f51bfa3e1713c8",
+   "namespace": "default",
+   "resourceVersion": "6767",
+   "uid": "5787a998-9459-43c9-94f5-825a3f76182f"
+  },
+  "reason": "Created",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "wasextra-1227-worker4",
+  "source": {
+   "component": "kubelet",
+   "host": "wasextra-1227-worker4"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:26:27Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-2-jlbv4",
+   "namespace": "default",
+   "resourceVersion": "6752",
+   "uid": "a5cc557a-598d-4f1c-b158-065a32971e9c"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:26:27Z",
+  "message": "Container started",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:27Z",
+   "name": "demo-worker-0-2-jlbv4.18f51bfa4224b34b",
+   "namespace": "default",
+   "resourceVersion": "6777",
+   "uid": "202b66df-5ecc-42fe-b3b0-b8e88e6430f3"
+  },
+  "reason": "Started",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "wasextra-1227-worker4",
+  "source": {
+   "component": "kubelet",
+   "host": "wasextra-1227-worker4"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:26:27Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "kind": "Pod",
+   "name": "demo-worker-0-3-fk5mp",
+   "namespace": "default",
+   "resourceVersion": "6742",
+   "uid": "661f07b0-0d51-4bab-9286-fdafb2a296bd"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:26:27Z",
+  "message": "Successfully assigned default/demo-worker-0-3-fk5mp to wasextra-1227-worker4",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:27Z",
+   "name": "demo-worker-0-3-fk5mp.18f51bfa22bb4bd9",
+   "namespace": "default",
+   "resourceVersion": "6751",
+   "uid": "6be518eb-0742-45df-91a9-a00c13fec980"
+  },
+  "reason": "Scheduled",
+  "reportingComponent": "default-scheduler",
+  "reportingInstance": "",
+  "source": {
+   "component": "default-scheduler"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:26:27Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-3-fk5mp",
+   "namespace": "default",
+   "resourceVersion": "6746",
+   "uid": "661f07b0-0d51-4bab-9286-fdafb2a296bd"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:26:27Z",
+  "message": "Container image \"docker.io/local/followprobe:1227\" already present on machine and can be accessed by the pod",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:27Z",
+   "name": "demo-worker-0-3-fk5mp.18f51bfa3b50e795",
+   "namespace": "default",
+   "resourceVersion": "6763",
+   "uid": "c3cefbbb-466c-4324-b06e-49746c703bef"
+  },
+  "reason": "Pulled",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "wasextra-1227-worker4",
+  "source": {
+   "component": "kubelet",
+   "host": "wasextra-1227-worker4"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:26:27Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-3-fk5mp",
+   "namespace": "default",
+   "resourceVersion": "6746",
+   "uid": "661f07b0-0d51-4bab-9286-fdafb2a296bd"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:26:27Z",
+  "message": "Container created",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:27Z",
+   "name": "demo-worker-0-3-fk5mp.18f51bfa3e5d8402",
+   "namespace": "default",
+   "resourceVersion": "6768",
+   "uid": "89712a5a-6c27-4412-80cf-1f92ee6d490a"
+  },
+  "reason": "Created",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "wasextra-1227-worker4",
+  "source": {
+   "component": "kubelet",
+   "host": "wasextra-1227-worker4"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:26:27Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-3-fk5mp",
+   "namespace": "default",
+   "resourceVersion": "6746",
+   "uid": "661f07b0-0d51-4bab-9286-fdafb2a296bd"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:26:27Z",
+  "message": "Container started",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:27Z",
+   "name": "demo-worker-0-3-fk5mp.18f51bfa42c546e1",
+   "namespace": "default",
+   "resourceVersion": "6779",
+   "uid": "70c044b0-be00-470f-badc-f823107e5f17"
+  },
+  "reason": "Started",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "wasextra-1227-worker4",
+  "source": {
+   "component": "kubelet",
+   "host": "wasextra-1227-worker4"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:26:26Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "demo-worker-0",
+   "namespace": "default",
+   "resourceVersion": "6708",
+   "uid": "3aa50a37-8907-4433-97ca-4a55d2415cc1"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:26:26Z",
+  "message": "Job suspended",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:26Z",
+   "name": "demo-worker-0.18f51bf9e3d91a50",
+   "namespace": "default",
+   "resourceVersion": "6709",
+   "uid": "540169f7-521b-429c-b999-25ef8916916f"
+  },
+  "reason": "Suspended",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:26:26Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "demo-worker-0",
+   "namespace": "default",
+   "resourceVersion": "6723",
+   "uid": "3aa50a37-8907-4433-97ca-4a55d2415cc1"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:26:26Z",
+  "message": "Created pod: demo-worker-0-0-qcmg6",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:26Z",
+   "name": "demo-worker-0.18f51bf9e58bf634",
+   "namespace": "default",
+   "resourceVersion": "6727",
+   "uid": "c31a99fc-11f9-4b4a-a7a5-8141cccfa890"
+  },
+  "reason": "SuccessfulCreate",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:26:26Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "demo-worker-0",
+   "namespace": "default",
+   "resourceVersion": "6723",
+   "uid": "3aa50a37-8907-4433-97ca-4a55d2415cc1"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:26:26Z",
+  "message": "Created pod: demo-worker-0-1-cv8jt",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:26Z",
+   "name": "demo-worker-0.18f51bf9e5ebc345",
+   "namespace": "default",
+   "resourceVersion": "6731",
+   "uid": "355a0dac-c0d6-4820-b3b9-08d12c587a78"
+  },
+  "reason": "SuccessfulCreate",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:26:26Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "demo-worker-0",
+   "namespace": "default",
+   "resourceVersion": "6723",
+   "uid": "3aa50a37-8907-4433-97ca-4a55d2415cc1"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:26:26Z",
+  "message": "Created pod: demo-worker-0-2-jlbv4",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:26Z",
+   "name": "demo-worker-0.18f51bf9e600b8fe",
+   "namespace": "default",
+   "resourceVersion": "6732",
+   "uid": "fa81b927-25ed-459f-b975-cc14cbd8c340"
+  },
+  "reason": "SuccessfulCreate",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:26:26Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "demo-worker-0",
+   "namespace": "default",
+   "resourceVersion": "6723",
+   "uid": "3aa50a37-8907-4433-97ca-4a55d2415cc1"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:26:26Z",
+  "message": "Created pod: demo-worker-0-3-fk5mp",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:26Z",
+   "name": "demo-worker-0.18f51bf9e650f2c1",
+   "namespace": "default",
+   "resourceVersion": "6734",
+   "uid": "5c3b91bf-7ee7-43c7-87ba-b4c748d48f13"
+  },
+  "reason": "SuccessfulCreate",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:26:26Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "demo-worker-0",
+   "namespace": "default",
+   "resourceVersion": "6723",
+   "uid": "3aa50a37-8907-4433-97ca-4a55d2415cc1"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:26:26Z",
+  "message": "Job resumed",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:26Z",
+   "name": "demo-worker-0.18f51bf9e6513141",
+   "namespace": "default",
+   "resourceVersion": "6736",
+   "uid": "22b2c78e-5b10-4b08-86ec-34060e0d8c93"
+  },
+  "reason": "Resumed",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ },
+ {
+  "action": "CreatedWorkload",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-27T12:26:26.284262Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "jobset.x-k8s.io/v1alpha2",
+   "kind": "JobSet",
+   "name": "demo",
+   "namespace": "default",
+   "resourceVersion": "6703",
+   "uid": "7792dd99-233b-4956-bf18-7cbceb6192df"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "Created Workload: default/jobset-demo-02bac",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:26Z",
+   "name": "demo.18f51bf9e3a29642",
+   "namespace": "default",
+   "resourceVersion": "6710",
+   "uid": "6689db04-066a-47fe-ae41-14429d7ae031"
+  },
+  "reason": "CreatedWorkload",
+  "reportingComponent": "jobset.x-k8s.io/jobset-kueue-controller",
+  "reportingInstance": "jobset.x-k8s.io/jobset-kueue-controller-kueue-controller-manager-5d89fc58df-2pn9m",
+  "source": {},
+  "type": "Normal"
+ },
+ {
+  "action": "Reconciling",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-27T12:26:26.291747Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "jobset.x-k8s.io/v1alpha2",
+   "kind": "JobSet",
+   "name": "demo",
+   "namespace": "default",
+   "resourceVersion": "6713",
+   "uid": "7792dd99-233b-4956-bf18-7cbceb6192df"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "jobset is suspended",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:26Z",
+   "name": "demo.18f51bf9e414bacc",
+   "namespace": "default",
+   "resourceVersion": "6714",
+   "uid": "e086d89c-9840-4f52-a827-0242ecb39901"
+  },
+  "reason": "SuspendedJobs",
+  "reportingComponent": "jobset",
+  "reportingInstance": "jobset-jobset-controller-manager-8449577c86-j79sj",
+  "source": {},
+  "type": "Normal"
+ },
+ {
+  "action": "Started",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-27T12:26:26.306595Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "jobset.x-k8s.io/v1alpha2",
+   "kind": "JobSet",
+   "name": "demo",
+   "namespace": "default",
+   "resourceVersion": "6719",
+   "uid": "7792dd99-233b-4956-bf18-7cbceb6192df"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "Admitted by clusterQueue swap",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:26Z",
+   "name": "demo.18f51bf9e4f740de",
+   "namespace": "default",
+   "resourceVersion": "6720",
+   "uid": "352e244c-0a0e-41f4-ab0c-32e0499a4744"
+  },
+  "reason": "Started",
+  "reportingComponent": "jobset.x-k8s.io/jobset-kueue-controller",
+  "reportingInstance": "jobset.x-k8s.io/jobset-kueue-controller-kueue-controller-manager-5d89fc58df-2pn9m",
+  "source": {},
+  "type": "Normal"
+ },
+ {
+  "action": "Reconciling",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-27T12:26:26.314524Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "jobset.x-k8s.io/v1alpha2",
+   "kind": "JobSet",
+   "name": "demo",
+   "namespace": "default",
+   "resourceVersion": "6724",
+   "uid": "7792dd99-233b-4956-bf18-7cbceb6192df"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "jobset is resumed",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:26Z",
+   "name": "demo.18f51bf9e5703a6f",
+   "namespace": "default",
+   "resourceVersion": "6726",
+   "uid": "630d2914-95be-42fd-afb8-9c1a80400856"
+  },
+  "reason": "ResumeJobs",
+  "reportingComponent": "jobset",
+  "reportingInstance": "jobset-jobset-controller-manager-8449577c86-j79sj",
+  "source": {},
+  "type": "Normal"
+ },
+ {
+  "action": "QuotaReserved",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-27T12:26:26.297873Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "kueue.x-k8s.io/v1beta2",
+   "kind": "Workload",
+   "name": "jobset-demo-02bac",
+   "namespace": "default",
+   "resourceVersion": "6715",
+   "uid": "fdbddfa8-8d07-4257-97bd-27f33942a620"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "Quota reserved in ClusterQueue swap, wait time since queued was 0s",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:26Z",
+   "name": "jobset-demo-02bac.18f51bf9e472296b",
+   "namespace": "default",
+   "resourceVersion": "6717",
+   "uid": "43f0f704-b4c1-4f8b-abb8-63bb0414ec23"
+  },
+  "reason": "QuotaReserved",
+  "reportingComponent": "kueue-admission",
+  "reportingInstance": "kueue-admission-kueue-controller-manager-5d89fc58df-2pn9m",
+  "source": {},
+  "type": "Normal"
+ },
+ {
+  "action": "Admitted",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-27T12:26:26.297886Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "kueue.x-k8s.io/v1beta2",
+   "kind": "Workload",
+   "name": "jobset-demo-02bac",
+   "namespace": "default",
+   "resourceVersion": "6715",
+   "uid": "fdbddfa8-8d07-4257-97bd-27f33942a620"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "Admitted by ClusterQueue swap, wait time since reservation was 0s",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:26:26Z",
+   "name": "jobset-demo-02bac.18f51bf9e4725a68",
+   "namespace": "default",
+   "resourceVersion": "6718",
+   "uid": "0546ef54-9016-437c-a3fe-38900dc8ef8a"
+  },
+  "reason": "Admitted",
+  "reportingComponent": "kueue-admission",
+  "reportingInstance": "kueue-admission-kueue-controller-manager-5d89fc58df-2pn9m",
+  "source": {},
+  "type": "Normal"
+ }
+]

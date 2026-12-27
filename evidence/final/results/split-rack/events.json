@@ -1,0 +1,149 @@
+[
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-27T12:18:24Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "demo-worker-0",
+   "namespace": "default",
+   "resourceVersion": "2821",
+   "uid": "300e7cb2-afd0-46d7-91be-8701134143ea"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-27T12:18:24Z",
+  "message": "Job suspended",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:18:24Z",
+   "name": "demo-worker-0.18f51b89aeadb68c",
+   "namespace": "default",
+   "resourceVersion": "2824",
+   "uid": "dbbd01da-b9b9-4aa4-b950-2a17cb89e69e"
+  },
+  "reason": "Suspended",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ },
+ {
+  "action": "CreatedWorkload",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-27T12:18:24.357051Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "jobset.x-k8s.io/v1alpha2",
+   "kind": "JobSet",
+   "name": "demo",
+   "namespace": "default",
+   "resourceVersion": "2816",
+   "uid": "405e15ff-2094-42f7-930a-bf52af87cf42"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "Created Workload: default/jobset-demo-9f567",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:18:24Z",
+   "name": "demo.18f51b89ae88db7d",
+   "namespace": "default",
+   "resourceVersion": "2822",
+   "uid": "02e0c836-6a9a-42c9-af12-e6ce993a2ec1"
+  },
+  "reason": "CreatedWorkload",
+  "reportingComponent": "jobset.x-k8s.io/jobset-kueue-controller",
+  "reportingInstance": "jobset.x-k8s.io/jobset-kueue-controller-kueue-controller-manager-f5f88755-m7gxm",
+  "source": {},
+  "type": "Normal"
+ },
+ {
+  "action": "Reconciling",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-27T12:18:24.362500Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "jobset.x-k8s.io/v1alpha2",
+   "kind": "JobSet",
+   "name": "demo",
+   "namespace": "default",
+   "resourceVersion": "2825",
+   "uid": "405e15ff-2094-42f7-930a-bf52af87cf42"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "jobset is suspended",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:18:24Z",
+   "name": "demo.18f51b89aedbf7db",
+   "namespace": "default",
+   "resourceVersion": "2828",
+   "uid": "09592c9d-8dd0-4f63-aa6b-5821779f983a"
+  },
+  "reason": "SuspendedJobs",
+  "reportingComponent": "jobset",
+  "reportingInstance": "jobset-jobset-controller-manager-8449577c86-j79sj",
+  "source": {},
+  "type": "Normal"
+ },
+ {
+  "action": "TopologyPlacementFailed",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-27T12:18:24.361257Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "kueue.x-k8s.io/v1beta2",
+   "kind": "Workload",
+   "name": "jobset-demo-9f567",
+   "namespace": "default",
+   "resourceVersion": "2820",
+   "uid": "b14a79f1-1652-4ff6-b6ca-37b5bbe1a01c"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "couldn't assign flavors to pod set worker: topology \"racks\" allows to fit only 2 out of 4 pod(s); all pods must fit in a single \"topology.kubernetes.io/rack\" topology domain. Total nodes: 4; excluded: nodeSelector: 2",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:18:24Z",
+   "name": "jobset-demo-9f567.18f51b89aec8ff15",
+   "namespace": "default",
+   "resourceVersion": "2827",
+   "uid": "a006f744-1985-4236-855e-f144d0b7243a"
+  },
+  "reason": "TopologyPlacementFailed",
+  "reportingComponent": "kueue-admission",
+  "reportingInstance": "kueue-admission-kueue-controller-manager-f5f88755-m7gxm",
+  "source": {},
+  "type": "Warning"
+ },
+ {
+  "action": "TopologyPlacementFailed",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-27T12:18:33.851525Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "kueue.x-k8s.io/v1beta2",
+   "kind": "Workload",
+   "name": "jobset-demo-9f567",
+   "namespace": "default",
+   "resourceVersion": "2829",
+   "uid": "b14a79f1-1652-4ff6-b6ca-37b5bbe1a01c"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "couldn't assign flavors to pod set worker: topology \"racks\" allows to fit only 2 out of 4 pod(s); all pods must fit in a single \"topology.kubernetes.io/rack\" topology domain. Total nodes: 4; excluded: nodeSelector: 2",
+  "metadata": {
+   "creationTimestamp": "2026-12-27T12:18:33Z",
+   "name": "jobset-demo-9f567.18f51b8be473459a",
+   "namespace": "default",
+   "resourceVersion": "2952",
+   "uid": "f1cafe90-21dc-4e9a-9d84-1a4bfd507b9e"
+  },
+  "reason": "TopologyPlacementFailed",
+  "reportingComponent": "kueue-admission",
+  "reportingInstance": "kueue-admission-kueue-controller-manager-f5f88755-m7gxm",
+  "source": {},
+  "type": "Warning"
+ }
+]

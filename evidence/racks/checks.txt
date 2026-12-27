@@ -1,0 +1,13 @@
+whole-1 OK: admitted, 2+2 assigned, four pending, waiter blocked
+aligned-1 OK: no reservation, waiter running
+split-1 OK: four running
+splitann-1 OK: four running
+relaxed-1 OK: four running
+roles-1 OK: admitted, 2+2 assigned, four pending, waiter blocked
+grouped-1 OK: admission webhook rejected 2+2 PodSet grouping
+small-1 OK: four running
+whole-2 OK: admitted, 2+2 assigned, four pending, waiter blocked
+aligned-2 OK: no reservation, waiter running
+whole-3 OK: admitted, 2+2 assigned, four pending, waiter blocked
+aligned-3 OK: no reservation, waiter running
+whole-1: same waiting Workload admitted after JobSet removal

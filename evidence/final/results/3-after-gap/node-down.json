@@ -1,0 +1,49 @@
+{
+ "node": "wasextra-1227-worker",
+ "conditions": [
+  {
+   "lastHeartbeatTime": "2026-12-27T12:17:19Z",
+   "lastTransitionTime": "2026-12-27T12:19:34Z",
+   "message": "Kubelet stopped posting node status.",
+   "reason": "NodeStatusUnknown",
+   "status": "Unknown",
+   "type": "MemoryPressure"
+  },
+  {
+   "lastHeartbeatTime": "2026-12-27T12:17:19Z",
+   "lastTransitionTime": "2026-12-27T12:19:34Z",
+   "message": "Kubelet stopped posting node status.",
+   "reason": "NodeStatusUnknown",
+   "status": "Unknown",
+   "type": "DiskPressure"
+  },
+  {
+   "lastHeartbeatTime": "2026-12-27T12:17:19Z",
+   "lastTransitionTime": "2026-12-27T12:19:34Z",
+   "message": "Kubelet stopped posting node status.",
+   "reason": "NodeStatusUnknown",
+   "status": "Unknown",
+   "type": "PIDPressure"
+  },
+  {
+   "lastHeartbeatTime": "2026-12-27T12:17:19Z",
+   "lastTransitionTime": "2026-12-27T12:19:34Z",
+   "message": "Kubelet stopped posting node status.",
+   "reason": "NodeStatusUnknown",
+   "status": "Unknown",
+   "type": "Ready"
+  }
+ ],
+ "taints": [
+  {
+   "effect": "NoSchedule",
+   "key": "node.kubernetes.io/unreachable",
+   "timeAdded": "2026-12-27T12:19:34Z"
+  },
+  {
+   "effect": "NoExecute",
+   "key": "node.kubernetes.io/unreachable",
+   "timeAdded": "2026-12-27T12:19:34Z"
+  }
+ ]
+}

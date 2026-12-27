@@ -1,0 +1,12 @@
+[
+ {
+  "op": "replace",
+  "path": "/spec/replicatedJobs/0/template/spec/parallelism",
+  "value": 4
+ },
+ {
+  "op": "replace",
+  "path": "/spec/replicatedJobs/0/template/spec/completions",
+  "value": 4
+ }
+]

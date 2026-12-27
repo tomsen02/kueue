@@ -1,0 +1,41 @@
+[
+ {
+  "apiVersion": "resource.k8s.io/v1",
+  "kind": "ResourceClaim",
+  "metadata": {
+   "annotations": {
+    "resource.kubernetes.io/pod-claim-name": "channel"
+   },
+   "creationTimestamp": "2026-12-25T09:03:16Z",
+   "generateName": "demo-worker-0-52a6080a32-channel-",
+   "name": "demo-worker-0-52a6080a32-channel-gs7zr",
+   "namespace": "ex-devices",
+   "ownerReferences": [
+    {
+     "apiVersion": "scheduling.k8s.io/v1beta1",
+     "controller": true,
+     "kind": "PodGroup",
+     "name": "demo-worker-0-52a6080a32",
+     "uid": "131e4cc1-c5c4-494d-83e3-e0eae3fc76fe"
+    }
+   ],
+   "resourceVersion": "3510",
+   "uid": "69612bd6-bb25-494a-befd-0124e7c08760"
+  },
+  "spec": {
+   "devices": {
+    "requests": [
+     {
+      "exactly": {
+       "allocationMode": "ExactCount",
+       "count": 1,
+       "deviceClassName": "gpu.example.com"
+      },
+      "name": "gpu"
+     }
+    ]
+   }
+  },
+  "status": {}
+ }
+]

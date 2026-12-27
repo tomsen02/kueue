@@ -1,0 +1,12 @@
+{
+ "apiVersion": "v1",
+ "kind": "ResourceQuota",
+ "metadata": {
+  "name": "deletion-barrier"
+ },
+ "spec": {
+  "hard": {
+   "count/pods": "0"
+  }
+ }
+}

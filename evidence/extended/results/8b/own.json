@@ -1,0 +1,14 @@
+{
+ "apiVersion": "scheduling.k8s.io/v1beta1",
+ "kind": "PodGroup",
+ "metadata": {
+  "name": "own"
+ },
+ "spec": {
+  "schedulingPolicy": {
+   "gang": {
+    "minCount": 3
+   }
+  }
+ }
+}

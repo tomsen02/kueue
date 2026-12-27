@@ -1,0 +1,2192 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:45:05Z",
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "aligned-worker-0",
+                "namespace": "default",
+                "resourceVersion": "1553",
+                "uid": "a9827a3d-1904-4fac-ab11-f785f0ed035f"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:45:05Z",
+            "message": "Job suspended",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:05Z",
+                "name": "aligned-worker-0.18f413c90e325b14",
+                "namespace": "default",
+                "resourceVersion": "1557",
+                "uid": "4d839b6c-177c-4c6d-b4ba-167cd9bbf7db"
+            },
+            "reason": "Suspended",
+            "reportingComponent": "job-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "job-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:45:05Z",
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "aligned-worker-1",
+                "namespace": "default",
+                "resourceVersion": "1555",
+                "uid": "6d7b6a58-2043-49d6-b989-9873f7aeb832"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:45:05Z",
+            "message": "Job suspended",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:05Z",
+                "name": "aligned-worker-1.18f413c90e3736a8",
+                "namespace": "default",
+                "resourceVersion": "1560",
+                "uid": "c33d5403-93b7-4605-a945-28c85bab8a6a"
+            },
+            "reason": "Suspended",
+            "reportingComponent": "job-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "job-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "action": "CreatedWorkload",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-24T03:45:05.471022Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "jobset.x-k8s.io/v1alpha2",
+                "kind": "JobSet",
+                "name": "aligned",
+                "namespace": "default",
+                "resourceVersion": "1548",
+                "uid": "e9ad7984-1fee-477a-92bb-de636e10d94d"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Created Workload: default/jobset-aligned-6c3a0",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:05Z",
+                "name": "aligned.18f413c90df2a6d1",
+                "namespace": "default",
+                "resourceVersion": "1554",
+                "uid": "03b66ac9-f7d4-4258-9749-beadd5107e7c"
+            },
+            "reason": "CreatedWorkload",
+            "reportingComponent": "jobset.x-k8s.io/jobset-kueue-controller",
+            "reportingInstance": "jobset.x-k8s.io/jobset-kueue-controller-kueue-controller-manager-67c786d8db-w6hm5",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "action": "Reconciling",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-24T03:45:05.485229Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "jobset.x-k8s.io/v1alpha2",
+                "kind": "JobSet",
+                "name": "aligned",
+                "namespace": "default",
+                "resourceVersion": "1561",
+                "uid": "e9ad7984-1fee-477a-92bb-de636e10d94d"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "jobset is suspended",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:05Z",
+                "name": "aligned.18f413c90ecb6669",
+                "namespace": "default",
+                "resourceVersion": "1563",
+                "uid": "ee5d5649-8758-4f2d-a767-e6bfbd4ab186"
+            },
+            "reason": "SuspendedJobs",
+            "reportingComponent": "jobset",
+            "reportingInstance": "jobset-jobset-controller-manager-57dd6d85ff-jzkc8",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "action": "QuotaReserved",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-24T03:45:11.567275Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "kueue.x-k8s.io/v1beta2",
+                "kind": "Workload",
+                "name": "job-waiter-438f6",
+                "namespace": "default",
+                "resourceVersion": "1593",
+                "uid": "84d30443-4cf3-4900-8757-8a4d1d3487d6"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Quota reserved in ClusterQueue training, wait time since queued was 1s",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:11Z",
+                "name": "job-waiter-438f6.18f413ca794ffb16",
+                "namespace": "default",
+                "resourceVersion": "1594",
+                "uid": "db7cc7ec-336e-45d9-8666-aaf6942d1c0b"
+            },
+            "reason": "QuotaReserved",
+            "reportingComponent": "kueue-admission",
+            "reportingInstance": "kueue-admission-kueue-controller-manager-67c786d8db-w6hm5",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "action": "Admitted",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-24T03:45:11.567286Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "kueue.x-k8s.io/v1beta2",
+                "kind": "Workload",
+                "name": "job-waiter-438f6",
+                "namespace": "default",
+                "resourceVersion": "1593",
+                "uid": "84d30443-4cf3-4900-8757-8a4d1d3487d6"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Admitted by ClusterQueue training, wait time since reservation was 1s",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:11Z",
+                "name": "job-waiter-438f6.18f413ca795021d8",
+                "namespace": "default",
+                "resourceVersion": "1595",
+                "uid": "b7de5bbb-b641-478d-ab79-b957b7d41d8b"
+            },
+            "reason": "Admitted",
+            "reportingComponent": "kueue-admission",
+            "reportingInstance": "kueue-admission-kueue-controller-manager-67c786d8db-w6hm5",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "action": "WaitingForQuota",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-24T03:44:38.376729Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "kueue.x-k8s.io/v1beta2",
+                "kind": "Workload",
+                "name": "job-waiter-49415",
+                "namespace": "default",
+                "resourceVersion": "1392",
+                "uid": "62c90a16-6c3e-4421-a3a7-7fee1059bc14"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "couldn't assign flavors to pod set main: insufficient unused quota for cpu in flavor standard, 100m more needed",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:38Z",
+                "name": "job-waiter-49415.18f413c2bf00792d",
+                "namespace": "default",
+                "resourceVersion": "1401",
+                "uid": "92e9a456-cfdd-4977-a235-c1de62ae5f52"
+            },
+            "reason": "WaitingForQuota",
+            "reportingComponent": "kueue-admission",
+            "reportingInstance": "kueue-admission-kueue-controller-manager-67c786d8db-w6hm5",
+            "source": {},
+            "type": "Warning"
+        },
+        {
+            "action": "QuotaReserved",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-24T03:44:52.081551Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "kueue.x-k8s.io/v1beta2",
+                "kind": "Workload",
+                "name": "job-waiter-49415",
+                "namespace": "default",
+                "resourceVersion": "1470",
+                "uid": "62c90a16-6c3e-4421-a3a7-7fee1059bc14"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Quota reserved in ClusterQueue training, wait time since queued was 14s",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:52Z",
+                "name": "job-waiter-49415.18f413c5efdf73ae",
+                "namespace": "default",
+                "resourceVersion": "1473",
+                "uid": "c868e0ec-b7d3-448c-9305-9a7c1e6216b2"
+            },
+            "reason": "QuotaReserved",
+            "reportingComponent": "kueue-admission",
+            "reportingInstance": "kueue-admission-kueue-controller-manager-67c786d8db-w6hm5",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "action": "Admitted",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-24T03:44:52.081571Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "kueue.x-k8s.io/v1beta2",
+                "kind": "Workload",
+                "name": "job-waiter-49415",
+                "namespace": "default",
+                "resourceVersion": "1470",
+                "uid": "62c90a16-6c3e-4421-a3a7-7fee1059bc14"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Admitted by ClusterQueue training, wait time since reservation was 0s",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:52Z",
+                "name": "job-waiter-49415.18f413c5efdfbd1f",
+                "namespace": "default",
+                "resourceVersion": "1474",
+                "uid": "03602b72-19e5-4ec6-92b7-37402fdd7033"
+            },
+            "reason": "Admitted",
+            "reportingComponent": "kueue-admission",
+            "reportingInstance": "kueue-admission-kueue-controller-manager-67c786d8db-w6hm5",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "action": "TopologyPlacementFailed",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-24T03:45:05.487013Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "kueue.x-k8s.io/v1beta2",
+                "kind": "Workload",
+                "name": "jobset-aligned-6c3a0",
+                "namespace": "default",
+                "resourceVersion": "1550",
+                "uid": "03f39ec2-ab0a-48da-a49e-20712e665cec"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "couldn't assign flavors to pod set worker: topology \"racks\" allows to fit only 2 out of 4 pod(s); all pods must fit in a single \"topology.kubernetes.io/rack\" topology domain",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:05Z",
+                "name": "jobset-aligned-6c3a0.18f413c90ee68f6b",
+                "namespace": "default",
+                "resourceVersion": "1564",
+                "uid": "89aeb7b9-f56a-462e-ab5e-2eab2424d3a2"
+            },
+            "reason": "TopologyPlacementFailed",
+            "reportingComponent": "kueue-admission",
+            "reportingInstance": "kueue-admission-kueue-controller-manager-67c786d8db-w6hm5",
+            "source": {},
+            "type": "Warning"
+        },
+        {
+            "action": "QuotaReserved",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-24T03:44:27.558875Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "kueue.x-k8s.io/v1beta2",
+                "kind": "Workload",
+                "name": "jobset-whole-ca3f1",
+                "namespace": "default",
+                "resourceVersion": "1319",
+                "uid": "e7606d81-c130-4d93-a7bd-1e42d532236d"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Quota reserved in ClusterQueue training, wait time since queued was 1s",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:27Z",
+                "name": "jobset-whole-ca3f1.18f413c03a351c7d",
+                "namespace": "default",
+                "resourceVersion": "1320",
+                "uid": "0626d778-878f-492d-8cfd-739356fb11ee"
+            },
+            "reason": "QuotaReserved",
+            "reportingComponent": "kueue-admission",
+            "reportingInstance": "kueue-admission-kueue-controller-manager-67c786d8db-w6hm5",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "action": "Admitted",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-24T03:44:27.558890Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "kueue.x-k8s.io/v1beta2",
+                "kind": "Workload",
+                "name": "jobset-whole-ca3f1",
+                "namespace": "default",
+                "resourceVersion": "1319",
+                "uid": "e7606d81-c130-4d93-a7bd-1e42d532236d"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Admitted by ClusterQueue training, wait time since reservation was 1s",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:27Z",
+                "name": "jobset-whole-ca3f1.18f413c03a35501c",
+                "namespace": "default",
+                "resourceVersion": "1321",
+                "uid": "794eb238-ad63-4a94-9989-a35303973cc3"
+            },
+            "reason": "Admitted",
+            "reportingComponent": "kueue-admission",
+            "reportingInstance": "kueue-admission-kueue-controller-manager-67c786d8db-w6hm5",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:41:37Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-control-plane"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:41:37Z",
+            "message": "Starting kubelet.",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:41Z",
+                "name": "jsracks-1224-control-plane.18f41398b4704b48",
+                "namespace": "default",
+                "resourceVersion": "237",
+                "uid": "e89e2e39-4cf5-48d9-b045-36ad74a3bf35"
+            },
+            "reason": "Starting",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 8,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:41:37Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-control-plane"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:41:37Z",
+            "message": "Node jsracks-1224-control-plane status is now: NodeHasSufficientMemory",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:41Z",
+                "name": "jsracks-1224-control-plane.18f41398b4bbfd74",
+                "namespace": "default",
+                "resourceVersion": "260",
+                "uid": "fe09bbd4-0b8c-4eff-83da-91d9c6030d91"
+            },
+            "reason": "NodeHasSufficientMemory",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 8,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:41:37Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-control-plane"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:41:37Z",
+            "message": "Node jsracks-1224-control-plane status is now: NodeHasNoDiskPressure",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:41Z",
+                "name": "jsracks-1224-control-plane.18f41398b4bc0b75",
+                "namespace": "default",
+                "resourceVersion": "261",
+                "uid": "3433be94-998d-4e45-99f0-cd3c23202455"
+            },
+            "reason": "NodeHasNoDiskPressure",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 7,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:41:37Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-control-plane"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:41:37Z",
+            "message": "Node jsracks-1224-control-plane status is now: NodeHasSufficientPID",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:41Z",
+                "name": "jsracks-1224-control-plane.18f41398b4bc1440",
+                "namespace": "default",
+                "resourceVersion": "259",
+                "uid": "8a53313b-9fed-4a80-b1ca-f7fd95272169"
+            },
+            "reason": "NodeHasSufficientPID",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:41:37Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-control-plane"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:41:37Z",
+            "message": "Updated Node Allocatable limit across pods",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:41Z",
+                "name": "jsracks-1224-control-plane.18f41398b84842dc",
+                "namespace": "default",
+                "resourceVersion": "244",
+                "uid": "2e26f3aa-a265-44b3-965a-256f72f78bc4"
+            },
+            "reason": "NodeAllocatableEnforced",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:41:41Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-control-plane"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:41:41Z",
+            "message": "Starting kubelet.",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:41Z",
+                "name": "jsracks-1224-control-plane.18f413998c26a5ad",
+                "namespace": "default",
+                "resourceVersion": "276",
+                "uid": "aa807337-b4f5-4bef-a1dc-a6aed48532e4"
+            },
+            "reason": "Starting",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:41:41Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-control-plane"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:41:41Z",
+            "message": "Updated Node Allocatable limit across pods",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:41Z",
+                "name": "jsracks-1224-control-plane.18f413998e152a15",
+                "namespace": "default",
+                "resourceVersion": "278",
+                "uid": "f2efd08e-89bf-42ff-b219-04dfd53df17d"
+            },
+            "reason": "NodeAllocatableEnforced",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:41:41Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-control-plane",
+                "uid": "ab83015c-9af4-4369-87f5-78e6665c5f1b"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:41:41Z",
+            "message": "Node jsracks-1224-control-plane status is now: NodeHasSufficientMemory",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:41Z",
+                "name": "jsracks-1224-control-plane.18f41399940fbade",
+                "namespace": "default",
+                "resourceVersion": "284",
+                "uid": "199cd6cc-e088-4397-bda9-20ca1ce1a854"
+            },
+            "reason": "NodeHasSufficientMemory",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:41:41Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-control-plane",
+                "uid": "ab83015c-9af4-4369-87f5-78e6665c5f1b"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:41:41Z",
+            "message": "Node jsracks-1224-control-plane status is now: NodeHasNoDiskPressure",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:41Z",
+                "name": "jsracks-1224-control-plane.18f41399940fdb26",
+                "namespace": "default",
+                "resourceVersion": "285",
+                "uid": "aeb42c67-acaa-46c2-acf4-f3faf57e5257"
+            },
+            "reason": "NodeHasNoDiskPressure",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:41:41Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-control-plane",
+                "uid": "ab83015c-9af4-4369-87f5-78e6665c5f1b"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:41:41Z",
+            "message": "Node jsracks-1224-control-plane status is now: NodeHasSufficientPID",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:41Z",
+                "name": "jsracks-1224-control-plane.18f41399940fe5da",
+                "namespace": "default",
+                "resourceVersion": "286",
+                "uid": "849f1dea-d051-465b-bc65-e1269678d2c3"
+            },
+            "reason": "NodeHasSufficientPID",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:41:48Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-control-plane",
+                "uid": "ab83015c-9af4-4369-87f5-78e6665c5f1b"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:41:48Z",
+            "message": "Node jsracks-1224-control-plane event: Registered Node jsracks-1224-control-plane in Controller",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:48Z",
+                "name": "jsracks-1224-control-plane.18f4139b4d9cfdd2",
+                "namespace": "default",
+                "resourceVersion": "375",
+                "uid": "e6adebec-75fe-42b0-bd64-c3f0611cce92"
+            },
+            "reason": "RegisteredNode",
+            "reportingComponent": "node-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "node-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "action": "StartKubeProxy",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-24T03:41:50.752933Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-control-plane"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:50Z",
+                "name": "jsracks-1224-control-plane.18f4139bb7d848de",
+                "namespace": "default",
+                "resourceVersion": "462",
+                "uid": "f792d6cf-03dd-41a3-bf9a-18c0268b260a"
+            },
+            "reason": "Starting",
+            "reportingComponent": "kube-proxy",
+            "reportingInstance": "kube-proxy-jsracks-1224-control-plane",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:42:01Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-control-plane",
+                "uid": "ab83015c-9af4-4369-87f5-78e6665c5f1b"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:42:01Z",
+            "message": "Node jsracks-1224-control-plane status is now: NodeReady",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:42:01Z",
+                "name": "jsracks-1224-control-plane.18f4139e386f4c62",
+                "namespace": "default",
+                "resourceVersion": "574",
+                "uid": "17d35117-b4dd-4ae4-895e-5435516cad38"
+            },
+            "reason": "NodeReady",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-control-plane",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-control-plane"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 3,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:41:53Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-worker"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:41:53Z",
+            "message": "Node jsracks-1224-worker status is now: NodeHasSufficientMemory",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:53Z",
+                "name": "jsracks-1224-worker.18f4139c49b20b9b",
+                "namespace": "default",
+                "resourceVersion": "491",
+                "uid": "9c40da5b-0940-4b91-ac62-d7bc0cf86d14"
+            },
+            "reason": "NodeHasSufficientMemory",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-worker",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-worker"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 3,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:41:53Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-worker"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:41:53Z",
+            "message": "Node jsracks-1224-worker status is now: NodeHasNoDiskPressure",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:53Z",
+                "name": "jsracks-1224-worker.18f4139c49b21f76",
+                "namespace": "default",
+                "resourceVersion": "493",
+                "uid": "6e46fa12-2f8c-46bc-835b-96dc474a18a6"
+            },
+            "reason": "NodeHasNoDiskPressure",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-worker",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-worker"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 3,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:41:53Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-worker"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:41:53Z",
+            "message": "Node jsracks-1224-worker status is now: NodeHasSufficientPID",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:53Z",
+                "name": "jsracks-1224-worker.18f4139c49b22b4f",
+                "namespace": "default",
+                "resourceVersion": "502",
+                "uid": "54e8737b-35da-4d02-b0ba-ac8a68afd7c2"
+            },
+            "reason": "NodeHasSufficientPID",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-worker",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-worker"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:41:53Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-worker"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:41:53Z",
+            "message": "Updated Node Allocatable limit across pods",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:53Z",
+                "name": "jsracks-1224-worker.18f4139c4cdb8196",
+                "namespace": "default",
+                "resourceVersion": "481",
+                "uid": "b5e4f4db-0564-4ea0-8233-3aca2a76b919"
+            },
+            "reason": "NodeAllocatableEnforced",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-worker",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-worker"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:41:53Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-worker",
+                "uid": "12a89e86-df01-4571-ac34-d3df4572b6fc"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:41:53Z",
+            "message": "Node jsracks-1224-worker event: Registered Node jsracks-1224-worker in Controller",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:53Z",
+                "name": "jsracks-1224-worker.18f4139c77b1d10e",
+                "namespace": "default",
+                "resourceVersion": "525",
+                "uid": "15ef997e-c96e-4ce1-9208-b809aeb9a540"
+            },
+            "reason": "RegisteredNode",
+            "reportingComponent": "node-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "node-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "action": "StartKubeProxy",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-24T03:41:56.205695Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-worker"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:56Z",
+                "name": "jsracks-1224-worker.18f4139cfcdad277",
+                "namespace": "default",
+                "resourceVersion": "551",
+                "uid": "3d95a9fd-14d4-4420-bdb3-058fe60e4fa1"
+            },
+            "reason": "Starting",
+            "reportingComponent": "kube-proxy",
+            "reportingInstance": "kube-proxy-jsracks-1224-worker",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:42:07Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-worker",
+                "uid": "12a89e86-df01-4571-ac34-d3df4572b6fc"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:42:07Z",
+            "message": "Node jsracks-1224-worker status is now: NodeReady",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:42:07Z",
+                "name": "jsracks-1224-worker.18f4139f9438b0da",
+                "namespace": "default",
+                "resourceVersion": "637",
+                "uid": "32ed6060-6491-4ae1-8366-27ea6022f247"
+            },
+            "reason": "NodeReady",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-worker",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-worker"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 3,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:41:53Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-worker2"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:41:53Z",
+            "message": "Node jsracks-1224-worker2 status is now: NodeHasSufficientMemory",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:53Z",
+                "name": "jsracks-1224-worker2.18f4139c4d5e9361",
+                "namespace": "default",
+                "resourceVersion": "508",
+                "uid": "c339b4fb-3b0f-43d6-a38d-3da01438e2ac"
+            },
+            "reason": "NodeHasSufficientMemory",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-worker2",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-worker2"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 3,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:41:53Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-worker2"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:41:53Z",
+            "message": "Node jsracks-1224-worker2 status is now: NodeHasNoDiskPressure",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:53Z",
+                "name": "jsracks-1224-worker2.18f4139c4d5eae3f",
+                "namespace": "default",
+                "resourceVersion": "510",
+                "uid": "c9810268-e03e-4d43-ace4-b0726115ee41"
+            },
+            "reason": "NodeHasNoDiskPressure",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-worker2",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-worker2"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 3,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:41:53Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-worker2"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:41:53Z",
+            "message": "Node jsracks-1224-worker2 status is now: NodeHasSufficientPID",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:53Z",
+                "name": "jsracks-1224-worker2.18f4139c4d5eb8ed",
+                "namespace": "default",
+                "resourceVersion": "516",
+                "uid": "d2a88bc7-d8ad-4ac0-b57d-588a30ce9620"
+            },
+            "reason": "NodeHasSufficientPID",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-worker2",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-worker2"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:41:53Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-worker2"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:41:53Z",
+            "message": "Updated Node Allocatable limit across pods",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:53Z",
+                "name": "jsracks-1224-worker2.18f4139c516374b3",
+                "namespace": "default",
+                "resourceVersion": "489",
+                "uid": "7efc8233-7c46-4e4c-916e-d42e30ca62d5"
+            },
+            "reason": "NodeAllocatableEnforced",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-worker2",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-worker2"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:41:53Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-worker2",
+                "uid": "e768d6f9-2602-45a0-be8e-18a4072efcb4"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:41:53Z",
+            "message": "Node jsracks-1224-worker2 event: Registered Node jsracks-1224-worker2 in Controller",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:53Z",
+                "name": "jsracks-1224-worker2.18f4139c77b24a33",
+                "namespace": "default",
+                "resourceVersion": "526",
+                "uid": "c995cbe7-7452-44a2-abdf-1f5a76facd1f"
+            },
+            "reason": "RegisteredNode",
+            "reportingComponent": "node-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "node-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "action": "StartKubeProxy",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-24T03:41:56.291956Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-worker2"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:41:56Z",
+                "name": "jsracks-1224-worker2.18f4139d01ff1135",
+                "namespace": "default",
+                "resourceVersion": "553",
+                "uid": "aa481ae2-3b32-4aff-915b-00eb7a424c08"
+            },
+            "reason": "Starting",
+            "reportingComponent": "kube-proxy",
+            "reportingInstance": "kube-proxy-jsracks-1224-worker2",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:42:07Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jsracks-1224-worker2",
+                "uid": "e768d6f9-2602-45a0-be8e-18a4072efcb4"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:42:07Z",
+            "message": "Node jsracks-1224-worker2 status is now: NodeReady",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:42:07Z",
+                "name": "jsracks-1224-worker2.18f4139f95a64644",
+                "namespace": "default",
+                "resourceVersion": "639",
+                "uid": "fe7502c2-f207-4735-a07c-4e142ad67368"
+            },
+            "reason": "NodeReady",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-worker2",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-worker2"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:45:12Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "waiter-rpzmn",
+                "namespace": "default",
+                "resourceVersion": "1604",
+                "uid": "70a8c643-4c6e-40d0-bfed-fd382d17bc5a"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:45:12Z",
+            "message": "Successfully assigned default/waiter-rpzmn to jsracks-1224-worker",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:12Z",
+                "name": "waiter-rpzmn.18f413cab5fbf97a",
+                "namespace": "default",
+                "resourceVersion": "1607",
+                "uid": "5f54b633-4902-48ad-a370-032a3787edb3"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:45:12Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{waiter}",
+                "kind": "Pod",
+                "name": "waiter-rpzmn",
+                "namespace": "default",
+                "resourceVersion": "1605",
+                "uid": "70a8c643-4c6e-40d0-bfed-fd382d17bc5a"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:45:12Z",
+            "message": "Container image \"registry.k8s.io/pause:3.10\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:12Z",
+                "name": "waiter-rpzmn.18f413cacc7d588e",
+                "namespace": "default",
+                "resourceVersion": "1610",
+                "uid": "122f9d2f-002b-489e-957e-c76afffa77f5"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-worker",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-worker"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:45:12Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{waiter}",
+                "kind": "Pod",
+                "name": "waiter-rpzmn",
+                "namespace": "default",
+                "resourceVersion": "1605",
+                "uid": "70a8c643-4c6e-40d0-bfed-fd382d17bc5a"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:45:12Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:12Z",
+                "name": "waiter-rpzmn.18f413caccfd2326",
+                "namespace": "default",
+                "resourceVersion": "1612",
+                "uid": "5349b288-f8da-48df-a0cf-87abe8e03d84"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-worker",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-worker"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:45:12Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{waiter}",
+                "kind": "Pod",
+                "name": "waiter-rpzmn",
+                "namespace": "default",
+                "resourceVersion": "1605",
+                "uid": "70a8c643-4c6e-40d0-bfed-fd382d17bc5a"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:45:12Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:12Z",
+                "name": "waiter-rpzmn.18f413cace8d93ce",
+                "namespace": "default",
+                "resourceVersion": "1614",
+                "uid": "447a8b24-5a21-4ef4-a04e-7581793e3392"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-worker",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-worker"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:44:53Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "waiter-ztpch",
+                "namespace": "default",
+                "resourceVersion": "1484",
+                "uid": "952e4905-337d-42e0-b6eb-c604d9cac59e"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:44:53Z",
+            "message": "Successfully assigned default/waiter-ztpch to jsracks-1224-worker",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:53Z",
+                "name": "waiter-ztpch.18f413c62d0700a0",
+                "namespace": "default",
+                "resourceVersion": "1487",
+                "uid": "940a50b5-b77c-4c77-8512-a382b85a99be"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:44:53Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{waiter}",
+                "kind": "Pod",
+                "name": "waiter-ztpch",
+                "namespace": "default",
+                "resourceVersion": "1485",
+                "uid": "952e4905-337d-42e0-b6eb-c604d9cac59e"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:44:53Z",
+            "message": "Container image \"registry.k8s.io/pause:3.10\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:53Z",
+                "name": "waiter-ztpch.18f413c6455b5879",
+                "namespace": "default",
+                "resourceVersion": "1491",
+                "uid": "c822cefa-eee3-46df-90e0-d3252035ebbf"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-worker",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-worker"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:44:53Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{waiter}",
+                "kind": "Pod",
+                "name": "waiter-ztpch",
+                "namespace": "default",
+                "resourceVersion": "1485",
+                "uid": "952e4905-337d-42e0-b6eb-c604d9cac59e"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:44:53Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:53Z",
+                "name": "waiter-ztpch.18f413c645c7e379",
+                "namespace": "default",
+                "resourceVersion": "1492",
+                "uid": "403e04dd-7db5-4df3-a7da-c2fb84a1954c"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-worker",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-worker"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:44:53Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{waiter}",
+                "kind": "Pod",
+                "name": "waiter-ztpch",
+                "namespace": "default",
+                "resourceVersion": "1485",
+                "uid": "952e4905-337d-42e0-b6eb-c604d9cac59e"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:44:53Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:53Z",
+                "name": "waiter-ztpch.18f413c6478a94a1",
+                "namespace": "default",
+                "resourceVersion": "1493",
+                "uid": "84b82fd6-e02b-4c73-8356-d155f429e134"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-worker",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-worker"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:44:55Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{waiter}",
+                "kind": "Pod",
+                "name": "waiter-ztpch",
+                "namespace": "default",
+                "resourceVersion": "1485",
+                "uid": "952e4905-337d-42e0-b6eb-c604d9cac59e"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:44:55Z",
+            "message": "Stopping container waiter",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:55Z",
+                "name": "waiter-ztpch.18f413c6b18cf9f8",
+                "namespace": "default",
+                "resourceVersion": "1510",
+                "uid": "ce8ee60b-9dd1-4e0d-afae-fe0c78f44f7d"
+            },
+            "reason": "Killing",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jsracks-1224-worker",
+            "source": {
+                "component": "kubelet",
+                "host": "jsracks-1224-worker"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:44:38Z",
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "waiter",
+                "namespace": "default",
+                "resourceVersion": "1390",
+                "uid": "7e3d3838-9049-428e-8a56-00467c0d84ac"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:44:38Z",
+            "message": "Created Workload waiter-779c8fcf67 for Job waiter",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:38Z",
+                "name": "waiter.18f413c2be673240",
+                "namespace": "default",
+                "resourceVersion": "1394",
+                "uid": "89a1d762-8455-4bdd-bb6f-51c370a42257"
+            },
+            "reason": "WorkloadCreated",
+            "reportingComponent": "job-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "job-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "action": "CreatedWorkload",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-24T03:44:38.367721Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "waiter",
+                "namespace": "default",
+                "resourceVersion": "1390",
+                "uid": "7e3d3838-9049-428e-8a56-00467c0d84ac"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Created Workload: default/job-waiter-49415",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:38Z",
+                "name": "waiter.18f413c2be771385",
+                "namespace": "default",
+                "resourceVersion": "1395",
+                "uid": "0c9a16c2-8226-4d2a-818d-5be63d1f61ff"
+            },
+            "reason": "CreatedWorkload",
+            "reportingComponent": "batch/job-kueue-controller",
+            "reportingInstance": "batch/job-kueue-controller-kueue-controller-manager-67c786d8db-w6hm5",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:44:38Z",
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "waiter",
+                "namespace": "default",
+                "resourceVersion": "1390",
+                "uid": "7e3d3838-9049-428e-8a56-00467c0d84ac"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:44:38Z",
+            "message": "Created PodGroup waiter-779c8fcf67-waiter-pgt-0-5cb6748fbf for Job waiter",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:38Z",
+                "name": "waiter.18f413c2be8a4838",
+                "namespace": "default",
+                "resourceVersion": "1396",
+                "uid": "7fa47e06-463b-46f1-b3b2-218628e4a0b8"
+            },
+            "reason": "PodGroupCreated",
+            "reportingComponent": "job-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "job-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:44:38Z",
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "waiter",
+                "namespace": "default",
+                "resourceVersion": "1390",
+                "uid": "7e3d3838-9049-428e-8a56-00467c0d84ac"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:44:38Z",
+            "message": "Job suspended",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:38Z",
+                "name": "waiter.18f413c2be8aa9ef",
+                "namespace": "default",
+                "resourceVersion": "1399",
+                "uid": "2cce70c2-b548-4124-b477-ec03f4d18ee0"
+            },
+            "reason": "Suspended",
+            "reportingComponent": "job-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "job-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "action": "Started",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-24T03:44:52.088346Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "waiter",
+                "namespace": "default",
+                "resourceVersion": "1476",
+                "uid": "7e3d3838-9049-428e-8a56-00467c0d84ac"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Admitted by clusterQueue training",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:52Z",
+                "name": "waiter.18f413c5f047211a",
+                "namespace": "default",
+                "resourceVersion": "1477",
+                "uid": "588e8814-ec39-4b72-8b6e-ea77e9f2c90a"
+            },
+            "reason": "Started",
+            "reportingComponent": "batch/job-kueue-controller",
+            "reportingInstance": "batch/job-kueue-controller-kueue-controller-manager-67c786d8db-w6hm5",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:44:52Z",
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "waiter",
+                "namespace": "default",
+                "resourceVersion": "1476",
+                "uid": "7e3d3838-9049-428e-8a56-00467c0d84ac"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:44:52Z",
+            "message": "Created pod: waiter-ztpch",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:52Z",
+                "name": "waiter.18f413c5f0bcdb36",
+                "namespace": "default",
+                "resourceVersion": "1479",
+                "uid": "0868c433-2257-4ac2-b6bf-ee214c729c80"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "job-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "job-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:44:52Z",
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "waiter",
+                "namespace": "default",
+                "resourceVersion": "1476",
+                "uid": "7e3d3838-9049-428e-8a56-00467c0d84ac"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:44:52Z",
+            "message": "Job resumed",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:52Z",
+                "name": "waiter.18f413c5f0bd1d7d",
+                "namespace": "default",
+                "resourceVersion": "1481",
+                "uid": "7b620095-c665-40bb-b6b4-b4ec17299c4a"
+            },
+            "reason": "Resumed",
+            "reportingComponent": "job-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "job-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:45:11Z",
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "waiter",
+                "namespace": "default",
+                "resourceVersion": "1583",
+                "uid": "a6597421-f29d-444e-868a-baee4039594b"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:45:11Z",
+            "message": "Created Workload waiter-664f8558f6 for Job waiter",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:11Z",
+                "name": "waiter.18f413ca78b009a8",
+                "namespace": "default",
+                "resourceVersion": "1586",
+                "uid": "f783543c-032b-4959-9f88-ce97cd145fde"
+            },
+            "reason": "WorkloadCreated",
+            "reportingComponent": "job-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "job-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:45:11Z",
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "waiter",
+                "namespace": "default",
+                "resourceVersion": "1583",
+                "uid": "a6597421-f29d-444e-868a-baee4039594b"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:45:11Z",
+            "message": "Created PodGroup waiter-664f8558f6-waiter-pgt-0-76bd89d675 for Job waiter",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:11Z",
+                "name": "waiter.18f413ca78c29167",
+                "namespace": "default",
+                "resourceVersion": "1589",
+                "uid": "72d9a2d4-bd6b-4eda-aeb7-b184493649d5"
+            },
+            "reason": "PodGroupCreated",
+            "reportingComponent": "job-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "job-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:45:11Z",
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "waiter",
+                "namespace": "default",
+                "resourceVersion": "1583",
+                "uid": "a6597421-f29d-444e-868a-baee4039594b"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:45:11Z",
+            "message": "Job suspended",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:11Z",
+                "name": "waiter.18f413ca78c2e51a",
+                "namespace": "default",
+                "resourceVersion": "1590",
+                "uid": "cbd6a24b-322a-4abb-8252-c102ac5e6706"
+            },
+            "reason": "Suspended",
+            "reportingComponent": "job-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "job-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "action": "CreatedWorkload",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-24T03:45:11.559751Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "waiter",
+                "namespace": "default",
+                "resourceVersion": "1583",
+                "uid": "a6597421-f29d-444e-868a-baee4039594b"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Created Workload: default/job-waiter-438f6",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:11Z",
+                "name": "waiter.18f413ca78dd399d",
+                "namespace": "default",
+                "resourceVersion": "1591",
+                "uid": "de8f2e87-97c2-4c7b-87bb-3af886eccca7"
+            },
+            "reason": "CreatedWorkload",
+            "reportingComponent": "batch/job-kueue-controller",
+            "reportingInstance": "batch/job-kueue-controller-kueue-controller-manager-67c786d8db-w6hm5",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "action": "Started",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-24T03:45:11.569827Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "waiter",
+                "namespace": "default",
+                "resourceVersion": "1596",
+                "uid": "a6597421-f29d-444e-868a-baee4039594b"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Admitted by clusterQueue training",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:11Z",
+                "name": "waiter.18f413ca7976eb1f",
+                "namespace": "default",
+                "resourceVersion": "1597",
+                "uid": "9a99626f-2753-418d-8d55-8c65e7f80698"
+            },
+            "reason": "Started",
+            "reportingComponent": "batch/job-kueue-controller",
+            "reportingInstance": "batch/job-kueue-controller-kueue-controller-manager-67c786d8db-w6hm5",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:45:11Z",
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "waiter",
+                "namespace": "default",
+                "resourceVersion": "1596",
+                "uid": "a6597421-f29d-444e-868a-baee4039594b"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:45:11Z",
+            "message": "Created pod: waiter-rpzmn",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:11Z",
+                "name": "waiter.18f413ca79b51e72",
+                "namespace": "default",
+                "resourceVersion": "1599",
+                "uid": "a31db706-ce8f-4da2-8010-d18913fdb480"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "job-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "job-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:45:11Z",
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "waiter",
+                "namespace": "default",
+                "resourceVersion": "1596",
+                "uid": "a6597421-f29d-444e-868a-baee4039594b"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:45:11Z",
+            "message": "Job resumed",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:45:11Z",
+                "name": "waiter.18f413ca79b54d2e",
+                "namespace": "default",
+                "resourceVersion": "1601",
+                "uid": "66e1b18f-07e9-4c8d-b858-28775160e6c1"
+            },
+            "reason": "Resumed",
+            "reportingComponent": "job-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "job-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 4,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:44:35Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "whole-worker-0-0-hlf8v",
+                "namespace": "default",
+                "resourceVersion": "1369",
+                "uid": "df2a5a90-5207-4073-841c-fa2e91063004"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:44:45Z",
+            "message": "pod group is unschedulable, pod group is unschedulable, 0/2 placements are available, first placement status: minCount (4) cannot be satisfied: 1 scheduled, 2 remaining, pod group preemption: No preemption victims found for incoming preemptor",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:35Z",
+                "name": "whole-worker-0-0-hlf8v.18f413c2238efc8b",
+                "namespace": "default",
+                "resourceVersion": "1427",
+                "uid": "81964d7f-0412-4146-8216-5ad604f30e08"
+            },
+            "reason": "FailedScheduling",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 4,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:44:35Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "whole-worker-0-1-27skl",
+                "namespace": "default",
+                "resourceVersion": "1366",
+                "uid": "b1e11d3c-2bba-4100-8d45-40c9b92b5545"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:44:45Z",
+            "message": "pod group is unschedulable, 0/2 placements are available, first placement status: minCount (4) cannot be satisfied: 1 scheduled, 2 remaining",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:35Z",
+                "name": "whole-worker-0-1-27skl.18f413c223e2e30d",
+                "namespace": "default",
+                "resourceVersion": "1429",
+                "uid": "7cfc1532-e729-4084-8cc5-a71d0ca7dca2"
+            },
+            "reason": "FailedScheduling",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:44:34Z",
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "whole-worker-0",
+                "namespace": "default",
+                "resourceVersion": "1348",
+                "uid": "e141f397-14b9-4494-8c89-7ae376e11a62"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:44:34Z",
+            "message": "Created pod: whole-worker-0-0-hlf8v",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:34Z",
+                "name": "whole-worker-0.18f413c1e726ba5d",
+                "namespace": "default",
+                "resourceVersion": "1353",
+                "uid": "e0057de2-ea47-4e33-8fff-343bf7f7804a"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "job-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "job-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:44:34Z",
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "whole-worker-0",
+                "namespace": "default",
+                "resourceVersion": "1348",
+                "uid": "e141f397-14b9-4494-8c89-7ae376e11a62"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:44:34Z",
+            "message": "Created pod: whole-worker-0-1-27skl",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:34Z",
+                "name": "whole-worker-0.18f413c1e7814832",
+                "namespace": "default",
+                "resourceVersion": "1356",
+                "uid": "91550040-5512-4e88-8801-437c84c22d3e"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "job-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "job-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 4,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:44:35Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "whole-worker-1-0-s27nw",
+                "namespace": "default",
+                "resourceVersion": "1368",
+                "uid": "56f99995-3ee0-49ef-8c1a-08d65a8d05b8"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:44:45Z",
+            "message": "0/1 nodes are available: 1 node(s) didn't match Pod's node affinity/selector.",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:35Z",
+                "name": "whole-worker-1-0-s27nw.18f413c223b78ad9",
+                "namespace": "default",
+                "resourceVersion": "1428",
+                "uid": "235c4247-f1b0-45c1-9d3c-e603af419f3f"
+            },
+            "reason": "FailedScheduling",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 4,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:44:35Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "whole-worker-1-1-spkjm",
+                "namespace": "default",
+                "resourceVersion": "1367",
+                "uid": "886ee03c-e451-43b5-b693-3e8eb51b4334"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:44:45Z",
+            "message": "pod group is unschedulable, 0/2 placements are available, first placement status: minCount (4) cannot be satisfied: 1 scheduled, 2 remaining",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:35Z",
+                "name": "whole-worker-1-1-spkjm.18f413c2240f0652",
+                "namespace": "default",
+                "resourceVersion": "1430",
+                "uid": "fa188042-29d1-44ad-89ee-5910481d9ba7"
+            },
+            "reason": "FailedScheduling",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:44:34Z",
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "whole-worker-1",
+                "namespace": "default",
+                "resourceVersion": "1349",
+                "uid": "f64877be-7caa-4d28-9677-a67a7ff3089b"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:44:34Z",
+            "message": "Created pod: whole-worker-1-0-s27nw",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:34Z",
+                "name": "whole-worker-1.18f413c1e731d34d",
+                "namespace": "default",
+                "resourceVersion": "1354",
+                "uid": "f53ee33c-6be8-4248-b7ac-e2d7218e2b18"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "job-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "job-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-24T03:44:34Z",
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "whole-worker-1",
+                "namespace": "default",
+                "resourceVersion": "1349",
+                "uid": "f64877be-7caa-4d28-9677-a67a7ff3089b"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-24T03:44:34Z",
+            "message": "Created pod: whole-worker-1-1-spkjm",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:34Z",
+                "name": "whole-worker-1.18f413c1e7a34a35",
+                "namespace": "default",
+                "resourceVersion": "1359",
+                "uid": "d15abea4-b8a6-4470-bedb-319d31bfeb01"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "job-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "job-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "action": "CreatedWorkload",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-24T03:44:27.550026Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "jobset.x-k8s.io/v1alpha2",
+                "kind": "JobSet",
+                "name": "whole",
+                "namespace": "default",
+                "resourceVersion": "1315",
+                "uid": "59cf457e-6cd6-4dab-b959-51f4a430b2c2"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Created Workload: default/jobset-whole-ca3f1",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:27Z",
+                "name": "whole.18f413c039ae28a0",
+                "namespace": "default",
+                "resourceVersion": "1318",
+                "uid": "7e63e3c0-9a55-4766-8caf-81ce592ed4dc"
+            },
+            "reason": "CreatedWorkload",
+            "reportingComponent": "jobset.x-k8s.io/jobset-kueue-controller",
+            "reportingInstance": "jobset.x-k8s.io/jobset-kueue-controller-kueue-controller-manager-67c786d8db-w6hm5",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "action": "Started",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-24T03:44:27.562578Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "jobset.x-k8s.io/v1alpha2",
+                "kind": "JobSet",
+                "name": "whole",
+                "namespace": "default",
+                "resourceVersion": "1322",
+                "uid": "59cf457e-6cd6-4dab-b959-51f4a430b2c2"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Admitted by clusterQueue training",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:27Z",
+                "name": "whole.18f413c03a6d93a1",
+                "namespace": "default",
+                "resourceVersion": "1323",
+                "uid": "500f5b46-87fe-4fae-a490-c3ae87eebfc7"
+            },
+            "reason": "Started",
+            "reportingComponent": "jobset.x-k8s.io/jobset-kueue-controller",
+            "reportingInstance": "jobset.x-k8s.io/jobset-kueue-controller-kueue-controller-manager-67c786d8db-w6hm5",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "action": "Reconciling",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-24T03:44:34.747746Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "jobset.x-k8s.io/v1alpha2",
+                "kind": "JobSet",
+                "name": "whole",
+                "namespace": "default",
+                "resourceVersion": "1347",
+                "uid": "59cf457e-6cd6-4dab-b959-51f4a430b2c2"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "job \"whole-worker-1\" creation failed with error: jobs.batch \"whole-worker-1\" already exists",
+            "metadata": {
+                "creationTimestamp": "2026-12-24T03:44:34Z",
+                "name": "whole.18f413c1e6b2924f",
+                "namespace": "default",
+                "resourceVersion": "1350",
+                "uid": "e7fead25-ca3c-485b-b766-7ee0c39906d5"
+            },
+            "reason": "JobCreationFailed",
+            "reportingComponent": "jobset",
+            "reportingInstance": "jobset-jobset-controller-manager-57dd6d85ff-jzkc8",
+            "source": {},
+            "type": "Warning"
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

@@ -1,0 +1,108 @@
+{
+ "apiVersion": "jobset.x-k8s.io/v1alpha2",
+ "kind": "JobSet",
+ "metadata": {
+  "name": "demo",
+  "labels": {
+   "kueue.x-k8s.io/queue-name": "training"
+  }
+ },
+ "spec": {
+  "scheduling": {
+   "replicatedJobs": [
+    {
+     "targetReplicatedJobs": [
+      "worker"
+     ],
+     "schedulingPolicy": {
+      "gang": {}
+     }
+    },
+    {
+     "targetReplicatedJobs": [
+      "second"
+     ],
+     "schedulingPolicy": {
+      "gang": {}
+     }
+    }
+   ]
+  },
+  "replicatedJobs": [
+   {
+    "name": "worker",
+    "replicas": 1,
+    "template": {
+     "spec": {
+      "completionMode": "Indexed",
+      "completions": 1,
+      "parallelism": 1,
+      "template": {
+       "spec": {
+        "restartPolicy": "Never",
+        "terminationGracePeriodSeconds": 1,
+        "containers": [
+         {
+          "name": "probe",
+          "image": "docker.io/local/followprobe:1225",
+          "imagePullPolicy": "Never",
+          "command": [
+           "/task"
+          ],
+          "resources": {
+           "requests": {
+            "cpu": "100m"
+           }
+          }
+         }
+        ]
+       }
+      },
+      "backoffLimit": 0
+     }
+    }
+   },
+   {
+    "name": "second",
+    "replicas": 1,
+    "template": {
+     "spec": {
+      "completionMode": "Indexed",
+      "completions": 1,
+      "parallelism": 1,
+      "template": {
+       "spec": {
+        "restartPolicy": "Never",
+        "terminationGracePeriodSeconds": 1,
+        "containers": [
+         {
+          "name": "probe",
+          "image": "docker.io/local/followprobe:1225",
+          "imagePullPolicy": "Never",
+          "command": [
+           "/task"
+          ],
+          "resources": {
+           "requests": {
+            "cpu": "100m"
+           }
+          }
+         }
+        ]
+       }
+      }
+     }
+    },
+    "dependsOn": [
+     {
+      "name": "worker",
+      "status": "Ready"
+     }
+    ]
+   }
+  ],
+  "failurePolicy": {
+   "maxRestarts": 1
+  }
+ }
+}

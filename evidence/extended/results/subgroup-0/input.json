@@ -1,0 +1,149 @@
+{
+ "apiVersion": "jobset.x-k8s.io/v1alpha2",
+ "kind": "JobSet",
+ "metadata": {
+  "name": "demo",
+  "labels": {
+   "kueue.x-k8s.io/queue-name": "training"
+  }
+ },
+ "spec": {
+  "scheduling": {
+   "replicatedJobs": [
+    {
+     "targetReplicatedJobs": [
+      "worker",
+      "second"
+     ],
+     "schedulingPolicy": {
+      "gang": {}
+     },
+     "disruptionMode": {
+      "all": {}
+     }
+    },
+    {
+     "targetReplicatedJobs": [
+      "third"
+     ],
+     "schedulingPolicy": {
+      "gang": {}
+     },
+     "disruptionMode": {
+      "single": {}
+     }
+    }
+   ]
+  },
+  "replicatedJobs": [
+   {
+    "name": "worker",
+    "replicas": 1,
+    "template": {
+     "spec": {
+      "completionMode": "Indexed",
+      "completions": 1,
+      "parallelism": 1,
+      "template": {
+       "spec": {
+        "restartPolicy": "Never",
+        "terminationGracePeriodSeconds": 1,
+        "containers": [
+         {
+          "name": "probe",
+          "image": "docker.io/local/followprobe:1225",
+          "imagePullPolicy": "Never",
+          "command": [
+           "/task"
+          ],
+          "resources": {
+           "requests": {
+            "cpu": "500m"
+           }
+          }
+         }
+        ],
+        "nodeSelector": {
+         "kubernetes.io/hostname": "jsfollow-1225-worker3"
+        },
+        "priorityClassName": "low-pods"
+       }
+      }
+     }
+    }
+   },
+   {
+    "name": "second",
+    "replicas": 1,
+    "template": {
+     "spec": {
+      "completionMode": "Indexed",
+      "completions": 1,
+      "parallelism": 1,
+      "template": {
+       "spec": {
+        "restartPolicy": "Never",
+        "terminationGracePeriodSeconds": 1,
+        "containers": [
+         {
+          "name": "probe",
+          "image": "docker.io/local/followprobe:1225",
+          "imagePullPolicy": "Never",
+          "command": [
+           "/task"
+          ],
+          "resources": {
+           "requests": {
+            "cpu": "500m"
+           }
+          }
+         }
+        ],
+        "nodeSelector": {
+         "kubernetes.io/hostname": "jsfollow-1225-worker3"
+        },
+        "priorityClassName": "low-pods"
+       }
+      }
+     }
+    }
+   },
+   {
+    "name": "third",
+    "replicas": 1,
+    "template": {
+     "spec": {
+      "completionMode": "Indexed",
+      "completions": 1,
+      "parallelism": 1,
+      "template": {
+       "spec": {
+        "restartPolicy": "Never",
+        "terminationGracePeriodSeconds": 1,
+        "containers": [
+         {
+          "name": "probe",
+          "image": "docker.io/local/followprobe:1225",
+          "imagePullPolicy": "Never",
+          "command": [
+           "/task"
+          ],
+          "resources": {
+           "requests": {
+            "cpu": "500m"
+           }
+          }
+         }
+        ],
+        "nodeSelector": {
+         "kubernetes.io/hostname": "jsfollow-1225-worker4"
+        },
+        "priorityClassName": "low-pods"
+       }
+      }
+     }
+    }
+   }
+  ]
+ }
+}

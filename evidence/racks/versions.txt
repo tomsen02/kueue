@@ -1,0 +1,6 @@
+NAME                         STATUS   ROLES           AGE     VERSION   RACK
+jsracks-1224-control-plane   Ready    control-plane   5m13s   v1.37.0   
+jsracks-1224-worker          Ready    <none>          4m59s   v1.37.0   a
+jsracks-1224-worker2         Ready    <none>          4m59s   v1.37.0   b
+    - --feature-gates=GenericWorkload=true,TopologyAwareWorkloadScheduling=true,WorkloadWithJob=true
+  JobSetWorkloadAwareSchedulingAPI: true

@@ -1,0 +1,242 @@
+[
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:44:29Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "demo-tail-0",
+   "namespace": "default",
+   "resourceVersion": "3728",
+   "uid": "0a930827-1c8e-48e1-9e5b-5dabd11675de"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:44:29Z",
+  "message": "Job suspended",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:44:29Z",
+   "name": "demo-tail-0.18f472b41b4c3520",
+   "namespace": "default",
+   "resourceVersion": "3731",
+   "uid": "0defa6a8-ed18-40ab-9632-da5496692287"
+  },
+  "reason": "Suspended",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:44:29Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "demo-worker-0",
+   "namespace": "default",
+   "resourceVersion": "3725",
+   "uid": "c9c67954-88de-4bf1-a1d3-af3c425eacc9"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:44:29Z",
+  "message": "Job suspended",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:44:29Z",
+   "name": "demo-worker-0.18f472b41a6e6ea8",
+   "namespace": "default",
+   "resourceVersion": "3729",
+   "uid": "783f310f-91ef-45b1-808b-664f8195d8c0"
+  },
+  "reason": "Suspended",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ },
+ {
+  "action": "CreatedWorkload",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-25T08:44:29.074415Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "jobset.x-k8s.io/v1alpha2",
+   "kind": "JobSet",
+   "name": "demo",
+   "namespace": "default",
+   "resourceVersion": "3719",
+   "uid": "3b0505d5-f061-41ea-ac4f-aeb63c3777b5"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "Created Workload: default/jobset-demo-0fb0c",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:44:29Z",
+   "name": "demo.18f472b41974bbc3",
+   "namespace": "default",
+   "resourceVersion": "3724",
+   "uid": "7ff858f0-b611-48d0-8923-d236dce056b4"
+  },
+  "reason": "CreatedWorkload",
+  "reportingComponent": "jobset.x-k8s.io/jobset-kueue-controller",
+  "reportingInstance": "jobset.x-k8s.io/jobset-kueue-controller-kueue-controller-manager-67c786d8db-vqjwq",
+  "source": {},
+  "type": "Normal"
+ },
+ {
+  "action": "Reconciling",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-25T08:44:29.120437Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "jobset.x-k8s.io/v1alpha2",
+   "kind": "JobSet",
+   "name": "demo",
+   "namespace": "default",
+   "resourceVersion": "3732",
+   "uid": "3b0505d5-f061-41ea-ac4f-aeb63c3777b5"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "jobset is suspended",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:44:29Z",
+   "name": "demo.18f472b41c32e625",
+   "namespace": "default",
+   "resourceVersion": "3736",
+   "uid": "a0ae2a2d-67aa-4814-9147-fbbd4c7c61b7"
+  },
+  "reason": "SuspendedJobs",
+  "reportingComponent": "jobset",
+  "reportingInstance": "jobset-jobset-controller-manager-57dd6d85ff-9cjfh",
+  "source": {},
+  "type": "Normal"
+ },
+ {
+  "action": "Started",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-25T08:44:29.151402Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "jobset.x-k8s.io/v1alpha2",
+   "kind": "JobSet",
+   "name": "demo",
+   "namespace": "default",
+   "resourceVersion": "3738",
+   "uid": "3b0505d5-f061-41ea-ac4f-aeb63c3777b5"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "Admitted by clusterQueue training",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:44:29Z",
+   "name": "demo.18f472b41e0b45ed",
+   "namespace": "default",
+   "resourceVersion": "3739",
+   "uid": "0992a67b-cd22-4290-aa5e-7320f1e30ee7"
+  },
+  "reason": "Started",
+  "reportingComponent": "jobset.x-k8s.io/jobset-kueue-controller",
+  "reportingInstance": "jobset.x-k8s.io/jobset-kueue-controller-kueue-controller-manager-67c786d8db-vqjwq",
+  "source": {},
+  "type": "Normal"
+ },
+ {
+  "action": "Reconciling",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-25T08:44:29.154522Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "jobset.x-k8s.io/v1alpha2",
+   "kind": "JobSet",
+   "name": "demo",
+   "namespace": "default",
+   "resourceVersion": "3738",
+   "uid": "3b0505d5-f061-41ea-ac4f-aeb63c3777b5"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "creating Workload: Workload.scheduling.k8s.io \"demo-e1c04e2da3\" is invalid: spec: Invalid value: null: detected multiple priority configurations",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:44:29Z",
+   "name": "demo.18f472b41e3adcf0",
+   "namespace": "default",
+   "resourceVersion": "3741",
+   "uid": "0e0bb518-645a-4b1a-98bc-25cc52bfc708"
+  },
+  "reason": "SchedulingObjectsReconcileFailed",
+  "reportingComponent": "jobset",
+  "reportingInstance": "jobset-jobset-controller-manager-57dd6d85ff-9cjfh",
+  "series": {
+   "count": 2,
+   "lastObservedTime": "2026-12-25T08:44:29.161479Z"
+  },
+  "source": {},
+  "type": "Warning"
+ },
+ {
+  "action": "QuotaReserved",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-25T08:44:29.104437Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "kueue.x-k8s.io/v1beta2",
+   "kind": "Workload",
+   "name": "jobset-demo-0fb0c",
+   "namespace": "default",
+   "resourceVersion": "3730",
+   "uid": "1af15bea-3b56-4804-95fd-ccf235642e91"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "Quota reserved in ClusterQueue training, wait time since queued was 0s",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:44:29Z",
+   "name": "jobset-demo-0fb0c.18f472b41b3e9cde",
+   "namespace": "default",
+   "resourceVersion": "3733",
+   "uid": "cee5f4e6-ed01-400a-b036-ad6cb5d02925"
+  },
+  "reason": "QuotaReserved",
+  "reportingComponent": "kueue-admission",
+  "reportingInstance": "kueue-admission-kueue-controller-manager-67c786d8db-vqjwq",
+  "source": {},
+  "type": "Normal"
+ },
+ {
+  "action": "Admitted",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-25T08:44:29.104469Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "kueue.x-k8s.io/v1beta2",
+   "kind": "Workload",
+   "name": "jobset-demo-0fb0c",
+   "namespace": "default",
+   "resourceVersion": "3730",
+   "uid": "1af15bea-3b56-4804-95fd-ccf235642e91"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "Admitted by ClusterQueue training, wait time since reservation was 0s",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:44:29Z",
+   "name": "jobset-demo-0fb0c.18f472b41b3f1ae8",
+   "namespace": "default",
+   "resourceVersion": "3734",
+   "uid": "726a60fc-9052-4923-9936-05ef78996cc8"
+  },
+  "reason": "Admitted",
+  "reportingComponent": "kueue-admission",
+  "reportingInstance": "kueue-admission-kueue-controller-manager-67c786d8db-vqjwq",
+  "source": {},
+  "type": "Normal"
+ }
+]

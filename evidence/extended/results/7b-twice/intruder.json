@@ -1,0 +1,27 @@
+{
+ "apiVersion": "v1",
+ "kind": "Pod",
+ "metadata": {
+  "name": "intruder"
+ },
+ "spec": {
+  "nodeSelector": {
+   "kubernetes.io/hostname": "jsfollow-1225-worker"
+  },
+  "priorityClassName": "high-pods",
+  "terminationGracePeriodSeconds": 1,
+  "restartPolicy": "Never",
+  "containers": [
+   {
+    "image": "registry.k8s.io/pause:3.10",
+    "name": "urgent",
+    "imagePullPolicy": "IfNotPresent",
+    "resources": {
+     "requests": {
+      "cpu": "2200m"
+     }
+    }
+   }
+  ]
+ }
+}

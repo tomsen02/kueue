@@ -1,0 +1,9 @@
+Name:               jsracks-1224-worker
+Allocated resources:
+  cpu                600m (15%)  0 (0%)
+Name:               jsracks-1224-worker2
+Allocated resources:
+  cpu                600m (15%)  2 (50%)
+NAME                   CPU
+jsracks-1224-worker    4
+jsracks-1224-worker2   4

@@ -1,0 +1,51 @@
+{
+  "apiVersion": "jobset.x-k8s.io/v1alpha2",
+  "kind": "JobSet",
+  "metadata": {
+    "name": "gang",
+    "labels": {
+      "kueue.x-k8s.io/queue-name": "training"
+    }
+  },
+  "spec": {
+    "scheduling": {
+      "schedulingPolicy": {
+        "gang": {}
+      }
+    },
+    "replicatedJobs": [
+      {
+        "name": "worker",
+        "replicas": 4,
+        "template": {
+          "spec": {
+            "completionMode": "Indexed",
+            "completions": 1,
+            "parallelism": 1,
+            "template": {
+              "spec": {
+                "restartPolicy": "Never",
+                "terminationGracePeriodSeconds": 1,
+                "containers": [
+                  {
+                    "name": "probe",
+                    "image": "docker.io/local/jobprobe:1225",
+                    "imagePullPolicy": "Never",
+                    "command": [
+                      "/task"
+                    ],
+                    "resources": {
+                      "requests": {
+                        "cpu": "100m"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

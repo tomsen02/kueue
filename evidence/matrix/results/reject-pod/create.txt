@@ -1,0 +1,1 @@
+The JobSet "demo" is invalid: spec.replicatedJobs[0].template.spec.template.spec.schedulingGroup: Forbidden: cannot be set directly when spec.scheduling is configured; the JobSet controller manages this field

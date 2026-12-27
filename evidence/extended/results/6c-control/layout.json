@@ -1,0 +1,22 @@
+{
+ "jsfollow-1225-worker": {
+  "topology.kubernetes.io/rack": "r1",
+  "topology.kubernetes.io/block": "b1",
+  "example.com/x-group": "ga"
+ },
+ "jsfollow-1225-worker2": {
+  "topology.kubernetes.io/rack": "r1",
+  "topology.kubernetes.io/block": "b1",
+  "example.com/x-group": "gb"
+ },
+ "jsfollow-1225-worker3": {
+  "topology.kubernetes.io/rack": "r2",
+  "topology.kubernetes.io/block": "b1",
+  "example.com/x-group": "ga"
+ },
+ "jsfollow-1225-worker4": {
+  "topology.kubernetes.io/rack": "r2",
+  "topology.kubernetes.io/block": "b1",
+  "example.com/x-group": "gb"
+ }
+}

@@ -1,0 +1,1826 @@
+[
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:41Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "kind": "Pod",
+   "name": "demo-worker-0-0-8bgqw",
+   "namespace": "default",
+   "resourceVersion": "6020",
+   "uid": "fa05d78f-7e82-4893-b9c4-e4f7337864fc"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:41Z",
+  "message": "Successfully assigned default/demo-worker-0-0-8bgqw to jsmatrix-1225-worker",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:41Z",
+   "name": "demo-worker-0-0-8bgqw.18f472d2ff7d899f",
+   "namespace": "default",
+   "resourceVersion": "6040",
+   "uid": "635df005-fea3-4745-8f8e-0832cf79ae1e"
+  },
+  "reason": "Scheduled",
+  "reportingComponent": "default-scheduler",
+  "reportingInstance": "",
+  "source": {
+   "component": "default-scheduler"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:42Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-0-8bgqw",
+   "namespace": "default",
+   "resourceVersion": "6037",
+   "uid": "fa05d78f-7e82-4893-b9c4-e4f7337864fc"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:42Z",
+  "message": "Container image \"docker.io/local/matrixprobe:1225\" already present on machine and can be accessed by the pod",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:42Z",
+   "name": "demo-worker-0-0-8bgqw.18f472d31d351ee0",
+   "namespace": "default",
+   "resourceVersion": "6053",
+   "uid": "9fc11d74-c6dc-4194-ba6b-4000d081edc7"
+  },
+  "reason": "Pulled",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:42Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-0-8bgqw",
+   "namespace": "default",
+   "resourceVersion": "6037",
+   "uid": "fa05d78f-7e82-4893-b9c4-e4f7337864fc"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:42Z",
+  "message": "Container created",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:42Z",
+   "name": "demo-worker-0-0-8bgqw.18f472d31df2e1b8",
+   "namespace": "default",
+   "resourceVersion": "6059",
+   "uid": "8d6cecc1-7539-4ce2-9566-596af11d4cd0"
+  },
+  "reason": "Created",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:42Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-0-8bgqw",
+   "namespace": "default",
+   "resourceVersion": "6037",
+   "uid": "fa05d78f-7e82-4893-b9c4-e4f7337864fc"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:42Z",
+  "message": "Container started",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:42Z",
+   "name": "demo-worker-0-0-8bgqw.18f472d32211a4fc",
+   "namespace": "default",
+   "resourceVersion": "6065",
+   "uid": "efbcd659-0291-4ea1-8daf-bb297bca78fd"
+  },
+  "reason": "Started",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:45Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "kind": "Pod",
+   "name": "demo-worker-0-0-8bgqw",
+   "namespace": "default",
+   "resourceVersion": "6070",
+   "uid": "fa05d78f-7e82-4893-b9c4-e4f7337864fc"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:45Z",
+  "message": "Preempted by pod 8c564a1b-71e5-404c-a3ae-2196eb255e64 on node jsmatrix-1225-worker",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:45Z",
+   "name": "demo-worker-0-0-8bgqw.18f472d3da7dc239",
+   "namespace": "default",
+   "resourceVersion": "6100",
+   "uid": "5d22a823-61f0-4b81-abf6-01d60a794300"
+  },
+  "reason": "Preempted",
+  "reportingComponent": "default-scheduler",
+  "reportingInstance": "",
+  "source": {
+   "component": "default-scheduler"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:45Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-0-8bgqw",
+   "namespace": "default",
+   "resourceVersion": "6037",
+   "uid": "fa05d78f-7e82-4893-b9c4-e4f7337864fc"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:45Z",
+  "message": "Stopping container probe",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:45Z",
+   "name": "demo-worker-0-0-8bgqw.18f472d3da88e4ee",
+   "namespace": "default",
+   "resourceVersion": "6105",
+   "uid": "36a754f9-b537-4696-b161-de39da3c6ff2"
+  },
+  "reason": "Killing",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:41Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "kind": "Pod",
+   "name": "demo-worker-0-1-xr7gm",
+   "namespace": "default",
+   "resourceVersion": "6022",
+   "uid": "d4eb5576-c607-4799-bd94-d218713e6303"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:41Z",
+  "message": "Successfully assigned default/demo-worker-0-1-xr7gm to jsmatrix-1225-worker",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:41Z",
+   "name": "demo-worker-0-1-xr7gm.18f472d2ff855917",
+   "namespace": "default",
+   "resourceVersion": "6042",
+   "uid": "48b62776-25c6-4b76-b3a2-7312ea09de48"
+  },
+  "reason": "Scheduled",
+  "reportingComponent": "default-scheduler",
+  "reportingInstance": "",
+  "source": {
+   "component": "default-scheduler"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:42Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-1-xr7gm",
+   "namespace": "default",
+   "resourceVersion": "6038",
+   "uid": "d4eb5576-c607-4799-bd94-d218713e6303"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:42Z",
+  "message": "Container image \"docker.io/local/matrixprobe:1225\" already present on machine and can be accessed by the pod",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:42Z",
+   "name": "demo-worker-0-1-xr7gm.18f472d31cb4fb5a",
+   "namespace": "default",
+   "resourceVersion": "6050",
+   "uid": "a40f3a05-cd6d-4e31-839a-9c00cccfcf97"
+  },
+  "reason": "Pulled",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:42Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-1-xr7gm",
+   "namespace": "default",
+   "resourceVersion": "6038",
+   "uid": "d4eb5576-c607-4799-bd94-d218713e6303"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:42Z",
+  "message": "Container created",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:42Z",
+   "name": "demo-worker-0-1-xr7gm.18f472d31db58891",
+   "namespace": "default",
+   "resourceVersion": "6056",
+   "uid": "e4e09964-95c9-4d0d-9002-2fedaad5459b"
+  },
+  "reason": "Created",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:42Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-1-xr7gm",
+   "namespace": "default",
+   "resourceVersion": "6038",
+   "uid": "d4eb5576-c607-4799-bd94-d218713e6303"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:42Z",
+  "message": "Container started",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:42Z",
+   "name": "demo-worker-0-1-xr7gm.18f472d321fd0e93",
+   "namespace": "default",
+   "resourceVersion": "6064",
+   "uid": "9a640fc4-8613-471c-b884-1bad9e830f22"
+  },
+  "reason": "Started",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:45Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "kind": "Pod",
+   "name": "demo-worker-0-1-xr7gm",
+   "namespace": "default",
+   "resourceVersion": "6066",
+   "uid": "d4eb5576-c607-4799-bd94-d218713e6303"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:45Z",
+  "message": "Preempted by pod 8c564a1b-71e5-404c-a3ae-2196eb255e64 on node jsmatrix-1225-worker",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:45Z",
+   "name": "demo-worker-0-1-xr7gm.18f472d3da5891ad",
+   "namespace": "default",
+   "resourceVersion": "6096",
+   "uid": "1e6345cb-5f33-4258-a274-d447936f2385"
+  },
+  "reason": "Preempted",
+  "reportingComponent": "default-scheduler",
+  "reportingInstance": "",
+  "source": {
+   "component": "default-scheduler"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:45Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-1-xr7gm",
+   "namespace": "default",
+   "resourceVersion": "6038",
+   "uid": "d4eb5576-c607-4799-bd94-d218713e6303"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:45Z",
+  "message": "Stopping container probe",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:45Z",
+   "name": "demo-worker-0-1-xr7gm.18f472d3da64624d",
+   "namespace": "default",
+   "resourceVersion": "6097",
+   "uid": "011fb981-1956-4c7e-a41e-ff9a069f5cf1"
+  },
+  "reason": "Killing",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:41Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "kind": "Pod",
+   "name": "demo-worker-0-2-jgkfl",
+   "namespace": "default",
+   "resourceVersion": "6023",
+   "uid": "6aecad8e-8b10-42eb-a28e-6dbb5d3e3c21"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:41Z",
+  "message": "Successfully assigned default/demo-worker-0-2-jgkfl to jsmatrix-1225-worker",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:41Z",
+   "name": "demo-worker-0-2-jgkfl.18f472d2ff86baed",
+   "namespace": "default",
+   "resourceVersion": "6043",
+   "uid": "6d86da1a-d4a2-492e-95c7-6fb67ec6de98"
+  },
+  "reason": "Scheduled",
+  "reportingComponent": "default-scheduler",
+  "reportingInstance": "",
+  "source": {
+   "component": "default-scheduler"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:42Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-2-jgkfl",
+   "namespace": "default",
+   "resourceVersion": "6039",
+   "uid": "6aecad8e-8b10-42eb-a28e-6dbb5d3e3c21"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:42Z",
+  "message": "Container image \"docker.io/local/matrixprobe:1225\" already present on machine and can be accessed by the pod",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:42Z",
+   "name": "demo-worker-0-2-jgkfl.18f472d31cb5dfce",
+   "namespace": "default",
+   "resourceVersion": "6051",
+   "uid": "dc320c76-ee20-478b-9959-3533dd2da619"
+  },
+  "reason": "Pulled",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:42Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-2-jgkfl",
+   "namespace": "default",
+   "resourceVersion": "6039",
+   "uid": "6aecad8e-8b10-42eb-a28e-6dbb5d3e3c21"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:42Z",
+  "message": "Container created",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:42Z",
+   "name": "demo-worker-0-2-jgkfl.18f472d31dcad195",
+   "namespace": "default",
+   "resourceVersion": "6058",
+   "uid": "15088ec1-ca7b-439f-bb47-f33a613fe652"
+  },
+  "reason": "Created",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:42Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-2-jgkfl",
+   "namespace": "default",
+   "resourceVersion": "6039",
+   "uid": "6aecad8e-8b10-42eb-a28e-6dbb5d3e3c21"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:42Z",
+  "message": "Container started",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:42Z",
+   "name": "demo-worker-0-2-jgkfl.18f472d3224667de",
+   "namespace": "default",
+   "resourceVersion": "6067",
+   "uid": "7b90007e-2286-42c9-a5a0-f3126780ec65"
+  },
+  "reason": "Started",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:45Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "kind": "Pod",
+   "name": "demo-worker-0-2-jgkfl",
+   "namespace": "default",
+   "resourceVersion": "6073",
+   "uid": "6aecad8e-8b10-42eb-a28e-6dbb5d3e3c21"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:45Z",
+  "message": "Preempted by pod 8c564a1b-71e5-404c-a3ae-2196eb255e64 on node jsmatrix-1225-worker",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:45Z",
+   "name": "demo-worker-0-2-jgkfl.18f472d3dca95ff9",
+   "namespace": "default",
+   "resourceVersion": "6108",
+   "uid": "422b8674-6145-49cb-a368-7b33a325cdc8"
+  },
+  "reason": "Preempted",
+  "reportingComponent": "default-scheduler",
+  "reportingInstance": "",
+  "source": {
+   "component": "default-scheduler"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:45Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-2-jgkfl",
+   "namespace": "default",
+   "resourceVersion": "6039",
+   "uid": "6aecad8e-8b10-42eb-a28e-6dbb5d3e3c21"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:45Z",
+  "message": "Stopping container probe",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:45Z",
+   "name": "demo-worker-0-2-jgkfl.18f472d3dcd2b809",
+   "namespace": "default",
+   "resourceVersion": "6110",
+   "uid": "c7627f8f-1b3d-4b87-93d3-433180a22ba5"
+  },
+  "reason": "Killing",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:41Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "kind": "Pod",
+   "name": "demo-worker-0-3-tc9v6",
+   "namespace": "default",
+   "resourceVersion": "6026",
+   "uid": "998d82cd-6d6c-4515-a4ea-35dbfe700ee1"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:41Z",
+  "message": "Successfully assigned default/demo-worker-0-3-tc9v6 to jsmatrix-1225-worker",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:41Z",
+   "name": "demo-worker-0-3-tc9v6.18f472d2fed771d1",
+   "namespace": "default",
+   "resourceVersion": "6035",
+   "uid": "1529eb4a-ed12-4340-af56-93a71378c397"
+  },
+  "reason": "Scheduled",
+  "reportingComponent": "default-scheduler",
+  "reportingInstance": "",
+  "source": {
+   "component": "default-scheduler"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:42Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-3-tc9v6",
+   "namespace": "default",
+   "resourceVersion": "6033",
+   "uid": "998d82cd-6d6c-4515-a4ea-35dbfe700ee1"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:42Z",
+  "message": "Container image \"docker.io/local/matrixprobe:1225\" already present on machine and can be accessed by the pod",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:42Z",
+   "name": "demo-worker-0-3-tc9v6.18f472d31c7851f2",
+   "namespace": "default",
+   "resourceVersion": "6048",
+   "uid": "4fdf24af-bc6b-42ca-9328-54e2227be6bb"
+  },
+  "reason": "Pulled",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:42Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-3-tc9v6",
+   "namespace": "default",
+   "resourceVersion": "6033",
+   "uid": "998d82cd-6d6c-4515-a4ea-35dbfe700ee1"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:42Z",
+  "message": "Container created",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:42Z",
+   "name": "demo-worker-0-3-tc9v6.18f472d31d471dbf",
+   "namespace": "default",
+   "resourceVersion": "6055",
+   "uid": "99663f9b-6453-4f89-afc3-a6468326a02e"
+  },
+  "reason": "Created",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:42Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-3-tc9v6",
+   "namespace": "default",
+   "resourceVersion": "6033",
+   "uid": "998d82cd-6d6c-4515-a4ea-35dbfe700ee1"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:42Z",
+  "message": "Container started",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:42Z",
+   "name": "demo-worker-0-3-tc9v6.18f472d32133cdae",
+   "namespace": "default",
+   "resourceVersion": "6060",
+   "uid": "bf64a8e9-3950-4df7-9634-44f326a2e1fe"
+  },
+  "reason": "Started",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:45Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{probe}",
+   "kind": "Pod",
+   "name": "demo-worker-0-3-tc9v6",
+   "namespace": "default",
+   "resourceVersion": "6033",
+   "uid": "998d82cd-6d6c-4515-a4ea-35dbfe700ee1"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:45Z",
+  "message": "Stopping container probe",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:45Z",
+   "name": "demo-worker-0-3-tc9v6.18f472d3da781ef4",
+   "namespace": "default",
+   "resourceVersion": "6102",
+   "uid": "10f4fbed-8264-41dc-8660-4c33391337fe"
+  },
+  "reason": "Killing",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:45Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "kind": "Pod",
+   "name": "demo-worker-0-3-tc9v6",
+   "namespace": "default",
+   "resourceVersion": "6061",
+   "uid": "998d82cd-6d6c-4515-a4ea-35dbfe700ee1"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:45Z",
+  "message": "Preempted by pod 8c564a1b-71e5-404c-a3ae-2196eb255e64 on node jsmatrix-1225-worker",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:45Z",
+   "name": "demo-worker-0-3-tc9v6.18f472d3da8c56b8",
+   "namespace": "default",
+   "resourceVersion": "6104",
+   "uid": "aedfcb5b-3b0f-423e-bb59-c6964faab39f"
+  },
+  "reason": "Preempted",
+  "reportingComponent": "default-scheduler",
+  "reportingInstance": "",
+  "source": {
+   "component": "default-scheduler"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:41Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "demo-worker-0",
+   "namespace": "default",
+   "resourceVersion": "6001",
+   "uid": "f2958da9-0896-4f71-a93b-73c4160db705"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:41Z",
+  "message": "Job suspended",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:41Z",
+   "name": "demo-worker-0.18f472d2fa07af3e",
+   "namespace": "default",
+   "resourceVersion": "6004",
+   "uid": "b9d79f15-2b1e-42d7-8797-5f9f072c3fd7"
+  },
+  "reason": "Suspended",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:41Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "demo-worker-0",
+   "namespace": "default",
+   "resourceVersion": "6016",
+   "uid": "f2958da9-0896-4f71-a93b-73c4160db705"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:41Z",
+  "message": "Created pod: demo-worker-0-0-8bgqw",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:41Z",
+   "name": "demo-worker-0.18f472d2fdf2939a",
+   "namespace": "default",
+   "resourceVersion": "6021",
+   "uid": "0bfe63b3-5178-4c1e-b204-07115c5c62cc"
+  },
+  "reason": "SuccessfulCreate",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:41Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "demo-worker-0",
+   "namespace": "default",
+   "resourceVersion": "6016",
+   "uid": "f2958da9-0896-4f71-a93b-73c4160db705"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:41Z",
+  "message": "Created pod: demo-worker-0-1-xr7gm",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:41Z",
+   "name": "demo-worker-0.18f472d2fe3ca66b",
+   "namespace": "default",
+   "resourceVersion": "6024",
+   "uid": "0cf708e7-6c0e-46af-bd17-a3616308c3c4"
+  },
+  "reason": "SuccessfulCreate",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:41Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "demo-worker-0",
+   "namespace": "default",
+   "resourceVersion": "6016",
+   "uid": "f2958da9-0896-4f71-a93b-73c4160db705"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:41Z",
+  "message": "Created pod: demo-worker-0-2-jgkfl",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:41Z",
+   "name": "demo-worker-0.18f472d2fe4104be",
+   "namespace": "default",
+   "resourceVersion": "6025",
+   "uid": "740b23ed-3ed6-42ab-83e7-9d2115936dbb"
+  },
+  "reason": "SuccessfulCreate",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:41Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "demo-worker-0",
+   "namespace": "default",
+   "resourceVersion": "6016",
+   "uid": "f2958da9-0896-4f71-a93b-73c4160db705"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:41Z",
+  "message": "Created pod: demo-worker-0-3-tc9v6",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:41Z",
+   "name": "demo-worker-0.18f472d2fe85a6cc",
+   "namespace": "default",
+   "resourceVersion": "6027",
+   "uid": "50449df0-beb1-4f4e-bf33-bd9284891f44"
+  },
+  "reason": "SuccessfulCreate",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:41Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "demo-worker-0",
+   "namespace": "default",
+   "resourceVersion": "6016",
+   "uid": "f2958da9-0896-4f71-a93b-73c4160db705"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:41Z",
+  "message": "Job resumed",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:41Z",
+   "name": "demo-worker-0.18f472d2fe86d4b6",
+   "namespace": "default",
+   "resourceVersion": "6034",
+   "uid": "26dcc919-d54e-4567-82de-8b2d3b9c3612"
+  },
+  "reason": "Resumed",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:46Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "demo-worker-0",
+   "namespace": "default",
+   "resourceVersion": "6139",
+   "uid": "f2958da9-0896-4f71-a93b-73c4160db705"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:46Z",
+  "message": "Job has reached the specified backoff limit",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:46Z",
+   "name": "demo-worker-0.18f472d41795de82",
+   "namespace": "default",
+   "resourceVersion": "6147",
+   "uid": "6241b9dc-bbbb-4844-af86-766a49501802"
+  },
+  "reason": "BackoffLimitExceeded",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Warning"
+ },
+ {
+  "action": "CreatedWorkload",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-25T08:46:41.686342Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "jobset.x-k8s.io/v1alpha2",
+   "kind": "JobSet",
+   "name": "demo",
+   "namespace": "default",
+   "resourceVersion": "5994",
+   "uid": "3977e1b6-ced9-46b0-bc2d-60831729491d"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "Created Workload: default/jobset-demo-6c2ec",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:41Z",
+   "name": "demo.18f472d2f9be2143",
+   "namespace": "default",
+   "resourceVersion": "6002",
+   "uid": "d61286f2-5564-45dd-98f5-483ef31360cc"
+  },
+  "reason": "CreatedWorkload",
+  "reportingComponent": "jobset.x-k8s.io/jobset-kueue-controller",
+  "reportingInstance": "jobset.x-k8s.io/jobset-kueue-controller-kueue-controller-manager-67c786d8db-vqjwq",
+  "source": {},
+  "type": "Normal"
+ },
+ {
+  "action": "Reconciling",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-25T08:46:41.710336Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "jobset.x-k8s.io/v1alpha2",
+   "kind": "JobSet",
+   "name": "demo",
+   "namespace": "default",
+   "resourceVersion": "6006",
+   "uid": "3977e1b6-ced9-46b0-bc2d-60831729491d"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "jobset is suspended",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:41Z",
+   "name": "demo.18f472d2fb2c34bf",
+   "namespace": "default",
+   "resourceVersion": "6009",
+   "uid": "b6505455-6697-4b8d-a151-1aa11b3123cc"
+  },
+  "reason": "SuspendedJobs",
+  "reportingComponent": "jobset",
+  "reportingInstance": "jobset-jobset-controller-manager-57dd6d85ff-9cjfh",
+  "source": {},
+  "type": "Normal"
+ },
+ {
+  "action": "Started",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-25T08:46:41.737300Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "jobset.x-k8s.io/v1alpha2",
+   "kind": "JobSet",
+   "name": "demo",
+   "namespace": "default",
+   "resourceVersion": "6012",
+   "uid": "3977e1b6-ced9-46b0-bc2d-60831729491d"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "Admitted by clusterQueue training",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:41Z",
+   "name": "demo.18f472d2fcc78831",
+   "namespace": "default",
+   "resourceVersion": "6013",
+   "uid": "fbbb014d-acc3-4c45-b331-9cab6cbe044b"
+  },
+  "reason": "Started",
+  "reportingComponent": "jobset.x-k8s.io/jobset-kueue-controller",
+  "reportingInstance": "jobset.x-k8s.io/jobset-kueue-controller-kueue-controller-manager-67c786d8db-vqjwq",
+  "source": {},
+  "type": "Normal"
+ },
+ {
+  "action": "Reconciling",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-25T08:46:41.747676Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "jobset.x-k8s.io/v1alpha2",
+   "kind": "JobSet",
+   "name": "demo",
+   "namespace": "default",
+   "resourceVersion": "6017",
+   "uid": "3977e1b6-ced9-46b0-bc2d-60831729491d"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "jobset is resumed",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:41Z",
+   "name": "demo.18f472d2fd65d56c",
+   "namespace": "default",
+   "resourceVersion": "6018",
+   "uid": "405b43cc-d781-4d84-a111-f4b4704a1b97"
+  },
+  "reason": "ResumeJobs",
+  "reportingComponent": "jobset",
+  "reportingInstance": "jobset-jobset-controller-manager-57dd6d85ff-9cjfh",
+  "source": {},
+  "type": "Normal"
+ },
+ {
+  "action": "Reconciling",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-25T08:46:46.486433Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "jobset.x-k8s.io/v1alpha2",
+   "kind": "JobSet",
+   "name": "demo",
+   "namespace": "default",
+   "resourceVersion": "6148",
+   "uid": "3977e1b6-ced9-46b0-bc2d-60831729491d"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "jobset failed due to one or more job failures (first failed job: demo-worker-0)",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:46Z",
+   "name": "demo.18f472d417d9899e",
+   "namespace": "default",
+   "resourceVersion": "6149",
+   "uid": "31ea906f-8a99-4d6b-92d2-c669fde2ba4b"
+  },
+  "reason": "FailedJobs",
+  "reportingComponent": "jobset",
+  "reportingInstance": "jobset-jobset-controller-manager-57dd6d85ff-9cjfh",
+  "source": {},
+  "type": "Warning"
+ },
+ {
+  "action": "FinishedWorkload",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-25T08:46:46.498011Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "jobset.x-k8s.io/v1alpha2",
+   "kind": "JobSet",
+   "name": "demo",
+   "namespace": "default",
+   "resourceVersion": "6148",
+   "uid": "3977e1b6-ced9-46b0-bc2d-60831729491d"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "Workload 'default/jobset-demo-6c2ec' is declared finished",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:46Z",
+   "name": "demo.18f472d4188a3dee",
+   "namespace": "default",
+   "resourceVersion": "6228",
+   "uid": "a9185ac7-8d06-4fa4-b394-b3cdf9372076"
+  },
+  "reason": "FinishedWorkload",
+  "reportingComponent": "jobset.x-k8s.io/jobset-kueue-controller",
+  "reportingInstance": "jobset.x-k8s.io/jobset-kueue-controller-kueue-controller-manager-67c786d8db-vqjwq",
+  "series": {
+   "count": 2,
+   "lastObservedTime": "2026-12-25T08:46:46.498494Z"
+  },
+  "source": {},
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:45Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "kind": "Pod",
+   "name": "intruder",
+   "namespace": "default",
+   "resourceVersion": "6087",
+   "uid": "8c564a1b-71e5-404c-a3ae-2196eb255e64"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:45Z",
+  "message": "0/3 nodes are available: 1 Insufficient cpu, 1 node(s) didn't match Pod's node affinity/selector, 1 node(s) had untolerated taint(s). preemption: found a potential placement for pod on node jsmatrix-1225-worker, preempting 4 victims",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:45Z",
+   "name": "intruder.18f472d3d9de9199",
+   "namespace": "default",
+   "resourceVersion": "6088",
+   "uid": "63d4778c-c59b-4d27-a95b-970804a7c6f3"
+  },
+  "reason": "FailedScheduling",
+  "reportingComponent": "default-scheduler",
+  "reportingInstance": "",
+  "source": {
+   "component": "default-scheduler"
+  },
+  "type": "Warning"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:45Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "kind": "Pod",
+   "name": "intruder",
+   "namespace": "default",
+   "resourceVersion": "6092",
+   "uid": "8c564a1b-71e5-404c-a3ae-2196eb255e64"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:45Z",
+  "message": "Successfully assigned default/intruder to jsmatrix-1225-worker",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:45Z",
+   "name": "intruder.18f472d3e1695eb4",
+   "namespace": "default",
+   "resourceVersion": "6116",
+   "uid": "416963fa-7638-4d59-b9c3-65c3334962d8"
+  },
+  "reason": "Scheduled",
+  "reportingComponent": "default-scheduler",
+  "reportingInstance": "",
+  "source": {
+   "component": "default-scheduler"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:45Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{intruder}",
+   "kind": "Pod",
+   "name": "intruder",
+   "namespace": "default",
+   "resourceVersion": "6114",
+   "uid": "8c564a1b-71e5-404c-a3ae-2196eb255e64"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:45Z",
+  "message": "Container image \"registry.k8s.io/pause:3.10\" already present on machine and can be accessed by the pod",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:45Z",
+   "name": "intruder.18f472d3f7cdf171",
+   "namespace": "default",
+   "resourceVersion": "6133",
+   "uid": "6923b37f-a557-429b-b136-6b0b6bda83ca"
+  },
+  "reason": "Pulled",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:45Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{intruder}",
+   "kind": "Pod",
+   "name": "intruder",
+   "namespace": "default",
+   "resourceVersion": "6114",
+   "uid": "8c564a1b-71e5-404c-a3ae-2196eb255e64"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:45Z",
+  "message": "Container created",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:45Z",
+   "name": "intruder.18f472d3f8175115",
+   "namespace": "default",
+   "resourceVersion": "6135",
+   "uid": "6a877830-a503-41e3-be9a-6cfa96af4aeb"
+  },
+  "reason": "Created",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:45Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{intruder}",
+   "kind": "Pod",
+   "name": "intruder",
+   "namespace": "default",
+   "resourceVersion": "6114",
+   "uid": "8c564a1b-71e5-404c-a3ae-2196eb255e64"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:45Z",
+  "message": "Container started",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:45Z",
+   "name": "intruder.18f472d3f9e56c70",
+   "namespace": "default",
+   "resourceVersion": "6136",
+   "uid": "eaa55f1e-e4f7-4e9f-95d0-ef2764fad6a8"
+  },
+  "reason": "Started",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:51Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{intruder}",
+   "kind": "Pod",
+   "name": "intruder",
+   "namespace": "default",
+   "resourceVersion": "6114",
+   "uid": "8c564a1b-71e5-404c-a3ae-2196eb255e64"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:51Z",
+  "message": "Stopping container intruder",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:51Z",
+   "name": "intruder.18f472d539a9ce7f",
+   "namespace": "default",
+   "resourceVersion": "6209",
+   "uid": "a36bb2a2-b09b-477e-90fc-89071839ee3b"
+  },
+  "reason": "Killing",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker"
+  },
+  "type": "Normal"
+ },
+ {
+  "action": "QuotaReserved",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-25T08:46:48.235891Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "kueue.x-k8s.io/v1beta2",
+   "kind": "Workload",
+   "name": "job-waiter-f9319",
+   "namespace": "default",
+   "resourceVersion": "6174",
+   "uid": "8bbce088-f0ba-4d49-80c3-2f26ff5b69a3"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "Quota reserved in ClusterQueue training, wait time since queued was 0s",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:48Z",
+   "name": "job-waiter-f9319.18f472d480202301",
+   "namespace": "default",
+   "resourceVersion": "6176",
+   "uid": "c229d9b5-0335-4a11-ab9d-bec3151bce91"
+  },
+  "reason": "QuotaReserved",
+  "reportingComponent": "kueue-admission",
+  "reportingInstance": "kueue-admission-kueue-controller-manager-67c786d8db-vqjwq",
+  "source": {},
+  "type": "Normal"
+ },
+ {
+  "action": "Admitted",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-25T08:46:48.235905Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "kueue.x-k8s.io/v1beta2",
+   "kind": "Workload",
+   "name": "job-waiter-f9319",
+   "namespace": "default",
+   "resourceVersion": "6174",
+   "uid": "8bbce088-f0ba-4d49-80c3-2f26ff5b69a3"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "Admitted by ClusterQueue training, wait time since reservation was 0s",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:48Z",
+   "name": "job-waiter-f9319.18f472d4802054ff",
+   "namespace": "default",
+   "resourceVersion": "6175",
+   "uid": "daac4bd3-ad5a-4615-b409-f3f7d414afa9"
+  },
+  "reason": "Admitted",
+  "reportingComponent": "kueue-admission",
+  "reportingInstance": "kueue-admission-kueue-controller-manager-67c786d8db-vqjwq",
+  "source": {},
+  "type": "Normal"
+ },
+ {
+  "action": "QuotaReserved",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-25T08:46:41.718400Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "kueue.x-k8s.io/v1beta2",
+   "kind": "Workload",
+   "name": "jobset-demo-6c2ec",
+   "namespace": "default",
+   "resourceVersion": "6007",
+   "uid": "c1ca5807-c618-4867-8a16-f12f935605d6"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "Quota reserved in ClusterQueue training, wait time since queued was 1s",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:41Z",
+   "name": "jobset-demo-6c2ec.18f472d2fba71be5",
+   "namespace": "default",
+   "resourceVersion": "6008",
+   "uid": "bb7e1868-8d98-4240-8698-9e9f15c169ea"
+  },
+  "reason": "QuotaReserved",
+  "reportingComponent": "kueue-admission",
+  "reportingInstance": "kueue-admission-kueue-controller-manager-67c786d8db-vqjwq",
+  "source": {},
+  "type": "Normal"
+ },
+ {
+  "action": "Admitted",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-25T08:46:41.718504Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "kueue.x-k8s.io/v1beta2",
+   "kind": "Workload",
+   "name": "jobset-demo-6c2ec",
+   "namespace": "default",
+   "resourceVersion": "6007",
+   "uid": "c1ca5807-c618-4867-8a16-f12f935605d6"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "Admitted by ClusterQueue training, wait time since reservation was 1s",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:41Z",
+   "name": "jobset-demo-6c2ec.18f472d2fba8bffc",
+   "namespace": "default",
+   "resourceVersion": "6010",
+   "uid": "2d0f4d58-6ac8-4923-881d-4b3c8c3d6e7f"
+  },
+  "reason": "Admitted",
+  "reportingComponent": "kueue-admission",
+  "reportingInstance": "kueue-admission-kueue-controller-manager-67c786d8db-vqjwq",
+  "source": {},
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:48Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "kind": "Pod",
+   "name": "waiter-n2b9k",
+   "namespace": "default",
+   "resourceVersion": "6179",
+   "uid": "7a94b5c6-bfec-4952-a225-376e1658fc29"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:48Z",
+  "message": "Successfully assigned default/waiter-n2b9k to jsmatrix-1225-worker2",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:48Z",
+   "name": "waiter-n2b9k.18f472d480a83866",
+   "namespace": "default",
+   "resourceVersion": "6185",
+   "uid": "0c7d6554-a861-4f5d-be11-c763366eff87"
+  },
+  "reason": "Scheduled",
+  "reportingComponent": "default-scheduler",
+  "reportingInstance": "",
+  "source": {
+   "component": "default-scheduler"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:48Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{waiter}",
+   "kind": "Pod",
+   "name": "waiter-n2b9k",
+   "namespace": "default",
+   "resourceVersion": "6182",
+   "uid": "7a94b5c6-bfec-4952-a225-376e1658fc29"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:48Z",
+  "message": "Container image \"registry.k8s.io/pause:3.10\" already present on machine and can be accessed by the pod",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:48Z",
+   "name": "waiter-n2b9k.18f472d4964b30c6",
+   "namespace": "default",
+   "resourceVersion": "6188",
+   "uid": "656f123d-af2a-44dc-8347-c44e17d2f6e8"
+  },
+  "reason": "Pulled",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker2",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker2"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:48Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{waiter}",
+   "kind": "Pod",
+   "name": "waiter-n2b9k",
+   "namespace": "default",
+   "resourceVersion": "6182",
+   "uid": "7a94b5c6-bfec-4952-a225-376e1658fc29"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:48Z",
+  "message": "Container created",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:48Z",
+   "name": "waiter-n2b9k.18f472d496ed1ab0",
+   "namespace": "default",
+   "resourceVersion": "6190",
+   "uid": "3c322799-e73b-463a-a602-36ef0d8fd38b"
+  },
+  "reason": "Created",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker2",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker2"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:48Z",
+  "involvedObject": {
+   "apiVersion": "v1",
+   "fieldPath": "spec.containers{waiter}",
+   "kind": "Pod",
+   "name": "waiter-n2b9k",
+   "namespace": "default",
+   "resourceVersion": "6182",
+   "uid": "7a94b5c6-bfec-4952-a225-376e1658fc29"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:48Z",
+  "message": "Container started",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:48Z",
+   "name": "waiter-n2b9k.18f472d49904308f",
+   "namespace": "default",
+   "resourceVersion": "6191",
+   "uid": "d20730f0-fb6e-4af6-aca5-49fc40036398"
+  },
+  "reason": "Started",
+  "reportingComponent": "kubelet",
+  "reportingInstance": "jsmatrix-1225-worker2",
+  "source": {
+   "component": "kubelet",
+   "host": "jsmatrix-1225-worker2"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:48Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "waiter",
+   "namespace": "default",
+   "resourceVersion": "6164",
+   "uid": "713b8d60-0330-495e-b6f3-81eeec7f836f"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:48Z",
+  "message": "Created Workload waiter-57c6c77f9 for Job waiter",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:48Z",
+   "name": "waiter.18f472d47f30580b",
+   "namespace": "default",
+   "resourceVersion": "6167",
+   "uid": "f634bd4a-3529-478e-b6da-2473c8e8a9a2"
+  },
+  "reason": "WorkloadCreated",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:48Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "waiter",
+   "namespace": "default",
+   "resourceVersion": "6164",
+   "uid": "713b8d60-0330-495e-b6f3-81eeec7f836f"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:48Z",
+  "message": "Created PodGroup waiter-57c6c77f9-waiter-pgt-0-7f896f74bb for Job waiter",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:48Z",
+   "name": "waiter.18f472d47f4cde5b",
+   "namespace": "default",
+   "resourceVersion": "6168",
+   "uid": "f343bcf2-3e65-4b6b-bd64-20867149e249"
+  },
+  "reason": "PodGroupCreated",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:48Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "waiter",
+   "namespace": "default",
+   "resourceVersion": "6164",
+   "uid": "713b8d60-0330-495e-b6f3-81eeec7f836f"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:48Z",
+  "message": "Job suspended",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:48Z",
+   "name": "waiter.18f472d47f4d7261",
+   "namespace": "default",
+   "resourceVersion": "6170",
+   "uid": "c64ad79c-4b98-4565-8b40-d02a28751fec"
+  },
+  "reason": "Suspended",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ },
+ {
+  "action": "CreatedWorkload",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-25T08:46:48.226581Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "waiter",
+   "namespace": "default",
+   "resourceVersion": "6164",
+   "uid": "713b8d60-0330-495e-b6f3-81eeec7f836f"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "Created Workload: default/job-waiter-f9319",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:48Z",
+   "name": "waiter.18f472d47f921d51",
+   "namespace": "default",
+   "resourceVersion": "6172",
+   "uid": "c4cf0538-1e14-4da3-9f98-ae1b6fb20cee"
+  },
+  "reason": "CreatedWorkload",
+  "reportingComponent": "batch/job-kueue-controller",
+  "reportingInstance": "batch/job-kueue-controller-kueue-controller-manager-67c786d8db-vqjwq",
+  "source": {},
+  "type": "Normal"
+ },
+ {
+  "action": "Started",
+  "apiVersion": "v1",
+  "eventTime": "2026-12-25T08:46:48.238960Z",
+  "firstTimestamp": null,
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "waiter",
+   "namespace": "default",
+   "resourceVersion": "6177",
+   "uid": "713b8d60-0330-495e-b6f3-81eeec7f836f"
+  },
+  "kind": "Event",
+  "lastTimestamp": null,
+  "message": "Admitted by clusterQueue training",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:48Z",
+   "name": "waiter.18f472d4804ef647",
+   "namespace": "default",
+   "resourceVersion": "6178",
+   "uid": "d27e21e6-d0f2-4f69-b44e-7fe61be94160"
+  },
+  "reason": "Started",
+  "reportingComponent": "batch/job-kueue-controller",
+  "reportingInstance": "batch/job-kueue-controller-kueue-controller-manager-67c786d8db-vqjwq",
+  "source": {},
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:48Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "waiter",
+   "namespace": "default",
+   "resourceVersion": "6177",
+   "uid": "713b8d60-0330-495e-b6f3-81eeec7f836f"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:48Z",
+  "message": "Created pod: waiter-n2b9k",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:48Z",
+   "name": "waiter.18f472d4807c0f99",
+   "namespace": "default",
+   "resourceVersion": "6180",
+   "uid": "c3c0c42f-827c-42f6-a2e6-aa502961126a"
+  },
+  "reason": "SuccessfulCreate",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ },
+ {
+  "apiVersion": "v1",
+  "count": 1,
+  "eventTime": null,
+  "firstTimestamp": "2026-12-25T08:46:48Z",
+  "involvedObject": {
+   "apiVersion": "batch/v1",
+   "kind": "Job",
+   "name": "waiter",
+   "namespace": "default",
+   "resourceVersion": "6177",
+   "uid": "713b8d60-0330-495e-b6f3-81eeec7f836f"
+  },
+  "kind": "Event",
+  "lastTimestamp": "2026-12-25T08:46:48Z",
+  "message": "Job resumed",
+  "metadata": {
+   "creationTimestamp": "2026-12-25T08:46:48Z",
+   "name": "waiter.18f472d4807c3949",
+   "namespace": "default",
+   "resourceVersion": "6184",
+   "uid": "5648b2d4-6056-4b59-84a1-9c358aada8a4"
+  },
+  "reason": "Resumed",
+  "reportingComponent": "job-controller",
+  "reportingInstance": "",
+  "source": {
+   "component": "job-controller"
+  },
+  "type": "Normal"
+ }
+]

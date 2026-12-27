@@ -1,0 +1,77 @@
+[
+ {
+  "at": "2026-12-27T12:23:55.714530+00:00",
+  "conditions": {
+   "QuotaReserved": [
+    "True",
+    "QuotaReserved",
+    "2026-12-27T12:23:49Z"
+   ],
+   "Admitted": [
+    "True",
+    "Admitted",
+    "2026-12-27T12:23:49Z"
+   ],
+   "PodsReady": [
+    "False",
+    "WaitForRecovery",
+    "2026-12-27T12:23:52Z"
+   ]
+  }
+ },
+ {
+  "at": "2026-12-27T12:24:06.113983+00:00",
+  "conditions": {
+   "QuotaReserved": [
+    "True",
+    "QuotaReserved",
+    "2026-12-27T12:23:49Z"
+   ],
+   "Evicted": [
+    "True",
+    "PodsReadyTimeout",
+    "2026-12-27T12:24:06Z"
+   ],
+   "Admitted": [
+    "True",
+    "Admitted",
+    "2026-12-27T12:23:49Z"
+   ],
+   "PodsReady": [
+    "False",
+    "WaitForRecovery",
+    "2026-12-27T12:23:52Z"
+   ]
+  }
+ },
+ {
+  "at": "2026-12-27T12:24:06.586554+00:00",
+  "conditions": {
+   "QuotaReserved": [
+    "False",
+    "PendingEvaluation",
+    "2026-12-27T12:24:06Z"
+   ],
+   "Evicted": [
+    "True",
+    "PodsReadyTimeout",
+    "2026-12-27T12:24:06Z"
+   ],
+   "Admitted": [
+    "False",
+    "NoReservation",
+    "2026-12-27T12:24:06Z"
+   ],
+   "Requeued": [
+    "False",
+    "PodsReadyTimeout",
+    "2026-12-27T12:24:06Z"
+   ],
+   "PodsReady": [
+    "False",
+    "WaitForStart",
+    "2026-12-27T12:24:06Z"
+   ]
+  }
+ }
+]
